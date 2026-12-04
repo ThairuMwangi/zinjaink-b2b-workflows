@@ -1,12 +1,13 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.thairumwangi/b2b-company-enricher",
+  "title": "ZinjaInk: B2B Company Website Email, Phone & LinkedIn Enricher",
+  "description": "Crawl company domains for verified emails, phone numbers, LinkedIn URLs, and SaaS tech stacks.",
   "version": "1.0.0",
-  "title": "B2B Company Domains with Verified Emails, Phones, and LinkedIn Profiles",
-  "description": "Most scraped company lists only include a company name or bare URL without verified contact emails, phone lines, or LinkedIn company pages. Accepts a batch of target corporate domains on a schedule (or swap for a Webhook/CRM trigger) and crawls homepage, contact, about, and legal pages.",
+  "websiteUrl": "https://thairumwangi.github.io/zinjaink-b2b-workflows/",
   "repository": {
-    "type": "git",
-    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows",
+    "source": "github"
   },
   "remotes": [
     {

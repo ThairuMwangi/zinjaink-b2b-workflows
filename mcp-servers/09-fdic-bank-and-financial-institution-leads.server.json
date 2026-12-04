@@ -1,12 +1,13 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "io.github.thairumwangi/fdic-bank-and-financial-institution-leads",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.thairumwangi/fdic-bank-leads",
+  "title": "ZinjaInk: US FDIC Commercial Bank & Financial Institution Leads",
+  "description": "Filter FDIC-insured commercial banks by total assets, deposits, headquarters state, and domain.",
   "version": "1.0.0",
-  "title": "US FDIC Commercial Banks by Asset Size and Enrich Bank Domains",
-  "description": "Regional and community banks with $250M-$10B in assets buy modern FinTech tooling, but general B2B databases lack verified FDIC financial ratios. Extracts US FDIC-insured institutions with live balance-sheet metrics, asset tiers, headquarters locations, and official web domains.",
+  "websiteUrl": "https://thairumwangi.github.io/zinjaink-b2b-workflows/",
   "repository": {
-    "type": "git",
-    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows",
+    "source": "github"
   },
   "remotes": [
     {

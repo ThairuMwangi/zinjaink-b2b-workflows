@@ -1,0 +1,44 @@
+name: Publish All 11 Servers to Official MCP Registry (GitHub OIDC)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  publish-mcp:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download Official mcp-publisher v1.8.21
+        run: |
+          curl -fsSL -o mcp-publisher.tar.gz "https://github.com/modelcontextprotocol/registry/releases/download/v1.8.21/mcp-publisher_linux_amd64.tar.gz"
+          tar -xzf mcp-publisher.tar.gz mcp-publisher
+          chmod +x mcp-publisher
+          ./mcp-publisher --version || true
+
+      - name: Login to Official MCP Registry via GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish Suite & 10 Vertical MCP Servers
+        run: |
+          publish_manifest() {
+            local file="$1"
+            cp "$file" ./server.json
+            echo "=== Publishing $file ==="
+            if ./mcp-publisher publish; then
+              echo "✅ Published $file"
+            else
+              echo "Retrying with exact GITHUB_REPOSITORY_OWNER casing..."
+              sed -i 's/io\.github\.thairumwangi\//io.github.ThairuMwangi\//g' ./server.json
+              ./mcp-publisher publish || echo "⚠️ Notice on $file"
+            fi
+          }
+
+          cp ./server.json ./root-server.backup.json
+          publish_manifest ./root-server.backup.json
+          for f in ./mcp-servers/*.server.json; do
+            publish_manifest "$f"
+          done

@@ -1,12 +1,13 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "io.github.thairumwangi/nih-biomedical-grant-and-sbir-winner-leads",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.thairumwangi/nih-sbir-biomedical-grant-leads",
+  "title": "ZinjaInk: NIH Biomedical & SBIR Grant Award Winner Leads",
+  "description": "Retrieve funded NIH RePORTER and SBIR/STTR grant recipients, principal investigators, and awards.",
   "version": "1.0.0",
-  "title": "Newly Funded NIH SBIR Biomedical Grant Winners and Enrich Lab Contacts",
-  "description": "Academic labs and biotech startups that just received non-dilutive NIH grant funding have earmarked budgets for instrumentation, reagents, and outsourced R&D. Pulls active NIH RePORTER biomedical and SBIR/STTR grant awards with principal investigators, institution names, and award funding totals.",
+  "websiteUrl": "https://thairumwangi.github.io/zinjaink-b2b-workflows/",
   "repository": {
-    "type": "git",
-    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows",
+    "source": "github"
   },
   "remotes": [
     {

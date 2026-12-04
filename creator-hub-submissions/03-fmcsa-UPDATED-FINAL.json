@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "name": "Extract Active USDOT FMCSA Trucking Fleets and Enrich Carrier Contact Emails",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Extract Active USDOT FMCSA Trucking Fleets and Enrich Carrier Contact Emails\n\n### How it works\n\nThis workflow runs every Monday at 8 AM to extract active USDOT/FMCSA trucking fleet signals through Apify. It filters for qualified organizations, deduplicates them, extracts corporate domains, then enriches each carrier with website-based contact information. Finally, it merges registry and website contacts and appends the resulting leads to Google Sheets.\n\n### Setup steps\n\n- Configure the schedule trigger timezone and confirm the Monday 8 AM cadence is correct.\n- Add valid Apify API credentials or tokens to both Apify HTTP request nodes and verify the actor input payloads match the desired carrier search criteria.\n- Review the filter rules for what counts as a qualified active trucking organization.\n- Configure the Google Sheets credential, target spreadsheet, sheet/tab name, and column mappings for appended leads.\n\n### Customization\n\nAdjust the Apify actor inputs, qualification filters, deduplication logic, and Google Sheets columns to target different fleet sizes, geographies, operating statuses, or contact fields.",
+        "width": 480,
+        "height": 784
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -400,
+        64
+      ],
+      "id": "da08b4a4-2a65-4b3d-8c05-28afc8f262a8",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "content": "## Schedule primary extraction\n\nStarts the weekly workflow and sends the initial Apify request to collect USDOT/FMCSA trucking fleet signals.",
+        "width": 432,
+        "height": 320,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        160,
+        96
+      ],
+      "id": "09f2e809-2930-4006-9ef9-5dae164038f9",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "content": "## Qualify and deduplicate carriers\n\nFilters the extracted organizations for qualification criteria, removes duplicates, and prepares corporate domains for enrichment.",
+        "width": 432,
+        "height": 320,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        672,
+        96
+      ],
+      "id": "1f6c3ced-ef52-4196-b802-47377a255d50",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "content": "## Enrich and merge contacts\n\nUses Apify to enrich corporate websites, then combines website contact data with registry information into lead records.",
+        "width": 432,
+        "height": 320,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1216,
+        96
+      ],
+      "id": "76d72b45-fb8e-4a23-afe4-6afaaa0c2517",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "content": "## Append lead records\n\nWrites the finalized trucking carrier leads and contact emails to the configured Google Sheets destination.",
+        "width": 240,
+        "height": 368,
+        "color": 7
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1696,
+        64
+      ],
+      "id": "9c7719e8-76f5-4b0a-bad2-08a521b15f9e",
+      "name": "Sticky Note4"
+    },
+    {
+      "id": "49a3b77b-20a1-4d71-939a-5066ee44f51d",
+      "name": "When Every Monday at 8AM",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "position": [
+        200,
+        260
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "typeVersion": 1.2
+    },
+    {
+      "id": "7eef11c6-3879-41dc-bef9-6ff2f1a31c50",
+      "name": "Post to Apify FMCSA Scraper",
+      "type": "n8n-nodes-base.httpRequest",
+      "position": [
+        440,
+        260
+      ],
+      "parameters": {
+        "url": "https://api.apify.com/v2/acts/zinjaink~fmcsa-carrier-scraper/run-sync-get-dataset-items",
+        "method": "POST",
+        "options": {
+          "timeout": 120000
+        },
+        "jsonBody": "{\n  \"states\": [\n    \"TX\",\n    \"FL\",\n    \"IL\"\n  ],\n  \"minPowerUnits\": 5,\n  \"maxPowerUnits\": 150,\n  \"maxResults\": 50\n}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "typeVersion": 4.2
+    },
+    {
+      "id": "40cc35bf-d6ab-4db2-aad5-e35199260b36",
+      "name": "Filter by Qualification",
+      "type": "n8n-nodes-base.filter",
+      "position": [
+        720,
+        260
+      ],
+      "parameters": {
+        "options": {},
+        "conditions": {
+          "options": {
+            "leftValue": "",
+            "caseSensitive": false,
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "7202cf65-af70-4469-8fd6-1b9eeb839ed0",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              },
+              "leftValue": "={{ $json.legalName || $json.companyName || $json.applicantCompany || $json.leadSponsorName || $json.sponsorName || $json.organizationName || $json.vendorProject || $json.domain || $json.url || \"\" }}",
+              "rightValue": ""
+            }
+          ]
+        }
+      },
+      "typeVersion": 2.2
+    },
+    {
+      "id": "89b5aaab-74ad-42aa-ae90-0c4236359b3d",
+      "name": "Deduplicate by Domain",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        960,
+        260
+      ],
+      "parameters": {
+        "jsCode": "const freeMail = new Set(['gmail.com','yahoo.com','hotmail.com','outlook.com','aol.com','icloud.com','msn.com','live.com','me.com','comcast.net','att.net','sbcglobal.net']);\nconst seen = new Set();\nconst results = [];\n\nfor (const item of $input.all()) {\n  const d = item.json || {};\n  const orgName = String(d.legalName || d.companyName || d.applicantCompany || d.leadSponsorName || d.sponsorName || d.organizationName || d.vendorProject || d.domain || '').trim();\n  let rawSite = String(d.website || d.companyWebsite || d.webaddr || d.domain || d.url || '').trim().toLowerCase();\n  const rawEmail = String(d.email || d.bestEmail || d.centralContactEmail || '').trim().toLowerCase();\n  if (!rawSite && rawEmail.includes('@')) {\n    const emailHost = rawEmail.split('@')[1];\n    if (emailHost && !freeMail.has(emailHost) && !emailHost.endsWith('.gov') && !emailHost.endsWith('.edu')) {\n      rawSite = emailHost;\n    }\n  }\n  const cleanDomain = rawSite.replace(/^https?:\\/\\//, '').replace(/^www\\./, '').split('/')[0];\n  const dedupeKey = (cleanDomain || orgName).toLowerCase();\n  if (!dedupeKey || seen.has(dedupeKey)) continue;\n  seen.add(dedupeKey);\n  results.push({ json: { ...d, _orgName: orgName, _corporateDomain: cleanDomain || '' } });\n}\nreturn results;"
+      },
+      "typeVersion": 2
+    },
+    {
+      "id": "23868d2d-39d0-40cb-9a45-0fe5bfc80c9c",
+      "name": "Post to Apify Enricher",
+      "type": "n8n-nodes-base.httpRequest",
+      "position": [
+        1260,
+        260
+      ],
+      "parameters": {
+        "url": "https://api.apify.com/v2/acts/zinjaink~b2b-company-enricher/run-sync-get-dataset-items",
+        "method": "POST",
+        "options": {
+          "timeout": 120000
+        },
+        "jsonBody": "={{ JSON.stringify({ urls: $input.all().map(i => i.json._corporateDomain).filter(Boolean).slice(0, 25), maxPagesPerDomain: 3, onlyWithEmails: false }) }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "typeVersion": 4.2
+    },
+    {
+      "id": "b3ee82a7-cf9b-40c7-844a-0e86a781a799",
+      "name": "Merge Contacts Data",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        1500,
+        260
+      ],
+      "parameters": {
+        "jsCode": "const enrichedByDomain = new Map();\nfor (const item of $input.all()) {\n  const e = item.json || {};\n  const dom = String(e.domain || e.url || '').replace(/^https?:\\/\\//, '').replace(/^www\\./, '').split('/')[0].toLowerCase();\n  if (dom) enrichedByDomain.set(dom, e);\n}\n\nconst baseItems = $('Deduplicate by Domain').all();\nreturn baseItems.map((b) => {\n  const d = b.json || {};\n  const match = d._corporateDomain ? enrichedByDomain.get(d._corporateDomain.toLowerCase()) : null;\n  const primaryEmail = d.email || d.centralContactEmail || match?.bestEmail || (Array.isArray(match?.allEmails) ? match.allEmails[0] : '') || '';\n  const primaryPhone = d.phoneFormatted || d.phone || d.centralContactPhone || '';\n  const contactPerson = d.primaryOfficer || d.contactName || d.centralContactName || d.principalInvestigator || '';\n  const signalSummary = d.outreachAngle || d.commercializationSignal || d.buyingTriggerCause || (d.powerUnits ? ('Active Fleet: ' + d.powerUnits + ' Power Units (DOT ' + d.dotNumber + ')') : '') || d.studyTitle || d.deviceName || 'Verified registry buying signal';\n  return {\n    json: {\n      organization: d._orgName,\n      contactName: contactPerson,\n      email: primaryEmail,\n      phone: primaryPhone,\n      domain: d._corporateDomain,\n      linkedinUrl: match?.linkedinUrl || '',\n      buyingSignal: signalSummary\n    }\n  };\n});"
+      },
+      "typeVersion": 2
+    },
+    {
+      "id": "508fe2c6-7e38-4105-ad64-d4b2ae11fe4a",
+      "name": "Append Leads to Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "position": [
+        1740,
+        260
+      ],
+      "parameters": {
+        "columns": {
+          "value": {},
+          "schema": [],
+          "mappingMode": "autoMapInputData",
+          "matchingColumns": []
+        },
+        "options": {},
+        "operation": "append",
+        "sheetName": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gid=0",
+          "cachedResultName": "Sheet1"
+        },
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "",
+          "cachedResultName": "B2B Buying Signal Leads"
+        }
+      },
+      "typeVersion": 4.5
+    }
+  ],
+  "active": false,
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "connections": {
+    "When Every Monday at 8AM": {
+      "main": [
+        [
+          {
+            "node": "Post to Apify FMCSA Scraper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter by Qualification": {
+      "main": [
+        [
+          {
+            "node": "Deduplicate by Domain",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Post to Apify FMCSA Scraper": {
+      "main": [
+        [
+          {
+            "node": "Filter by Qualification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Post to Apify Enricher": {
+      "main": [
+        [
+          {
+            "node": "Merge Contacts Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge Contacts Data": {
+      "main": [
+        [
+          {
+            "node": "Append Leads to Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Deduplicate by Domain": {
+      "main": [
+        [
+          {
+            "node": "Post to Apify Enricher",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

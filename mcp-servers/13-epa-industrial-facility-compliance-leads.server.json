@@ -1,12 +1,13 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "io.github.thairumwangi/epa-industrial-facility-compliance-leads",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.thairumwangi/epa-industrial-facility-leads",
+  "title": "ZinjaInk: EPA Regulated Industrial Facility & Compliance Leads",
+  "description": "Query EPA ECHO regulated manufacturing plants, environmental permits, and compliance signals.",
   "version": "1.0.0",
-  "title": "EPA Regulated Industrial Facilities and Enrich Plant Operator Domains",
-  "description": "Environmental consultants and industrial equipment reps need live facility permit and violation signals rather than static directory lists. Queries EPA ECHO facility records to surface regulated manufacturing plants, permit statuses, and inspection signals.",
+  "websiteUrl": "https://thairumwangi.github.io/zinjaink-b2b-workflows/",
   "repository": {
-    "type": "git",
-    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows",
+    "source": "github"
   },
   "remotes": [
     {

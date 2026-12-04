@@ -1,12 +1,13 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.thairumwangi/us-federal-contract-winner-leads",
+  "title": "ZinjaInk: US Federal Prime Contract Award Winner Leads",
+  "description": "Query recent USAspending federal contract winners by award value, agency, and NAICS industry.",
   "version": "1.0.0",
-  "title": "New US Federal Contract Award Winners and Enrich Prime Contractor Contacts",
-  "description": "Companies that just won a six- or seven-figure federal contract have immediate budget and hiring needs, but SAM/USAspending records rarely include executive outreach emails. Pulls recent federal contract awards from USAspending and extracts recipient organizations, award values, and NAICS codes.",
+  "websiteUrl": "https://thairumwangi.github.io/zinjaink-b2b-workflows/",
   "repository": {
-    "type": "git",
-    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows",
+    "source": "github"
   },
   "remotes": [
     {
