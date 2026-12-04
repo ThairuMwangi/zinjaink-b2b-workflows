@@ -1,22 +1,12 @@
-﻿{
-    "scripts":  {
-                    "start":  "node src/index.mjs"
-                },
-    "homepage":  "https://thairumwangi.github.io/zinjaink-b2b-workflows/",
-    "type":  "module",
+{
     "version":  "1.0.0",
-    "description":  "Model Context Protocol (MCP) server \u0026 440 n8n workflows for live FDA, FMCSA, ClinicalTrials.gov, FDIC, EPA, NIH, and B2B company email enrichment via Apify.",
-    "engines":  {
-                    "node":  "\u003e=18.0.0"
-                },
-    "name":  "zinjaink-b2b-intelligence-mcp",
-    "main":  "./src/index.mjs",
+    "name":  "zinjaink-b2b-workflows",
     "repository":  {
                        "type":  "git",
                        "url":  "https://github.com/ThairuMwangi/zinjaink-b2b-workflows.git"
                    },
-    "license":  "MIT",
-    "bin":  {
-                "zinjaink-b2b-mcp":  "./src/index.mjs"
-            }
+    "description":  "Open-source B2B buying-trigger n8n workflows, verified CSV sample datasets, and remote Apify Standby webhooks \u0026 MCP endpoints.",
+    "homepage":  "https://thairumwangi.github.io/zinjaink-b2b-workflows/",
+    "type":  "module",
+    "license":  "MIT"
 }
