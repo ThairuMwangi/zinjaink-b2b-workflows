@@ -1,7 +1,12 @@
-{
-  "name": "zinjaink-b2b-workflows",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "description": "440 B2B Buying-Trigger n8n Workflows, Sample Datasets, and Streamable HTTP MCP Servers"
+﻿{
+    "version":  "1.0.0",
+    "name":  "zinjaink-b2b-workflows",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/ThairuMwangi/zinjaink-b2b-workflows.git"
+                   },
+    "description":  "440 B2B Buying-Trigger n8n Workflows, Sample Datasets, and Streamable HTTP MCP Servers",
+    "homepage":  "https://thairumwangi.github.io/zinjaink-b2b-workflows/",
+    "type":  "module",
+    "license":  "MIT"
 }
