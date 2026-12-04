@@ -1,0 +1,103 @@
+{
+  "name": "164 // Weekly ClinicalTrials.gov MedTech Device & Diagnostic Trial Leads + Website Enricher (zinjaink/clinicaltrials-phase2-phase3-medtech-device-leads)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 164 // Weekly ClinicalTrials.gov MedTech Device & Diagnostic Trial Leads + Website Enricher (zinjaink/clinicaltrials-phase2-phase3-medtech-device-leads)\n### How it works\nRuns [clinicaltrials-phase2-phase3-medtech-device-leads](https://apify.com/zinjaink/clinicaltrials-phase2-phase3-medtech-device-leads) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-164",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "name": "Monday 8AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~clinicaltrials-phase2-phase3-medtech-device-leads/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"deviceQuery\": \"catheter implant\",\n  \"maxResults\": 25\n}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "name": "Run Apify ClinicalTrials.gov MedTech Device & Diagnostic Trial Leads",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~b2b-company-enricher/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ urls: [$json.homepageUrl || $json.websiteUrl || $json.sponsorName], maxCrawlDepth: 1 }) }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "name": "Chain Into B2B Company Enricher",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        760,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Monday 8AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run Apify ClinicalTrials.gov MedTech Device & Diagnostic Trial Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Apify ClinicalTrials.gov MedTech Device & Diagnostic Trial Leads": {
+      "main": [
+        [
+          {
+            "node": "Chain Into B2B Company Enricher",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

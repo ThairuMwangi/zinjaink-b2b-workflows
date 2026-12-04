@@ -1,0 +1,12 @@
+crateName,websiteDomain,homepageUrl,repositoryUrl,documentationUrl,totalDownloads,recentDownloads,newestVersion,description,updatedAt,scrapedAt
+unicode-ident,github.com,https://github.com/dtolnay/unicode-ident,https://github.com/dtolnay/unicode-ident,https://docs.rs/unicode-ident,1618379609,421926722,1.0.27,Determine whether characters have the XID_Start or XID_Continue properties according to Unicode Standard Annex #31,2026-10-12T04:20:27.796258Z,2026-11-01T08:43:44.328Z
+tokio,tokio.rs,https://tokio.rs,https://github.com/tokio-rs/tokio,,1134035451,284688185,1.54.1,"An event-driven, non-blocking I/O platform for writing asynchronous I/O
+backed applications.",2026-10-21T21:05:43.950213Z,2026-11-01T08:43:44.387Z
+tracing,tokio.rs,https://tokio.rs,https://github.com/tokio-rs/tracing,,995301178,248335653,0.1.44,Application-level tracing for Rust.,2025-12-18T14:26:12.360139Z,2026-11-01T08:43:44.419Z
+uuid,github.com,https://github.com/uuid-rs/uuid,https://github.com/uuid-rs/uuid,https://docs.rs/uuid,940400043,236921984,1.29.0,A library to generate and parse UUIDs.,2026-10-23T09:59:10.723650Z,2026-11-01T08:43:44.460Z
+h2,github.com,https://github.com/hyperium/h2,https://github.com/hyperium/h2,https://docs.rs/h2,934494579,210728185,0.4.20,An HTTP/2 client and server,2026-10-06T15:56:02.114071Z,2026-11-01T08:43:44.499Z
+webpki-roots,github.com,https://github.com/rustls/webpki-roots,https://github.com/rustls/webpki-roots,,879393689,237169937,1.0.11,Mozilla's CA root certificates for use with webpki,2026-10-23T08:25:08.250247Z,2026-11-01T08:43:44.530Z
+iana-time-zone,github.com,https://github.com/strawlab/iana-time-zone,https://github.com/strawlab/iana-time-zone,,780027100,192037469,0.1.65,get the IANA time zone for the current system,2026-01-28T08:40:52.528531Z,2026-11-01T08:43:44.570Z
+ucd-trie,github.com,https://github.com/BurntSushi/ucd-generate,https://github.com/BurntSushi/ucd-generate,https://docs.rs/ucd-trie,352183526,78132812,0.1.7,A trie for storing Unicode codepoint sets and maps.,2024-09-29T12:17:30.563304Z,2026-11-01T08:43:44.602Z
+libsqlite3-sys,github.com,https://github.com/rusqlite/rusqlite,https://github.com/rusqlite/rusqlite,,294359544,97465594,0.39.1,Native bindings to the libsqlite3 library,2026-10-25T05:20:35.644463Z,2026-11-01T08:43:44.640Z
+pyo3,pyo3.rs,https://pyo3.rs/,https://github.com/pyo3/pyo3,https://docs.rs/crate/pyo3/,291222139,70327413,0.30.1,Bindings to Python interpreter,2026-10-14T21:19:37.242402Z,2026-11-01T08:43:44.674Z

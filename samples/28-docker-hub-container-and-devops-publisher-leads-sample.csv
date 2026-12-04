@@ -1,0 +1,11 @@
+repoName,publisherNamespace,dockerHubUrl,pullCount,starCount,isOfficial,isAutomated,shortDescription,scrapedAt
+mcp/playwright,mcp,https://hub.docker.com/r/mcp/playwright,2596424,39,No,No,Playwright MCP server,2026-11-01T08:44:58.082Z
+mcp/grafana,mcp,https://hub.docker.com/r/mcp/grafana,1131629,22,No,No,MCP server for Grafana,2026-11-01T08:44:58.160Z
+mcp/clickhouse,mcp,https://hub.docker.com/r/mcp/clickhouse,390288,3,No,No,Official ClickHouse MCP Server,2026-11-01T08:44:58.239Z
+mcp/notion,mcp,https://hub.docker.com/r/mcp/notion,277435,37,No,No,Official Notion MCP Server,2026-11-01T08:44:58.278Z
+mcp/hackernews-mcp,mcp,https://hub.docker.com/r/mcp/hackernews-mcp,74195,1,No,No,"A Model Context Protocol (MCP) server that provides access to Hacker News stories, comments, and ...",2026-11-01T08:44:58.323Z
+mcp/dockerhub,mcp,https://hub.docker.com/r/mcp/dockerhub,179379,10,No,No,Docker Hub official MCP server,2026-11-01T08:44:58.358Z
+mcp/api-gateway,mcp,https://hub.docker.com/r/mcp/api-gateway,59780,6,No,No,A universal MCP (Model Context Protocol) server to integrate any API with Claude Desktop using on...,2026-11-01T08:44:58.391Z
+mcp/context7,mcp,https://hub.docker.com/r/mcp/context7,493077,23,No,No,Context7 MCP Server -- Up-to-date code documentation for LLMs and AI code editors,2026-11-01T08:44:58.429Z
+mcp/markitdown,mcp,https://hub.docker.com/r/mcp/markitdown,166593,5,No,No,A lightweight MCP server for calling MarkItDown.,2026-11-01T08:44:58.465Z
+mcp/dynatrace-mcp-server,mcp,https://hub.docker.com/r/mcp/dynatrace-mcp-server,309549,0,No,No,"This MCP Server allows interaction with the Dynatrace observability platform, brining real-time o...",2026-11-01T08:44:58.494Z

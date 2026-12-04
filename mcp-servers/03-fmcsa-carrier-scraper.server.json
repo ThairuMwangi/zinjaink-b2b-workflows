@@ -1,0 +1,17 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
+  "name": "io.github.thairumwangi/fmcsa-carrier-scraper",
+  "version": "1.0.0",
+  "title": "Active USDOT FMCSA Trucking Fleets and Enrich Carrier Contact Emails",
+  "description": "Commercial trucking sales teams spend hours manually searching SAFER/FMCSA filings to find mid-sized fleets with 5 to 150 trucks. Queries newly active and established USDOT motor carriers filtered by US state and power-unit fleet size.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--fmcsa-carrier-scraper.apify.actor/mcp"
+    }
+  ]
+}

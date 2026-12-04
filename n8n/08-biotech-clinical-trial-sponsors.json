@@ -1,0 +1,76 @@
+{
+  "name": "Zinjaink 08 — Biotech & Pharma Clinical Trial Sponsor Direct Contacts (Apify)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Zinjaink 08 — Biotech & Pharma Clinical Trial Sponsor Direct Contacts (Apify)\n### How it works\nRuns [biotech-clinical-trial-sponsor-leads](https://apify.com/zinjaink/biotech-clinical-trial-sponsor-leads) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-08",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger-8",
+      "name": "Daily Clinical Trial Sponsor Sync",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~biotech-clinical-trial-sponsor-leads/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"conditionOrKeyword\": \"Oncology\",\n  \"recruitmentStatuses\": [\"RECRUITING\", \"NOT_YET_RECRUITING\"],\n  \"requireContactInfo\": true,\n  \"maxResults\": 250\n}",
+        "options": {
+          "timeout": 120000
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "id": "apify-ct-scraper",
+      "name": "Zinjaink Biotech Clinical Trial Scraper (Apify)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Daily Clinical Trial Sponsor Sync": {
+      "main": [
+        [
+          {
+            "node": "Zinjaink Biotech Clinical Trial Scraper (Apify)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

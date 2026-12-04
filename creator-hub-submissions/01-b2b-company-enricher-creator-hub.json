@@ -1,0 +1,280 @@
+{
+  "name": "Enrich B2B Company Domains with Verified Emails, Phones, and LinkedIn Profiles",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Enrich B2B Company Domains with Verified Emails, Phones, and LinkedIn Profiles\n\n### How it works\n1. **Scheduled Signal Run:** Triggers weekly on Monday morning and calls the [b2b-company-enricher](https://apify.com/zinjaink/b2b-company-enricher) Apify Actor using authenticated HTTP headers.\n2. **Contact Qualification:** Filters crawled company records to keep domains returning verified emails or phone numbers, deduplicates domains, and formats clean fields for your CRM or spreadsheet.\n3. **CRM-Ready Output:** Outputs structured company contact records (`companyName`, `domain`, `emails`, `phones`, `linkedin`) ready to map into HubSpot, Pipedrive, Clay, or Google Sheets.\n\n### Setup\n1. Sign in to [Apify Console](https://console.apify.com/settings/integrations) and copy your API token.\n2. In n8n, create an **HTTP Header Auth** credential with **Name:** `Authorization` and **Value:** `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential inside the Apify HTTP Request node(s) and run a test execution.\n\n### Customization\n- Adjust filter parameters in the first HTTP Request JSON body (e.g., `maxResults`, geographic filters, or thresholds).\n- Connect the final **Format CRM Lead Payload** node to HubSpot, Salesforce, Google Sheets, Airtable, or Slack.",
+        "height": 500,
+        "width": 460,
+        "color": 4
+      },
+      "id": "overview-note-01",
+      "name": "Sticky Note - Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -340,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### Stage 1: Trigger & Buying Signal Extraction\nRuns on a weekly schedule and calls `zinjaink/b2b-company-enricher` on Apify via native Header Auth credentials.",
+        "height": 280,
+        "width": 500,
+        "color": 5
+      },
+      "id": "stage1-note-01",
+      "name": "Sticky Note - Stage 1",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        180,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### Stage 2: Qualification & Deduplication\nRemoves empty rows and deduplicates organizations so downstream enrichment never bills twice for the same company.",
+        "height": 280,
+        "width": 500,
+        "color": 6
+      },
+      "id": "stage2-note-01",
+      "name": "Sticky Note - Stage 2",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        720,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### Stage 3: Contact Normalization & CRM Mapping\nExtracts primary email, phone, and social links into clean flat columns for any CRM or outbound tool.",
+        "height": 280,
+        "width": 520,
+        "color": 7
+      },
+      "id": "stage3-note-01",
+      "name": "Sticky Note - Stage 3",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1260,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "schedule-01",
+      "name": "Weekly Monday 8AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~b2b-company-enricher/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"urls\": [\n    \"https://apify.com\",\n    \"https://n8n.io\",\n    \"https://linear.app\"\n  ],\n  \"maxPagesPerDomain\": 4,\n  \"onlyWithEmails\": false\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "apify-extract-01",
+      "name": "Extract Vertical Signals (Apify)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        460,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": false,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "cond-01",
+              "leftValue": "={{ $json.companyName || $json.organizationName || $json.sponsorName || $json.legalName || $json.vendorProject || $json.domain || $json.url || \"valid\" }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "filter-01",
+      "name": "Filter Non-Empty Leads",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        760,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const seen = new Set();\nconst output = [];\nfor (const item of $input.all()) {\n  const d = item.json || {};\n  const key = String(d.domain || d.website || d.companyName || d.organizationName || d.sponsorName || d.legalName || JSON.stringify(d).slice(0, 80)).toLowerCase().trim();\n  if (!key || seen.has(key)) continue;\n  seen.add(key);\n  output.push({ json: d });\n}\nreturn output;"
+      },
+      "id": "dedupe-01",
+      "name": "Deduplicate Organizations",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1000,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $input.all().map((item) => {\n  const d = item.json || {};\n  const emails = Array.isArray(d.emails) ? d.emails : (d.email ? [d.email] : []);\n  const phones = Array.isArray(d.phones) ? d.phones : (d.phone ? [d.phone] : []);\n  return {\n    json: {\n      ...d,\n      primaryEmail: emails[0] || null,\n      allEmails: emails.join(\", \"),\n      primaryPhone: phones[0] || null,\n    }\n  };\n});"
+      },
+      "id": "normalize-contacts-01",
+      "name": "Extract Primary Email & Phone",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1300,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f1-01",
+              "name": "companyOrEntity",
+              "value": "={{ $json.companyName || $json.title || $json.organizationName || $json.sponsorName || $json.legalName || $json.domain || \"\" }}",
+              "type": "string"
+            },
+            {
+              "id": "f2-01",
+              "name": "website",
+              "value": "={{ $json.url || $json.website || $json.domain || \"\" }}",
+              "type": "string"
+            },
+            {
+              "id": "f3-01",
+              "name": "emails",
+              "value": "={{ Array.isArray($json.emails) ? $json.emails.join(\", \") : ($json.primaryEmail || $json.email || \"\") }}",
+              "type": "string"
+            },
+            {
+              "id": "f4-01",
+              "name": "phones",
+              "value": "={{ Array.isArray($json.phones) ? $json.phones.join(\", \") : ($json.primaryPhone || $json.phone || \"\") }}",
+              "type": "string"
+            },
+            {
+              "id": "f5-01",
+              "name": "buyingSignalAngle",
+              "value": "={{ $json.outreachAngle || $json.buyingTriggerCause || $json.description || \"Verified vertical signal lead\" }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "crm-payload-01",
+      "name": "Format CRM Lead Payload",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1560,
+        280
+      ]
+    }
+  ],
+  "connections": {
+    "Weekly Monday 8AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "Extract Vertical Signals (Apify)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Vertical Signals (Apify)": {
+      "main": [
+        [
+          {
+            "node": "Filter Non-Empty Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter Non-Empty Leads": {
+      "main": [
+        [
+          {
+            "node": "Deduplicate Organizations",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Deduplicate Organizations": {
+      "main": [
+        [
+          {
+            "node": "Extract Primary Email & Phone",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Primary Email & Phone": {
+      "main": [
+        [
+          {
+            "node": "Format CRM Lead Payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

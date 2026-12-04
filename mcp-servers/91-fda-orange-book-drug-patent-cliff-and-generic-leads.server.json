@@ -1,0 +1,17 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
+  "name": "io.github.thairumwangi/fda-orange-book-drug-patent-cliff-and-generic-leads",
+  "version": "1.0.0",
+  "title": "FDA Drugs@FDA NDA and Generic ANDA Approvals with Website Contact Enrichment",
+  "description": "Generic ANDA and specialty NDA sponsors scaling commercial manufacturing need API suppliers, packaging lines, and regulatory support immediately upon approval. Extracts recent FDA NDA and generic ANDA drug approval sponsors with dosage forms, Cause & Effect urgency scores, and commercial outreach angles.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--fda-orange-book-drug-patent-cliff-and-generic-leads.apify.actor/mcp"
+    }
+  ]
+}

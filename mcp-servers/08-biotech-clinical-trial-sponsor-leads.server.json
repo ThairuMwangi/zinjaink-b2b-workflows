@@ -1,0 +1,17 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
+  "name": "io.github.thairumwangi/biotech-clinical-trial-sponsor-leads",
+  "version": "1.0.0",
+  "title": "Recruiting Biotech Clinical Trial Sponsors and Enrich Trial Contacts",
+  "description": "Biotech sponsors launching Phase 1-3 trials actively buy CRO, patient recruitment, and cold-chain services, yet trial registries scatter contact details across nested records. Queries ClinicalTrials.gov v2 for industry-sponsored recruiting trials and extracts lead sponsor names, trial phases, conditions, and study contacts.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--biotech-clinical-trial-sponsor-leads.apify.actor/mcp"
+    }
+  ]
+}

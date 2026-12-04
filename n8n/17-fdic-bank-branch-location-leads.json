@@ -1,0 +1,74 @@
+{
+  "name": "17 // Weekly FDIC Bank Branch & Regional Office Leads (zinjaink/fdic-bank-branch-and-location-leads)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 17 // Weekly FDIC Bank Branch & Regional Office Leads (zinjaink/fdic-bank-branch-and-location-leads)\n### How it works\nRuns [fdic-bank-branch-and-location-leads](https://apify.com/zinjaink/fdic-bank-branch-and-location-leads) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-17",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "name": "Monday 8AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~fdic-bank-branch-and-location-leads/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"state\": \"TX\",\n  \"mainOfficesOnly\": false,\n  \"maxItems\": 100\n}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "name": "Run Apify FDIC Branch Scraper",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        480,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Monday 8AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run Apify FDIC Branch Scraper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

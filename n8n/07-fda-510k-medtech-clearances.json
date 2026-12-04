@@ -1,0 +1,76 @@
+{
+  "name": "Zinjaink 07 — FDA 510(k) MedTech Clearance & Correspondent Leads (Apify)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Zinjaink 07 — FDA 510(k) MedTech Clearance & Correspondent Leads (Apify)\n### How it works\nRuns [fda-510k-medtech-lead-scraper](https://apify.com/zinjaink/fda-510k-medtech-lead-scraper) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-07",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger-7",
+      "name": "Daily FDA 510(k) Clearance Feed",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~fda-510k-medtech-lead-scraper/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"specialties\": [\"Orthopedic\", \"Cardiovascular\", \"Dental\", \"Radiology\"],\n  \"maxResults\": 250\n}",
+        "options": {
+          "timeout": 120000
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "id": "apify-fda-scraper",
+      "name": "Zinjaink FDA 510(k) MedTech Scraper (Apify)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Daily FDA 510(k) Clearance Feed": {
+      "main": [
+        [
+          {
+            "node": "Zinjaink FDA 510(k) MedTech Scraper (Apify)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "name": "15 // Daily Autonomous B2B Discovery + Website Enrichment Master Pipeline (zinjaink/b2b-lead-enrichment-master-pipeline)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 15 // Daily Autonomous B2B Discovery + Website Enrichment Master Pipeline (zinjaink/b2b-lead-enrichment-master-pipeline)\n### How it works\nRuns [b2b-lead-enrichment-master-pipeline](https://apify.com/zinjaink/b2b-lead-enrichment-master-pipeline) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-15",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "name": "Daily 8AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~b2b-lead-enrichment-master-pipeline/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"discoverySource\": \"IOS_PUBLISHERS\",\n  \"searchQuery\": \"b2b crm software\",\n  \"scanContactPage\": true,\n  \"maxItems\": 25\n}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "name": "Run Apify B2B Master Pipeline",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        480,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Daily 8AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run Apify B2B Master Pipeline",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

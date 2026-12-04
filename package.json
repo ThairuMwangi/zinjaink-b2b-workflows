@@ -1,0 +1,7 @@
+{
+  "name": "zinjaink-b2b-workflows",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "440 B2B Buying-Trigger n8n Workflows, Sample Datasets, and Streamable HTTP MCP Servers"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "18 // Daily FDA Active Recall & Urgent Compliance Radar (zinjaink/fda-recall-and-compliance-urgent-leads)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 18 // Daily FDA Active Recall & Urgent Compliance Radar (zinjaink/fda-recall-and-compliance-urgent-leads)\n### How it works\nRuns [fda-recall-and-compliance-urgent-leads](https://apify.com/zinjaink/fda-recall-and-compliance-urgent-leads) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-18",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "name": "Daily 7AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~fda-recall-and-compliance-urgent-leads/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"industryVertical\": \"food\",\n  \"recallStatus\": \"Ongoing\",\n  \"classification\": \"ANY\",\n  \"deduplicateByFirm\": true,\n  \"maxItems\": 50\n}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "name": "Run Apify FDA Recall Compliance Radar",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        480,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Daily 7AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "Run Apify FDA Recall Compliance Radar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

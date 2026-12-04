@@ -1,0 +1,11 @@
+manufacturerName,brandName,genericName,modelNumber,eventType,streetAddress,city,state,country,dateReceived,reportNumber,scrapedAt
+Medtronic Puerto Rico Operations Co.,Pump 1886 780G OUS BLE Pump mg/dL,"AUTOMATED INSULIN DOSING DEVICE SYSTEM, SINGLE HORMONAL CONTROL",MMT-1886,Malfunction,Ceiba Norte Ind. Park #50 Road,Juncos,,PR,20260930,2032227-2026-246719,2026-11-01T08:45:08.765Z
+BOSTON SCIENTIFIC CORPORATION,ENDOTAK RELIANCE,Implantable Lead,0148,Malfunction,4100 Hamline Avenue North,Saint Paul,MN,US,20260930,2124215-2026-51894,2026-11-01T08:45:08.819Z
+"SHIRAKAWA OLYMPUS CO., LTD.",HD CAMERA HEAD,CAMERA HEAD,OTV-S7PROH-HD-L08E,Malfunction,3-1 Okamiyama,"Nishishirakawa-Gun, Fukushima",,JA,20260930,3002808148-2026-34275,2026-11-01T08:45:08.846Z
+Abbott Medical (CRM-Sylmar),TENDRIL STS,Drug Eluting Permanent Right Ventricular (Rv) Or Right Atrial (Ra) Pacemaker Electrodes,2088TC,Malfunction,15900 Valley View Court,Sylmar,CA,US,20260930,2017865-2026-20439,2026-11-01T08:45:08.870Z
+"Dexcom, Inc.",Dexcom G7 Continuous Glucose Monitoring System,Continuous Glucose Monitor,9500-161,Malfunction,6340 Sequence Dr.,San Diego,CA,US,20260930,3004753838-2026-263339,2026-11-01T08:45:08.898Z
+Tandem Diabetes Care,t:slim X2 Insulin Pump with Control-IQ Technology,Alternate Controller Enabled Insulin Infusion Pump,1002717,Malfunction,12400 High Bluff Drive,San Diego,CA,US,20260930,3013756811-2026-177587,2026-11-01T08:45:08.934Z
+Covidien,LigaSure,"ELECTROSURGICAL, CUTTING & COAGULATION & ACCES",LF2019,Malfunction,6044 Longbow Court,BOULDER,CO,US,20260930,1717344-2026-01329,2026-11-01T08:45:08.976Z
+Olympus Vietnam Co. Ltd.,Single Use 3-Lumen Sphincterotome V,SINGLE USE 2-LUMEN SPHINCTEROTOME,KD-V411M-0730,Malfunction,"8 Street, Long Thanh Ind. Zone",Dong Nai Province,,VM,20260930,3008040402-2026-00333,2026-11-01T08:45:09.005Z
+Biosense Webster Inc,SMARTABLATE,Cardiac Ablation Percutaneous Catheter,,Malfunction,"31 Technology Drive, Suite 200",Irvine,CA,US,20260930,3013300026-2026-03209,2026-11-01T08:45:09.032Z
+"Medline Industries, LP",Medline,"METER, GLUCOSE, HARMONY,PROF.USE ONLY",,Malfunction,Three Lakes Drive,"Northfield,",IL,US,20260930,1417592-2026-53966,2026-11-01T08:45:09.068Z

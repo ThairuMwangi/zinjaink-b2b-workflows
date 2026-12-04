@@ -1,0 +1,121 @@
+{
+  "name": "317 // Weekly OpenAlex De Novo Protein Design & Folding Lab Leads + Website Enricher (zinjaink/openalex-de-novo-protein-design-and-folding-lab-leads)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 317 // Weekly OpenAlex De Novo Protein Design & Folding Lab Leads + Website Enricher (zinjaink/openalex-de-novo-protein-design-and-folding-lab-leads)\n### How it works\nRuns [openalex-de-novo-protein-design-and-folding-lab-leads](https://apify.com/zinjaink/openalex-de-novo-protein-design-and-folding-lab-leads) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-317",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "name": "Monday 8AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~openalex-de-novo-protein-design-and-folding-lab-leads/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "format",
+              "value": "json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"researchTopic\":\"protein design\",\"maxResults\":25}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "name": "1. Run OpenAlex De Novo Protein Design & Folding Lab Leads",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~b2b-company-enricher/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "format",
+              "value": "json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"companies\": [\n    {\n      \"name\": \"{{ $json.principalInvestigator || 'Target Account' }}\"\n    }\n  ],\n  \"findEmails\": true\n}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "name": "2. Chain to B2B Company Enricher",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        760,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Monday 8AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "1. Run OpenAlex De Novo Protein Design & Folding Lab Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Run OpenAlex De Novo Protein Design & Folding Lab Leads": {
+      "main": [
+        [
+          {
+            "node": "2. Chain to B2B Company Enricher",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+productBrandName,industryCategory,industryCode,productRole,reportedOutcomes,reportedReactions,reportNumber,dateCreated,scrapedAt
+GREAT VALUE VITAMIN D WHOLE MILK,Milk/Butter/Dried Milk Prod,09,SUSPECT,"Hospitalization, Visited Emergency Room, Visited a Health Care Provider, Allergic Reaction","Diarrhoea, Hospitalisation, Hypersensitivity, Nausea",2026-CFS-004653,20260331,2026-11-01T08:43:52.710Z
+NORDIC NATURALS WOMEN'S MULTIVITAMIN ONE DAILY,Vit/Min/Prot/Unconv Diet(Human/Animal),54,SUSPECT,Other Serious or Important Medical Event,"Malaise, Pharyngitis, Secretion discharge",2026-CFS-004636,20260331,2026-11-01T08:43:52.794Z
+365 WHOLE FOODS MARKET FROZEN SOCKEYE SALMON,Fishery/Seafood Prod,16,SUSPECT,Other Serious or Important Medical Event,"Diarrhoea, Nausea",2026-CFS-004625,20260331,2026-11-01T08:43:52.834Z
+TRADER JOE'S UNCURED PEPPERONI PIZZA,Mult Food Dinner/Grav/Sauce/Special,37,SUSPECT,Other Serious or Important Medical Event,"Diarrhoea, Fatigue, Food poisoning, Nausea",2026-CFS-004631,20260331,2026-11-01T08:43:52.864Z
+ONE A DAY MENS COMPLETE MULTIVITAMIN,Vit/Min/Prot/Unconv Diet(Human/Animal),54,SUSPECT,Other Serious or Important Medical Event,Choking,2026-CFS-004633,20260331,2026-11-01T08:43:52.898Z
+GRIMMWAY FARMS ORGANIC BUNNY-LUV ORGANIC BABY CUT CARROTS,Vegetables/Vegetable Products,25,SUSPECT,Other Serious or Important Medical Event,"Diarrhoea, Illness, Vomiting",2026-CFS-004626,20260331,2026-11-01T08:43:52.931Z
+NUTRAFOL WOMENS BALANCE HAIR GROWTH NUTRACEUTICAL,Vit/Min/Prot/Unconv Diet(Human/Animal),54,SUSPECT,Other Serious or Important Medical Event,"Drug-induced liver injury, Hepatic enzyme increased",2026-CFS-004660,20260331,2026-11-01T08:43:52.988Z
+BALANCE OF NATURE WHOLE PRODUCE FRUITS 90 CAPSULES,Vit/Min/Prot/Unconv Diet(Human/Animal),54,SUSPECT,"Hospitalization, Other Serious or Important Medical Event","Emergency care, Hospitalisation, Pain",2026-CFS-004658,20260331,2026-11-01T08:43:53.031Z
+PRESERVISION AREDS 2 FORMULA SOFT GELS,Vit/Min/Prot/Unconv Diet(Human/Animal),54,SUSPECT,Disability,"Fatigue, Nausea, Vomiting",2026-CFS-004669,20260331,2026-11-01T08:43:53.069Z
+MILKS,Milk/Butter/Dried Milk Prod,09,SUSPECT,"Hospitalization, Disability, Other Serious or Important Medical Event, Visited Emergency Room","Diarrhoea, Hospitalisation, Nausea, Pyrexia",2026-CFS-004652,20260331,2026-11-01T08:43:53.108Z

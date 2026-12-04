@@ -1,0 +1,11 @@
+packageName,vendorNamespace,repositoryUrl,packagistUrl,totalDownloads,starsCount,description,scrapedAt
+laravel/framework,laravel,https://github.com/laravel/framework,https://packagist.org/packages/laravel/framework,609017450,35480,The Laravel Framework.,2026-11-01T08:44:58.346Z
+spatie/laravel-permission,spatie,https://github.com/spatie/laravel-permission,https://packagist.org/packages/spatie/laravel-permission,129613827,13145,Permission handling for Laravel 12 and up,2026-11-01T08:44:58.413Z
+laravel/laravel,laravel,https://github.com/laravel/laravel,https://packagist.org/packages/laravel/laravel,66067188,85948,The skeleton application for the Laravel framework.,2026-11-01T08:44:58.463Z
+barryvdh/laravel-ide-helper,barryvdh,https://github.com/barryvdh/laravel-ide-helper,https://packagist.org/packages/barryvdh/laravel-ide-helper,150016467,15233,"Laravel IDE Helper, generates correct PHPDocs for all Facade classes, to improve auto-completion.",2026-11-01T08:44:58.536Z
+barryvdh/laravel-dompdf,barryvdh,https://github.com/barryvdh/laravel-dompdf,https://packagist.org/packages/barryvdh/laravel-dompdf,124976672,7388,A DOMPDF Wrapper for Laravel,2026-11-01T08:44:58.566Z
+barryvdh/laravel-debugbar,barryvdh,https://github.com/fruitcake/laravel-debugbar,https://packagist.org/packages/barryvdh/laravel-debugbar,148092904,19596,PHP Debugbar integration for Laravel,2026-11-01T08:44:58.599Z
+nunomaduro/collision,nunomaduro,https://github.com/nunomaduro/collision,https://packagist.org/packages/nunomaduro/collision,408592214,4679,Cli error handling for console/command-line PHP applications.,2026-11-01T08:44:58.631Z
+maatwebsite/excel,maatwebsite,https://github.com/SpartnerNL/Laravel-Excel,https://packagist.org/packages/maatwebsite/excel,180652914,12937,Supercharged Excel exports and imports in Laravel,2026-11-01T08:44:58.674Z
+laravel/tinker,laravel,https://github.com/laravel/tinker,https://packagist.org/packages/laravel/tinker,517215517,7473,Powerful REPL for the Laravel framework.,2026-11-01T08:44:58.737Z
+laravel/socialite,laravel,https://github.com/laravel/socialite,https://packagist.org/packages/laravel/socialite,133257941,5831,Laravel wrapper around OAuth 1 & OAuth 2 libraries.,2026-11-01T08:44:58.774Z

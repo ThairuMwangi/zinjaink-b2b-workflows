@@ -1,0 +1,76 @@
+{
+  "name": "Zinjaink 03 — USDOT FMCSA Trucking Fleet & Officer Email Lead Sync (Apify)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Zinjaink 03 — USDOT FMCSA Trucking Fleet & Officer Email Lead Sync (Apify)\n### How it works\nRuns [fmcsa-carrier-scraper](https://apify.com/zinjaink/fmcsa-carrier-scraper) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-03",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger-3",
+      "name": "Daily FMCSA Fleet Feed",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~fmcsa-carrier-scraper/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"states\": [\"TX\", \"FL\", \"CA\"],\n  \"minPowerUnits\": 5,\n  \"maxPowerUnits\": 100,\n  \"requireEmail\": true,\n  \"maxResults\": 250\n}",
+        "options": {
+          "timeout": 120000
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "id": "apify-fmcsa-scraper",
+      "name": "Zinjaink FMCSA Carrier Scraper (Apify)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Daily FMCSA Fleet Feed": {
+      "main": [
+        [
+          {
+            "node": "Zinjaink FMCSA Carrier Scraper (Apify)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

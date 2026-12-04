@@ -1,0 +1,11 @@
+researcherName,currentInstitution,institutionType,countryCode,hIndex,i10Index,citedByCount,worksCount,orcidUrl,openAlexId,scrapedAt
+Ahmedin Jemal,American Cancer Society,nonprofit,US,173,534,742775,1113,https://orcid.org/0000-0002-0000-4111,https://openalex.org/A5009198168,2026-11-01T08:43:57.389Z
+Eric S. Lander,Broad Institute,nonprofit,US,308,644,668563,1105,https://orcid.org/0000-0003-2662-4631,https://openalex.org/A5020748592,2026-11-01T08:43:57.449Z
+Kaiming He,Google DeepMind (United Kingdom),company,GB,80,94,591897,125,https://orcid.org/0000-0001-7318-9658,https://openalex.org/A5100700361,2026-11-01T08:43:57.489Z
+Christopher J L Murray,University of Washington,education,US,264,682,573996,932,https://orcid.org/0000-0002-4930-9450,https://openalex.org/A5102733391,2026-11-01T08:43:57.528Z
+Rebecca L. Siegel,American Cancer Society,nonprofit,US,92,150,566438,281,https://orcid.org/0000-0001-5247-8522,https://openalex.org/A5047300895,2026-11-01T08:43:57.561Z
+Geoffrey E. Hinton,Microsoft (United States),company,US,150,327,531703,556,,https://openalex.org/A5108093963,2026-11-01T08:43:57.593Z
+Yoshua Bengio,Canadian Institute for Advanced Research,facility,CA,201,713,519942,1560,https://orcid.org/0000-0002-9322-3515,https://openalex.org/A5086198262,2026-11-01T08:43:57.632Z
+Zhong Lin Wang,Georgia Institute of Technology,education,US,323,2726,479909,3830,https://orcid.org/0000-0002-5530-0380,https://openalex.org/A5100376569,2026-11-01T08:43:57.664Z
+Walter Churchill Willett,Brigham and Women's Hospital,healthcare,US,345,2136,479431,3526,https://orcid.org/0000-0003-1458-7597,https://openalex.org/A5083991449,2026-11-01T08:43:57.709Z
+Theo Vos,University of Washington,education,US,220,514,472060,898,https://orcid.org/0000-0002-5690-5365,https://openalex.org/A5007119101,2026-11-01T08:43:57.748Z

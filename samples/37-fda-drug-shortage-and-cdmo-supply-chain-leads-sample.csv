@@ -1,0 +1,11 @@
+companyName,contactPhone,genericDrugName,therapeuticCategory,dosageForm,shortageStatus,shortageReason,packageNdc,updateDate,scrapedAt
+Milla Pharmaceuticals,833-251-8463,Sodium Acetate Injection,"Endocrinology/Metabolism, Gastroenterology, Pediatric, Total Parenteral Nutrition",Injection,Current,Other,71357-009-10,10/15/2026,2026-11-01T08:43:51.919Z
+"Fresenius Kabi USA, LLC",888-386-1300,Furosemide Injection,Cardiovascular,Injection,Current,Available,63323-280-02,10/15/2026,2026-11-01T08:43:51.976Z
+Takeda Pharmaceuticals USA Inc.,877-TAKEDA-7 (1-877-825-3327),Lisdexamfetamine Dimesylate Capsule,Psychiatry,Capsule,Current,Available,59417-107-10,10/15/2026,2026-11-01T08:43:52.008Z
+"Fresenius Kabi USA, LLC",888-386-1300,Midazolam Hydrochloride Injection,"Anesthesia, Neurology",Injection,Current,Demand increase for the drug,76045-211-20,10/15/2026,2026-11-01T08:43:52.050Z
+Accord Healthcare Inc.,"866-941-7875, option 2",Methotrexate Sodium Injection,"Rheumatology, Oncology",Injection,Current,Available,16729-277-30,10/17/2026,2026-11-01T08:43:52.086Z
+Sandoz Inc.,800-525-8747,"Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",Psychiatry,Tablet,Current,Available,0185-0853-01,10/21/2026,2026-11-01T08:43:52.148Z
+Aurobindo Pharma USA,866-850-2876,Clonazepam Tablet,"Neurology, Pediatric, Psychiatry",Tablet,Current,Available,59651-722-01,10/02/2026,2026-11-01T08:43:52.203Z
+"Teva Pharmaceuticals USA, Inc.",800-545-8800,Lisdexamfetamine Dimesylate Capsule,Psychiatry,Capsule,Current,Available,0480-3564-01,10/15/2026,2026-11-01T08:43:52.241Z
+"Hospira, Inc., a Pfizer Company",844-646-4398,Sodium Bicarbonate Injection,"Endocrinology/Metabolism, Gastroenterology, Pediatric",Injection,Current,Available,0409-6625-14,10/21/2026,2026-11-01T08:43:52.296Z
+"Trigen Laboratories, LLC",800-541-4802,"Methylphenidate Hydrochloride Tablet, Extended Release",Psychiatry,Tablet,Current,Demand increase for the drug,13811-706-10,10/16/2026,2026-11-01T08:43:52.324Z

@@ -1,0 +1,76 @@
+{
+  "name": "Zinjaink 05 — Daily ATS Hiring Intent & Tech Stack Radar (Apify)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Zinjaink 05 — Daily ATS Hiring Intent & Tech Stack Radar (Apify)\n### How it works\nRuns [ats-job-and-hiring-intent-scraper](https://apify.com/zinjaink/ats-job-and-hiring-intent-scraper) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-05",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger-5",
+      "name": "Daily Hiring Intent Radar",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~ats-job-and-hiring-intent-scraper/run-sync-get-dataset-items",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"includeBuiltInTechDirectory\": true,\n  \"roleKeywords\": [\"Account Executive\", \"RevOps\", \"Data Engineer\", \"Security\"],\n  \"maxResults\": 250\n}",
+        "options": {
+          "timeout": 120000
+        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "id": "apify-ats-scraper",
+      "name": "Zinjaink ATS Job & Hiring Intent Scraper (Apify)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Daily Hiring Intent Radar": {
+      "main": [
+        [
+          {
+            "node": "Zinjaink ATS Job & Hiring Intent Scraper (Apify)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

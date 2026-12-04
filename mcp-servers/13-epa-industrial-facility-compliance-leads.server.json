@@ -1,0 +1,17 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
+  "name": "io.github.thairumwangi/epa-industrial-facility-compliance-leads",
+  "version": "1.0.0",
+  "title": "EPA Regulated Industrial Facilities and Enrich Plant Operator Domains",
+  "description": "Environmental consultants and industrial equipment reps need live facility permit and violation signals rather than static directory lists. Queries EPA ECHO facility records to surface regulated manufacturing plants, permit statuses, and inspection signals.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--epa-industrial-facility-compliance-leads.apify.actor/mcp"
+    }
+  ]
+}

@@ -1,0 +1,1401 @@
+# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-04)
+
+## #01 B2B Company, Contact, Tech Stack & Buying Signal Enricher
+- Store URL: https://apify.com/zinjaink/b2b-company-enricher
+- REST Webhook: https://zinjaink--b2b-company-enricher.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--b2b-company-enricher.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--b2b-company-enricher.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/01-b2b-company-enricher-pipeline.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/01-b2b-company-enricher-sample.csv
+- Summary: Ultra-fast HTTP B2B domain enricher for Clay, n8n, Make, and cold outreach. Extracts verified emails (including Cloudflare-obfuscated emails), phone numbers, LinkedIn/social profiles, 35+ tech stack & ad pixel signatures, ATS/hiring signals, pricing pages, and a 0-100 Lead Quality Score.
+
+## #02 Shopify Store Intelligence, Catalog & Contact Enricher
+- Store URL: https://apify.com/zinjaink/shopify-store-intelligence
+- REST Webhook: https://zinjaink--shopify-store-intelligence.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--shopify-store-intelligence.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--shopify-store-intelligence.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/02-shopify-agency-lead-pipeline.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/02-shopify-store-intelligence-sample.csv
+- Summary: High-speed HTTP Shopify store analyzer & lead enricher for e-commerce agencies and Clay. Extracts catalog pricing stats, 30+ installed Shopify apps & ad pixels, missing growth triggers, social profiles, and verified contact emails.
+
+## #03 FMCSA Trucking & Motor Carrier Lead Scraper (USDOT/MC)
+- Store URL: https://apify.com/zinjaink/fmcsa-carrier-scraper
+- REST Webhook: https://zinjaink--fmcsa-carrier-scraper.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fmcsa-carrier-scraper.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fmcsa-carrier-scraper.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/03-fmcsa-trucking-fleet-daily-sync.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/03-texas-fmcsa-trucking-fleets-sample.csv
+- Summary: Extract verified US trucking & freight carrier leads from official USDOT FMCSA records. Filter by state, fleet size (trucks/drivers), cargo type, and active status. Outputs owner/officer names, emails, phones, DOT/MC numbers, safety ratings, and fleet counts.
+
+## #04 US Healthcare, Dental & Medical Practice NPI Lead Scraper
+- Store URL: https://apify.com/zinjaink/us-healthcare-npi-lead-scraper
+- REST Webhook: https://zinjaink--us-healthcare-npi-lead-scraper.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--us-healthcare-npi-lead-scraper.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--us-healthcare-npi-lead-scraper.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/04-us-healthcare-npi-clinic-owners.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/04-texas-dental-clinic-owners-npi2-sample.csv
+- Summary: Extract verified US dental clinics, medical practices, chiropractors, and healthcare organizations from the official NPPES NPI Registry. Outputs Practice Owner / Authorized Official names, titles, direct phone numbers, NPI numbers, specialty taxonomies, and addresses.
+
+## #05 Greenhouse, Ashby & Lever Job + B2B Hiring Intent Scraper
+- Store URL: https://apify.com/zinjaink/ats-job-and-hiring-intent-scraper
+- REST Webhook: https://zinjaink--ats-job-and-hiring-intent-scraper.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--ats-job-and-hiring-intent-scraper.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--ats-job-and-hiring-intent-scraper.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/05-ats-hiring-intent-daily-radar.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/05-b2b-ats-hiring-intent-leads-sample.csv
+- Summary: Scrape live job postings, salary ranges, remote status, and 60+ B2B tech stack & buying-intent signals (Snowflake, Salesforce, HubSpot, AWS, SOC2) from Greenhouse, Ashby, and Lever career boards via fast HTTP JSON APIs.
+
+## #06 US Federal Contract & Grant Winner Lead Scraper (USASpending)
+- Store URL: https://apify.com/zinjaink/us-federal-contract-winner-leads
+- REST Webhook: https://zinjaink--us-federal-contract-winner-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--us-federal-contract-winner-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--us-federal-contract-winner-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/06-us-federal-contract-winners.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/06-us-federal-contract-winners-sample.csv
+- Summary: Extract B2B companies that recently won $50K-$50M+ US Federal Contracts or SBIR Grants from the official USASpending.gov API. Filter by keyword (AI, Cyber, Construction, Medical), state, agency, and award amount.
+
+## #07 FDA 510(k) Medical Device Clearance & MedTech Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-510k-medtech-lead-scraper
+- REST Webhook: https://zinjaink--fda-510k-medtech-lead-scraper.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-510k-medtech-lead-scraper.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-510k-medtech-lead-scraper.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/07-fda-510k-medtech-clearances.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/07-fda-510k-medtech-clearances-sample.csv
+- Summary: Extract newly cleared medical device manufacturers, named regulatory correspondent contacts, specialty panels (Dental, Orthopedic, Cardiovascular, Radiology), and addresses from the official OpenFDA 510(k) API.
+
+## #08 Biotech & Pharma Clinical Trial Sponsor Lead Scraper
+- Store URL: https://apify.com/zinjaink/biotech-clinical-trial-sponsor-leads
+- REST Webhook: https://zinjaink--biotech-clinical-trial-sponsor-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--biotech-clinical-trial-sponsor-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--biotech-clinical-trial-sponsor-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/08-biotech-clinical-trial-sponsors.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/08-biotech-clinical-trial-sponsors-sample.csv
+- Summary: Extract active Biotech, Pharma, and MedTech clinical trial sponsors with direct Central Contact emails, phone numbers, Principal Investigators, trial phase, and therapeutic area from the ClinicalTrials.gov v2 API.
+
+## #09 FDIC Commercial & Community Bank Lead Scraper (BankFind API)
+- Store URL: https://apify.com/zinjaink/fdic-bank-and-financial-institution-leads
+- REST Webhook: https://zinjaink--fdic-bank-and-financial-institution-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fdic-bank-and-financial-institution-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fdic-bank-and-financial-institution-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/09-fdic-commercial-bank-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/09-fdic-commercial-banks-sample.csv
+- Summary: Extract active US commercial and community banks from the official FDIC BankFind API with website domains, total assets, deposits, net income, ROA, branch counts, and lending specialization.
+
+## #10 IRS 990 Nonprofit, Charity & Foundation Lead Scraper
+- Store URL: https://apify.com/zinjaink/irs-990-nonprofit-and-foundation-leads
+- REST Webhook: https://zinjaink--irs-990-nonprofit-and-foundation-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--irs-990-nonprofit-and-foundation-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--irs-990-nonprofit-and-foundation-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/10-irs-990-nonprofit-foundation-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/10-irs-990-nonprofit-foundations-sample.csv
+- Summary: Extract US 501(c)(3) nonprofits, private foundations, hospitals, and universities from IRS Form 990 data with annual revenue, total assets, expenses, EIN, NTEE mission category, and Form 990 PDF links.
+
+## #11 FDA Drug & Pharma Manufacturer Lead Scraper (OpenFDA)
+- Store URL: https://apify.com/zinjaink/fda-drug-and-pharma-manufacturer-leads
+- REST Webhook: https://zinjaink--fda-drug-and-pharma-manufacturer-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-drug-and-pharma-manufacturer-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-drug-and-pharma-manufacturer-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/11-fda-pharma-manufacturer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/11-fda-pharma-manufacturer-leads-sample.csv
+- Summary: Extract verified pharmaceutical companies, biotech sponsors, and OTC drug labelers from the official OpenFDA National Drug Code (NDC) registry. Filter by marketing category (NDA, ANDA, BLA, OTC), dosage form, keyword, or manufacturer.
+
+## #12 Global University, Hospital & Research Institute Leads
+- Store URL: https://apify.com/zinjaink/global-university-and-research-institute-leads
+- REST Webhook: https://zinjaink--global-university-and-research-institute-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--global-university-and-research-institute-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--global-university-and-research-institute-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/12-global-university-research-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/12-global-university-research-leads-sample.csv
+- Summary: Extract 108,000+ universities, colleges, teaching hospitals, research institutes, and R&D centers worldwide with verified website domains, location, established year, and institution type.
+
+## #13 US EPA Industrial Facility & Compliance Lead Scraper
+- Store URL: https://apify.com/zinjaink/epa-industrial-facility-compliance-leads
+- REST Webhook: https://zinjaink--epa-industrial-facility-compliance-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--epa-industrial-facility-compliance-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--epa-industrial-facility-compliance-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/13-epa-industrial-facility-compliance-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/13-epa-industrial-facility-leads-sample.csv
+- Summary: Extract active US manufacturing plants, chemical & energy facilities, and industrial permit holders from the official US EPA ECHO registry. Filter by state, city, NAICS industry code, major facility status, or environmental compliance violations.
+
+## #14 iOS App Publisher & Mobile SaaS Lead Scraper (Domains)
+- Store URL: https://apify.com/zinjaink/ios-app-publisher-and-saas-lead-scraper
+- REST Webhook: https://zinjaink--ios-app-publisher-and-saas-lead-scraper.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--ios-app-publisher-and-saas-lead-scraper.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--ios-app-publisher-and-saas-lead-scraper.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/14-ios-app-publisher-saas-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/14-ios-app-publisher-saas-leads-sample.csv
+- Summary: Extract verified iOS app publishers, corporate seller entities, official website domains, user rating counts, version cadence, and agency opportunity signals (ASO, mobile growth, and maintenance leads).
+
+## #15 B2B Lead Discovery & Website Enrichment Master Pipeline
+- Store URL: https://apify.com/zinjaink/b2b-lead-enrichment-master-pipeline
+- REST Webhook: https://zinjaink--b2b-lead-enrichment-master-pipeline.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--b2b-lead-enrichment-master-pipeline.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--b2b-lead-enrichment-master-pipeline.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/15-b2b-master-enrichment-pipeline.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/15-b2b-master-enrichment-pipeline-sample.csv
+- Summary: Discover companies across FDIC Banks, iOS App Publishers, or Universities/Hospitals—or supply your own domains—and automatically enrich their live websites with decoded Cloudflare emails, phone numbers, social links, hiring ATS links, and 35+ tech stack signals in one run.
+
+## #16 FDA Medical Device Manufacturer & Establishment Leads
+- Store URL: https://apify.com/zinjaink/fda-medical-device-establishment-leads
+- REST Webhook: https://zinjaink--fda-medical-device-establishment-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-medical-device-establishment-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-medical-device-establishment-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/16-fda-medical-device-establishment-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/16-fda-device-establishment-leads-sample.csv
+- Summary: Extract 336,000+ FDA-registered medical device manufacturers, contract manufacturers, sterilizers, and importers with Owner/Operator company details, facility address, and device specialty.
+
+## #17 FDIC Bank Branch & Regional Office Location Lead Scraper
+- Store URL: https://apify.com/zinjaink/fdic-bank-branch-and-location-leads
+- REST Webhook: https://zinjaink--fdic-bank-branch-and-location-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fdic-bank-branch-and-location-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fdic-bank-branch-and-location-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/17-fdic-bank-branch-location-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/17-fdic-bank-branch-location-leads-sample.csv
+- Summary: Extract 80,000+ physical US bank branches and regional headquarters from the official FDIC BankFind Locations API with street address, city, county, ZIP, established date, and coordinates.
+
+## #18 FDA Recall & Urgent Regulatory Compliance Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-recall-and-compliance-urgent-leads
+- REST Webhook: https://zinjaink--fda-recall-and-compliance-urgent-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-recall-and-compliance-urgent-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-recall-and-compliance-urgent-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/18-fda-recall-compliance-urgent-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/18-fda-recall-compliance-urgent-leads-sample.csv
+- Summary: Extract companies managing active Class I, II, or III FDA product recalls across Food, Medical Devices, and Pharmaceuticals. High-urgency B2B leads for QA consultants, regulatory law firms, and 3PL logistics.
+
+## #19 DevTools, AI SDK & Open-Source Publisher Leads (Emails)
+- Store URL: https://apify.com/zinjaink/npm-devtools-and-sdk-publisher-leads
+- REST Webhook: https://zinjaink--npm-devtools-and-sdk-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--npm-devtools-and-sdk-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--npm-devtools-and-sdk-publisher-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/19-npm-devtools-sdk-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/19-npm-devtools-sdk-publisher-leads-sample.csv
+- Summary: Extract verified DevTools, AI SDK, and B2B API publishers from the official NPM Registry with direct developer/founder email addresses, homepage domains, GitHub repositories, and monthly download velocity.
+
+## #20 Corporate R&D Lab & Deep-Tech Company Lead Scraper
+- Store URL: https://apify.com/zinjaink/corporate-rd-and-innovation-lab-leads
+- REST Webhook: https://zinjaink--corporate-rd-and-innovation-lab-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--corporate-rd-and-innovation-lab-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--corporate-rd-and-innovation-lab-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/20-corporate-rd-innovation-lab-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/20-corporate-rd-innovation-lab-leads-sample.csv
+- Summary: Extract 35,000+ corporate R&D centers, biotech innovators, and enterprise research labs worldwide with official website domains, publication output, citation impact, and location.
+
+## #21 WordPress Plugin & B2B Agency Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/wordpress-plugin-and-agency-publisher-leads
+- REST Webhook: https://zinjaink--wordpress-plugin-and-agency-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--wordpress-plugin-and-agency-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--wordpress-plugin-and-agency-publisher-leads.apify.actor/mcp
+- Price: $0.015 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/21-wordpress-plugin-and-agency-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/21-wordpress-plugin-and-agency-publisher-leads-sample.csv
+- Summary: Extract commercial WordPress plugin publishers, software agencies, official website domains, active install counts, support thread metrics, and ratings from the official WordPress Plugin Registry.
+
+## #22 WordPress Theme & Web Design Studio Lead Scraper
+- Store URL: https://apify.com/zinjaink/wordpress-theme-and-design-studio-leads
+- REST Webhook: https://zinjaink--wordpress-theme-and-design-studio-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--wordpress-theme-and-design-studio-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--wordpress-theme-and-design-studio-leads.apify.actor/mcp
+- Price: $0.015 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/22-wordpress-theme-and-design-studio-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/22-wordpress-theme-and-design-studio-leads-sample.csv
+- Summary: Extract commercial WordPress theme studios, front-end design agencies, external support portals, preview URLs, and review scores from the official WordPress Theme Directory API.
+
+## #23 Browser Extension & SaaS Add-on Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/browser-extension-and-saas-addon-publisher-leads
+- REST Webhook: https://zinjaink--browser-extension-and-saas-addon-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--browser-extension-and-saas-addon-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--browser-extension-and-saas-addon-publisher-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/23-browser-extension-and-saas-addon-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/23-browser-extension-and-saas-addon-publisher-leads-sample.csv
+- Summary: Extract browser extension publishers, productivity SaaS teams, direct support emails, official homepage domains, daily active users, and weekly download metrics from the Mozilla Add-ons v5 API.
+
+## #24 RubyGems & Rails B2B SaaS Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/rubygems-and-rails-saas-publisher-leads
+- REST Webhook: https://zinjaink--rubygems-and-rails-saas-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--rubygems-and-rails-saas-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--rubygems-and-rails-saas-publisher-leads.apify.actor/mcp
+- Price: $0.015 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/24-rubygems-and-rails-saas-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/24-rubygems-and-rails-saas-publisher-leads-sample.csv
+- Summary: Extract Ruby on Rails SDKs, FinTech API publishers, and Ruby engineering teams from the official RubyGems Registry with corporate homepage URLs, GitHub repositories, authors, and download counts.
+
+## #25 Rust Crates & Systems Infrastructure Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/rust-crates-and-systems-software-publisher-leads
+- REST Webhook: https://zinjaink--rust-crates-and-systems-software-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--rust-crates-and-systems-software-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--rust-crates-and-systems-software-publisher-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/25-rust-crates-and-systems-software-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/25-rust-crates-and-systems-software-publisher-leads-sample.csv
+- Summary: Extract high-performance Rust, WebAssembly, AI runtime, and systems infrastructure software publishers from the official Crates.io Registry with corporate domains, GitHub repos, and download metrics.
+
+## #26 Packagist PHP, Laravel & E-Commerce Agency Lead Scraper
+- Store URL: https://apify.com/zinjaink/packagist-php-and-laravel-agency-publisher-leads
+- REST Webhook: https://zinjaink--packagist-php-and-laravel-agency-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--packagist-php-and-laravel-agency-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--packagist-php-and-laravel-agency-publisher-leads.apify.actor/mcp
+- Price: $0.015 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/26-packagist-php-and-laravel-agency-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/26-packagist-php-and-laravel-agency-publisher-leads-sample.csv
+- Summary: Extract PHP, Laravel, Symfony, Magento, and Shopware package publishers and digital agencies from the official Packagist Registry with GitHub repositories, vendor namespaces, and download counts.
+
+## #27 NuGet .NET & C# Enterprise Software Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/nuget-dotnet-enterprise-software-publisher-leads
+- REST Webhook: https://zinjaink--nuget-dotnet-enterprise-software-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nuget-dotnet-enterprise-software-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nuget-dotnet-enterprise-software-publisher-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/27-nuget-dotnet-enterprise-software-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/27-nuget-dotnet-enterprise-software-publisher-leads-sample.csv
+- Summary: Extract enterprise .NET, C#, and Azure SDK publishers from the official Microsoft NuGet Search API with verified publisher status, owner handles, project URLs, and total download counts.
+
+## #28 Docker Hub Container & Cloud-Native DevOps Publisher Leads
+- Store URL: https://apify.com/zinjaink/docker-hub-container-and-devops-publisher-leads
+- REST Webhook: https://zinjaink--docker-hub-container-and-devops-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--docker-hub-container-and-devops-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--docker-hub-container-and-devops-publisher-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/28-docker-hub-container-and-devops-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/28-docker-hub-container-and-devops-publisher-leads-sample.csv
+- Summary: Extract cloud-native software vendors, AI container publishers, and DevOps infrastructure teams from the Docker Hub Registry API with pull counts, star ratings, and namespace metadata.
+
+## #29 Hugging Face AI Lab & Model Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/huggingface-ai-model-and-lab-publisher-leads
+- REST Webhook: https://zinjaink--huggingface-ai-model-and-lab-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--huggingface-ai-model-and-lab-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--huggingface-ai-model-and-lab-publisher-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/29-huggingface-ai-model-and-lab-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/29-huggingface-ai-model-and-lab-publisher-leads-sample.csv
+- Summary: Extract AI startups, research labs, and enterprise ML teams publishing open-weight LLMs, multimodal, and audio models on Hugging Face with organization names, downloads, likes, and pipeline tags.
+
+## #30 Hugging Face AI Space & GenAI App Builder Lead Scraper
+- Store URL: https://apify.com/zinjaink/huggingface-ai-space-and-app-builder-leads
+- REST Webhook: https://zinjaink--huggingface-ai-space-and-app-builder-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--huggingface-ai-space-and-app-builder-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--huggingface-ai-space-and-app-builder-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/30-huggingface-ai-space-and-app-builder-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/30-huggingface-ai-space-and-app-builder-leads-sample.csv
+- Summary: Extract GenAI startups and engineering teams deploying interactive AI Spaces (Gradio, Streamlit, Docker) on Hugging Face with organization profiles, live subdomains, likes, and trending scores.
+
+## #31 Web3, DeFi & Crypto Protocol Founder & Treasury Lead Scraper
+- Store URL: https://apify.com/zinjaink/web3-defi-protocol-and-tvl-founder-leads
+- REST Webhook: https://zinjaink--web3-defi-protocol-and-tvl-founder-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--web3-defi-protocol-and-tvl-founder-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--web3-defi-protocol-and-tvl-founder-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/31-web3-defi-protocol-and-tvl-founder-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/31-web3-defi-protocol-and-tvl-founder-leads-sample.csv
+- Summary: Extract 4,000+ funded Web3, DeFi, RWA, and L1/L2 blockchain protocols from the DefiLlama Registry with official website domains, X/Twitter handles, Total Value Locked (TVL), and audit status.
+
+## #32 US Credit Union & Member Financial Institution Lead Scraper
+- Store URL: https://apify.com/zinjaink/us-credit-union-and-member-bank-leads
+- REST Webhook: https://zinjaink--us-credit-union-and-member-bank-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--us-credit-union-and-member-bank-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--us-credit-union-and-member-bank-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/32-us-credit-union-and-member-bank-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/32-us-credit-union-and-member-bank-leads-sample.csv
+- Summary: Extract state-chartered US credit unions and member financial institutions from official IRS 501(c)(14) Form 990 filings with EINs, total assets, annual revenue, city, and state.
+
+## #33 US Trade Association & Chamber of Commerce B2B Lead Scraper
+- Store URL: https://apify.com/zinjaink/us-trade-association-and-chamber-of-commerce-leads
+- REST Webhook: https://zinjaink--us-trade-association-and-chamber-of-commerce-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--us-trade-association-and-chamber-of-commerce-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--us-trade-association-and-chamber-of-commerce-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/33-us-trade-association-and-chamber-of-commerce-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/33-us-trade-association-and-chamber-of-commerce-leads-sample.csv
+- Summary: Extract 501(c)(6) industry trade associations, chambers of commerce, real estate boards, and professional business leagues across the United States from official IRS Form 990 filings.
+
+## #34 US Country Club, Golf & Yacht Club B2B Lead Scraper
+- Store URL: https://apify.com/zinjaink/us-country-club-and-private-recreation-club-leads
+- REST Webhook: https://zinjaink--us-country-club-and-private-recreation-club-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--us-country-club-and-private-recreation-club-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--us-country-club-and-private-recreation-club-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/34-us-country-club-and-private-recreation-club-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/34-us-country-club-and-private-recreation-club-leads-sample.csv
+- Summary: Extract private 501(c)(7) country clubs, golf clubs, yacht clubs, and athletic clubs across the United States from IRS Form 990 filings for hospitality, turf, POS, and luxury vendor outreach.
+
+## #35 Global Science, Biotech & Philanthropy Funder Lead Scraper
+- Store URL: https://apify.com/zinjaink/global-science-and-philanthropy-funder-leads
+- REST Webhook: https://zinjaink--global-science-and-philanthropy-funder-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--global-science-and-philanthropy-funder-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--global-science-and-philanthropy-funder-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/35-global-science-and-philanthropy-funder-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/35-global-science-and-philanthropy-funder-leads-sample.csv
+- Summary: Extract 32,000+ global scientific foundations, philanthropic grantmakers, and corporate R&D funding bodies from the OpenAlex Funders API with official website domains, grant counts, and citation metrics.
+
+## #36 FDA PMA Class III Medical Device Sponsor Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-pma-class-iii-medical-device-sponsor-leads
+- REST Webhook: https://zinjaink--fda-pma-class-iii-medical-device-sponsor-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-pma-class-iii-medical-device-sponsor-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-pma-class-iii-medical-device-sponsor-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/36-fda-pma-class-iii-medical-device-sponsor-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/36-fda-pma-class-iii-medical-device-sponsor-leads-sample.csv
+- Summary: Extract high-capital Class III medical device sponsors and manufacturers winning FDA Premarket Approval (PMA) with street addresses, trade names, medical specialties, and approval dates.
+
+## #37 FDA Drug Shortage & Pharma Supply-Chain Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-drug-shortage-and-cdmo-supply-chain-leads
+- REST Webhook: https://zinjaink--fda-drug-shortage-and-cdmo-supply-chain-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-drug-shortage-and-cdmo-supply-chain-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-drug-shortage-and-cdmo-supply-chain-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/37-fda-drug-shortage-and-cdmo-supply-chain-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/37-fda-drug-shortage-and-cdmo-supply-chain-leads-sample.csv
+- Summary: Extract pharmaceutical companies experiencing active FDA drug shortages with direct company phone numbers (contact_info), therapeutic categories, shortage reasons, and NDC codes.
+
+## #38 FDA MedTech MDR Adverse Event & QA Compliance Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-adverse-event-and-pharmacovigilance-leads
+- REST Webhook: https://zinjaink--fda-adverse-event-and-pharmacovigilance-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-adverse-event-and-pharmacovigilance-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-adverse-event-and-pharmacovigilance-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/38-fda-adverse-event-and-pharmacovigilance-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/38-fda-adverse-event-and-pharmacovigilance-leads-sample.csv
+- Summary: Extract medical device manufacturers filing FDA MDR adverse event and malfunction reports with manufacturer names, headquarters addresses, device brands, and event classifications.
+
+## #39 FDA Animal Health & Veterinary Pharma Manufacturer Leads
+- Store URL: https://apify.com/zinjaink/fda-animal-health-and-veterinary-pharma-leads
+- REST Webhook: https://zinjaink--fda-animal-health-and-veterinary-pharma-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-animal-health-and-veterinary-pharma-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-animal-health-and-veterinary-pharma-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/39-fda-animal-health-and-veterinary-pharma-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/39-fda-animal-health-and-veterinary-pharma-leads-sample.csv
+- Summary: Extract veterinary pharmaceutical, pet therapeutics, and animal health manufacturers from the official OpenFDA Center for Veterinary Medicine (CVM) API with brand names, active ingredients, and target species.
+
+## #40 FDA Food, Dietary Supplement & Cosmetic Safety Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-food-dietary-supplement-and-cosmetic-leads
+- REST Webhook: https://zinjaink--fda-food-dietary-supplement-and-cosmetic-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-food-dietary-supplement-and-cosmetic-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-food-dietary-supplement-and-cosmetic-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/40-fda-food-dietary-supplement-and-cosmetic-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/40-fda-food-dietary-supplement-and-cosmetic-leads-sample.csv
+- Summary: Extract dietary supplement, functional food, beverage, and cosmetic product brands from the FDA CAERS Registry for toxicology lab testing, cGMP compliance, and product liability outreach.
+
+## #41 NIH SBIR/STTR & Biomedical Grant Winner Lead Scraper
+- Store URL: https://apify.com/zinjaink/nih-biomedical-grant-and-sbir-winner-leads
+- REST Webhook: https://zinjaink--nih-biomedical-grant-and-sbir-winner-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nih-biomedical-grant-and-sbir-winner-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nih-biomedical-grant-and-sbir-winner-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/41-nih-biomedical-grant-and-sbir-winner-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/41-nih-biomedical-grant-and-sbir-winner-leads-sample.csv
+- Summary: Extract newly funded biotech startups, pharmaceutical labs, and medical research centers winning NIH grants from the official NIH RePORTER v2 API with PI names, UEI numbers, and dollar awards.
+
+## #42 NSF SBIR & Deep-Tech Grant Winner Leads (PI Emails)
+- Store URL: https://apify.com/zinjaink/nsf-deep-tech-and-sbir-grant-winner-leads
+- REST Webhook: https://zinjaink--nsf-deep-tech-and-sbir-grant-winner-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nsf-deep-tech-and-sbir-grant-winner-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nsf-deep-tech-and-sbir-grant-winner-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/42-nsf-deep-tech-and-sbir-grant-winner-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/42-nsf-deep-tech-and-sbir-grant-winner-leads-sample.csv
+- Summary: Extract National Science Foundation (NSF) SBIR/STTR and deep-tech research grant recipients with direct Principal Investigator emails (piEmail), phone numbers, addresses, and obligated funding.
+
+## #43 Clinical Trial Recruiting Site & Investigator Contact Leads
+- Store URL: https://apify.com/zinjaink/clinical-trial-recruiting-site-and-investigator-leads
+- REST Webhook: https://zinjaink--clinical-trial-recruiting-site-and-investigator-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--clinical-trial-recruiting-site-and-investigator-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--clinical-trial-recruiting-site-and-investigator-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/43-clinical-trial-recruiting-site-and-investigator-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/43-clinical-trial-recruiting-site-and-investigator-leads-sample.csv
+- Summary: Extract actively recruiting clinical trial hospital sites, central study contacts, direct coordinator emails, and phone numbers from the official ClinicalTrials.gov v2 API.
+
+## #44 Biotech & Pharma Research Author Affiliation Lead Scraper
+- Store URL: https://apify.com/zinjaink/europe-pmc-biotech-and-pharma-author-leads
+- REST Webhook: https://zinjaink--europe-pmc-biotech-and-pharma-author-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--europe-pmc-biotech-and-pharma-author-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--europe-pmc-biotech-and-pharma-author-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/44-europe-pmc-biotech-and-pharma-author-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/44-europe-pmc-biotech-and-pharma-author-leads-sample.csv
+- Summary: Extract corporate biotech, pharmaceutical, and clinical research authors and organizational affiliations from the Europe PMC REST API with extracted emails, grant IDs, and citation metrics.
+
+## #45 AI, Robotics & Biotech Principal Researcher Lead Scraper
+- Store URL: https://apify.com/zinjaink/openalex-ai-and-biotech-research-leader-leads
+- REST Webhook: https://zinjaink--openalex-ai-and-biotech-research-leader-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openalex-ai-and-biotech-research-leader-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openalex-ai-and-biotech-research-leader-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/45-openalex-ai-and-biotech-research-leader-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/45-openalex-ai-and-biotech-research-leader-leads-sample.csv
+- Summary: Extract top principal investigators, AI lab directors, and biotech research leaders from the OpenAlex Authors API with current employer/institution names, h-index, citation velocity, and ORCID profiles.
+
+## #46 NHTSA Automotive, EV & Equipment Manufacturer Leads (Emails)
+- Store URL: https://apify.com/zinjaink/nhtsa-automotive-and-ev-manufacturer-leads
+- REST Webhook: https://zinjaink--nhtsa-automotive-and-ev-manufacturer-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nhtsa-automotive-and-ev-manufacturer-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nhtsa-automotive-and-ev-manufacturer-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/46-nhtsa-automotive-and-ev-manufacturer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/46-nhtsa-automotive-and-ev-manufacturer-leads-sample.csv
+- Summary: Extract registered US and global automotive, EV, trailer, and equipment manufacturers from the US DOT NHTSA vPIC API with direct executive emails (ContactEmail), phone numbers, and factory addresses.
+
+## #47 EPA Toxics Release Inventory (TRI) Chemical Plant Leads
+- Store URL: https://apify.com/zinjaink/epa-toxics-release-inventory-chemical-plant-leads
+- REST Webhook: https://zinjaink--epa-toxics-release-inventory-chemical-plant-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--epa-toxics-release-inventory-chemical-plant-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--epa-toxics-release-inventory-chemical-plant-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/47-epa-toxics-release-inventory-chemical-plant-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/47-epa-toxics-release-inventory-chemical-plant-leads-sample.csv
+- Summary: Extract chemical, manufacturing, and heavy industrial plants from the official EPA Toxics Release Inventory (TRI) API with public/technical EHS contact names, emails, phones, and parent companies.
+
+## #48 EPA Environmental Remediation & Hazmat Waste Facility Leads
+- Store URL: https://apify.com/zinjaink/epa-environmental-remediation-and-hazmat-leads
+- REST Webhook: https://zinjaink--epa-environmental-remediation-and-hazmat-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--epa-environmental-remediation-and-hazmat-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--epa-environmental-remediation-and-hazmat-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/48-epa-environmental-remediation-and-hazmat-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/48-epa-environmental-remediation-and-hazmat-leads-sample.csv
+- Summary: Extract EPA-regulated hazardous waste (RCRA), air-permitted, and environmental remediation facilities across the US from the EPA Envirofacts FRS Program Facility API.
+
+## #49 US Water Utility & Municipal Treatment System Leads (Emails)
+- Store URL: https://apify.com/zinjaink/epa-water-utility-and-treatment-system-leads
+- REST Webhook: https://zinjaink--epa-water-utility-and-treatment-system-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--epa-water-utility-and-treatment-system-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--epa-water-utility-and-treatment-system-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/49-epa-water-utility-and-treatment-system-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/49-epa-water-utility-and-treatment-system-leads-sample.csv
+- Summary: Extract public and commercial water utilities from the official EPA SDWIS Water System API with direct administrator names (admin_name), emails (email_addr), phone numbers, and population served.
+
+## #50 US Federal Register Regulatory & Compliance Lead Scraper
+- Store URL: https://apify.com/zinjaink/federal-register-regulatory-compliance-leads
+- REST Webhook: https://zinjaink--federal-register-regulatory-compliance-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--federal-register-regulatory-compliance-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--federal-register-regulatory-compliance-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/50-federal-register-regulatory-compliance-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/50-federal-register-regulatory-compliance-leads-sample.csv
+- Summary: Extract newly published federal rules, corporate exemption notices, trade tariff filings, and compliance deadlines across FDA, EPA, SEC, DOE, and DOT from the official Federal Register API.
+
+## #51 Global Academic, STM & Media Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/crossref-academic-and-media-publisher-leads
+- REST Webhook: https://zinjaink--crossref-academic-and-media-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--crossref-academic-and-media-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--crossref-academic-and-media-publisher-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/51-crossref-academic-and-media-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/51-crossref-academic-and-media-publisher-leads-sample.csv
+- Summary: Extract 30,000+ book, journal, scientific society, and digital media publishers worldwide from the official Crossref Members API with location, DOI prefixes, and published output volume.
+
+## #52 Global Scientific, Medical & Technical Journal Lead Scraper
+- Store URL: https://apify.com/zinjaink/global-scientific-and-medical-journal-leads
+- REST Webhook: https://zinjaink--global-scientific-and-medical-journal-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--global-scientific-and-medical-journal-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--global-scientific-and-medical-journal-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/52-global-scientific-and-medical-journal-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/52-global-scientific-and-medical-journal-leads-sample.csv
+- Summary: Extract 250,000+ scientific, medical, and engineering journals and conferences from the OpenAlex Sources API with publisher names, official website domains, APC pricing in USD, and citation impact.
+
+## #53 Remote-First Tech & SaaS Company Hiring Lead Scraper
+- Store URL: https://apify.com/zinjaink/remote-first-tech-company-and-hiring-leads
+- REST Webhook: https://zinjaink--remote-first-tech-company-and-hiring-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--remote-first-tech-company-and-hiring-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--remote-first-tech-company-and-hiring-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/53-remote-first-tech-company-and-hiring-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/53-remote-first-tech-company-and-hiring-leads-sample.csv
+- Summary: Extract actively hiring remote-first SaaS, AI, and technology companies from the Remotive & Arbeitnow Job APIs with company names, open roles, salary brackets, categories, and job URLs.
+
+## #54 Y Combinator & Hacker News Show HN Startup Founder Leads
+- Store URL: https://apify.com/zinjaink/hackernews-yc-startup-and-founder-leads
+- REST Webhook: https://zinjaink--hackernews-yc-startup-and-founder-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--hackernews-yc-startup-and-founder-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--hackernews-yc-startup-and-founder-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/54-hackernews-yc-startup-and-founder-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/54-hackernews-yc-startup-and-founder-leads-sample.csv
+- Summary: Extract newly launched Show HN and Launch HN tech startups from the official Hacker News Algolia API with product domains, founder HN handles, launch URLs, points, and discussion counts.
+
+## #55 CISA Known Exploited Vulnerability (KEV) Vendor Lead Scraper
+- Store URL: https://apify.com/zinjaink/cisa-cybersecurity-vulnerability-and-vendor-leads
+- REST Webhook: https://zinjaink--cisa-cybersecurity-vulnerability-and-vendor-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--cisa-cybersecurity-vulnerability-and-vendor-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--cisa-cybersecurity-vulnerability-and-vendor-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/55-cisa-cybersecurity-vulnerability-and-vendor-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/55-cisa-cybersecurity-vulnerability-and-vendor-leads-sample.csv
+- Summary: Extract enterprise software/hardware vendors, CVE disclosures, ransomware campaign flags, and remediation deadlines from the official US CISA Known Exploited Vulnerabilities (KEV) Catalog.
+
+## #56 Global Corporate R&D & Enterprise Innovation Lead Scraper
+- Store URL: https://apify.com/zinjaink/global-enterprise-corporate-research-leads
+- REST Webhook: https://zinjaink--global-enterprise-corporate-research-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--global-enterprise-corporate-research-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--global-enterprise-corporate-research-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/56-global-enterprise-corporate-research-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/56-global-enterprise-corporate-research-leads-sample.csv
+- Summary: Extract high-citation R&D-active multinational corporations, AI/hardware/pharma enterprises, official website domains, ROR IDs, publication velocity, and citation impact from OpenAlex.
+
+## #57 World Bank Infrastructure & Procurement Project Lead Scraper
+- Store URL: https://apify.com/zinjaink/world-bank-global-infrastructure-project-leads
+- REST Webhook: https://zinjaink--world-bank-global-infrastructure-project-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--world-bank-global-infrastructure-project-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--world-bank-global-infrastructure-project-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/57-world-bank-global-infrastructure-project-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/57-world-bank-global-infrastructure-project-leads-sample.csv
+- Summary: Extract World Bank IBRD/IDA financed infrastructure, energy, water, and digital transformation projects, implementing agencies, borrower governments, and commitment budgets.
+
+## #58 CoinGecko Crypto, L1/L2 & Web3 Token Treasury Lead Scraper
+- Store URL: https://apify.com/zinjaink/coingecko-crypto-and-web3-token-issuer-leads
+- REST Webhook: https://zinjaink--coingecko-crypto-and-web3-token-issuer-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--coingecko-crypto-and-web3-token-issuer-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--coingecko-crypto-and-web3-token-issuer-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/58-coingecko-crypto-and-web3-token-issuer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/58-coingecko-crypto-and-web3-token-issuer-leads-sample.csv
+- Summary: Extract liquid Web3 token issuers, Layer-1/Layer-2 ecosystems, market capitalization, 24h trading volume, fully diluted valuation (FDV), and institutional treasury signals from CoinGecko.
+
+## #59 FDIC Bank Financial Performance & FinTech Buyer Lead Scraper
+- Store URL: https://apify.com/zinjaink/fdic-bank-financial-performance-and-tech-leads
+- REST Webhook: https://zinjaink--fdic-bank-financial-performance-and-tech-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fdic-bank-financial-performance-and-tech-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fdic-bank-financial-performance-and-tech-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/59-fdic-bank-financial-performance-and-tech-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/59-fdic-bank-financial-performance-and-tech-leads-sample.csv
+- Summary: Extract active US commercial banks with net income, Return on Assets (ROA), Return on Equity (ROE), total deposits, branch counts, specialization groups, and corporate websites from the FDIC.
+
+## #60 GLEIF Global LEI Institutional Fund & Legal Entity Lead Scraper
+- Store URL: https://apify.com/zinjaink/gleif-global-lei-institutional-entity-leads
+- REST Webhook: https://zinjaink--gleif-global-lei-institutional-entity-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--gleif-global-lei-institutional-entity-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--gleif-global-lei-institutional-entity-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/60-gleif-global-lei-institutional-entity-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/60-gleif-global-lei-institutional-entity-leads-sample.csv
+- Summary: Extract verified institutional funds, banks, trusts, and multinational legal entities from the official Global Legal Entity Identifier (GLEIF) registry with LEI codes, BICs, and headquarters addresses.
+
+## #61 PeeringDB Telecom ISP & Data Center Network Lead Scraper
+- Store URL: https://apify.com/zinjaink/peeringdb-telecom-isp-and-datacenter-network-leads
+- REST Webhook: https://zinjaink--peeringdb-telecom-isp-and-datacenter-network-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--peeringdb-telecom-isp-and-datacenter-network-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--peeringdb-telecom-isp-and-datacenter-network-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/61-peeringdb-telecom-isp-and-datacenter-network-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/61-peeringdb-telecom-isp-and-datacenter-network-leads-sample.csv
+- Summary: Extract Autonomous System (ASN) network operators, telecom ISPs, cloud providers, and data center interconnection fabrics with websites, IPv4/IPv6 prefix counts, and traffic scale from PeeringDB.
+
+## #62 Global National Lab & Scientific Facility Lead Scraper
+- Store URL: https://apify.com/zinjaink/global-national-lab-and-research-facility-leads
+- REST Webhook: https://zinjaink--global-national-lab-and-research-facility-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--global-national-lab-and-research-facility-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--global-national-lab-and-research-facility-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/62-global-national-lab-and-research-facility-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/62-global-national-lab-and-research-facility-leads-sample.csv
+- Summary: Extract national laboratories, materials-testing facilities, cleanrooms, and specialized research centers with official domains, ROR IDs, publication output, and citation impact.
+
+## #63 NHTSA Automotive Safety Recall & OEM Compliance Lead Scraper
+- Store URL: https://apify.com/zinjaink/nhtsa-vehicle-safety-recall-and-oem-compliance-leads
+- REST Webhook: https://zinjaink--nhtsa-vehicle-safety-recall-and-oem-compliance-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nhtsa-vehicle-safety-recall-and-oem-compliance-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nhtsa-vehicle-safety-recall-and-oem-compliance-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/63-nhtsa-vehicle-safety-recall-and-oem-compliance-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/63-nhtsa-vehicle-safety-recall-and-oem-compliance-leads-sample.csv
+- Summary: Extract official US DOT NHTSA vehicle safety recall campaigns, OEM manufacturers, campaign numbers, affected components, defect summaries, and OTA/physical remedy signals.
+
+## #64 USGS Seismic Hazard & Structural Risk Lead Scraper
+- Store URL: https://apify.com/zinjaink/usgs-seismic-and-geotechnical-hazard-event-leads
+- REST Webhook: https://zinjaink--usgs-seismic-and-geotechnical-hazard-event-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--usgs-seismic-and-geotechnical-hazard-event-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--usgs-seismic-and-geotechnical-hazard-event-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/64-usgs-seismic-and-geotechnical-hazard-event-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/64-usgs-seismic-and-geotechnical-hazard-event-leads-sample.csv
+- Summary: Extract real-time and recent USGS earthquake and seismic hazard events with magnitude, depth, affected regions, PAGER alert levels, felt reports, and structural engineering demand signals.
+
+## #65 NOAA Severe Weather & Property Restoration Lead Scraper
+- Store URL: https://apify.com/zinjaink/noaa-severe-weather-and-property-restoration-leads
+- REST Webhook: https://zinjaink--noaa-severe-weather-and-property-restoration-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--noaa-severe-weather-and-property-restoration-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--noaa-severe-weather-and-property-restoration-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/65-noaa-severe-weather-and-property-restoration-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/65-noaa-severe-weather-and-property-restoration-leads-sample.csv
+- Summary: Extract active US National Weather Service (NOAA/NWS) storm, flood, wind, hail, and wildfire alerts by county and zone for roofing, property restoration, and catastrophe insurance teams.
+
+## #66 NPMS JavaScript AI & Cloud Package Maintainer Lead Scraper
+- Store URL: https://apify.com/zinjaink/npms-javascript-ai-and-cloud-package-maintainer-leads
+- REST Webhook: https://zinjaink--npms-javascript-ai-and-cloud-package-maintainer-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--npms-javascript-ai-and-cloud-package-maintainer-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--npms-javascript-ai-and-cloud-package-maintainer-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/66-npms-javascript-ai-and-cloud-package-maintainer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/66-npms-javascript-ai-and-cloud-package-maintainer-leads-sample.csv
+- Summary: Extract high-scoring JavaScript and TypeScript AI/Cloud package maintainers, direct publisher emails, quality/popularity scores, GitHub repositories, and corporate domains via NPMS.io.
+
+## #67 GitHub Open-Source AI & DevTools Organization Lead Scraper
+- Store URL: https://apify.com/zinjaink/github-open-source-ai-and-devtools-org-leads
+- REST Webhook: https://zinjaink--github-open-source-ai-and-devtools-org-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--github-open-source-ai-and-devtools-org-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--github-open-source-ai-and-devtools-org-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/67-github-open-source-ai-and-devtools-org-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/67-github-open-source-ai-and-devtools-org-leads-sample.csv
+- Summary: Extract fast-growing open-source AI, LLM, and DevTools organizations on GitHub with corporate domains, star velocity, fork counts, open issues, primary languages, and licenses.
+
+## #68 ArtifactHub Kubernetes & Helm Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/artifacthub-kubernetes-and-helm-publisher-leads
+- REST Webhook: https://zinjaink--artifacthub-kubernetes-and-helm-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--artifacthub-kubernetes-and-helm-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--artifacthub-kubernetes-and-helm-publisher-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/68-artifacthub-kubernetes-and-helm-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/68-artifacthub-kubernetes-and-helm-publisher-leads-sample.csv
+- Summary: Extract Kubernetes Helm chart and operator publishers from CNCF ArtifactHub with verified publisher status, organization names, star counts, security report status, and versions.
+
+## #69 Homebrew macOS Desktop App & SaaS Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/homebrew-macos-desktop-app-and-saas-publisher-leads
+- REST Webhook: https://zinjaink--homebrew-macos-desktop-app-and-saas-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--homebrew-macos-desktop-app-and-saas-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--homebrew-macos-desktop-app-and-saas-publisher-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/69-homebrew-macos-desktop-app-and-saas-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/69-homebrew-macos-desktop-app-and-saas-publisher-leads-sample.csv
+- Summary: Extract commercial macOS desktop software publishers, AI/productivity app vendors, official corporate domains, app versions, and auto-update telemetry from the Homebrew Cask registry.
+
+## #70 OpenVSX IDE Extension & AI Coding Tool Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/openvsx-ide-extension-and-devtools-publisher-leads
+- REST Webhook: https://zinjaink--openvsx-ide-extension-and-devtools-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openvsx-ide-extension-and-devtools-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openvsx-ide-extension-and-devtools-publisher-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/70-openvsx-ide-extension-and-devtools-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/70-openvsx-ide-extension-and-devtools-publisher-leads-sample.csv
+- Summary: Extract VS Code, Cursor, and Windsurf IDE extension publishers from the Eclipse OpenVSX Registry with publisher namespaces, verified status, download counts, and ratings.
+
+## #71 FDA Food Enforcement & Supply-Chain Recall Urgent Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-food-enforcement-and-supply-chain-recall-leads
+- REST Webhook: https://zinjaink--fda-food-enforcement-and-supply-chain-recall-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-food-enforcement-and-supply-chain-recall-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-food-enforcement-and-supply-chain-recall-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/71-fda-food-enforcement-and-supply-chain-recall-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/71-fda-food-enforcement-and-supply-chain-recall-leads-sample.csv
+- Summary: Extract food, beverage, and dietary supplement companies experiencing active FDA Class I/II/III enforcement recalls with recalling firm names, locations, distribution scope, and reasons.
+
+## #72 FDA Medical Device Recall & QA Compliance Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-medical-device-recall-and-field-action-leads
+- REST Webhook: https://zinjaink--fda-medical-device-recall-and-field-action-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-medical-device-recall-and-field-action-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-medical-device-recall-and-field-action-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/72-fda-medical-device-recall-and-field-action-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/72-fda-medical-device-recall-and-field-action-leads-sample.csv
+- Summary: Extract MedTech companies and medical device manufacturers issuing FDA field safety corrections and recalls with recalling firm names, product codes, root causes, and actions.
+
+## #73 FDA Drug Label, SPL & Boxed Warning Regulatory Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-drug-label-and-boxed-warning-regulatory-leads
+- REST Webhook: https://zinjaink--fda-drug-label-and-boxed-warning-regulatory-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-drug-label-and-boxed-warning-regulatory-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-drug-label-and-boxed-warning-regulatory-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/73-fda-drug-label-and-boxed-warning-regulatory-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/73-fda-drug-label-and-boxed-warning-regulatory-leads-sample.csv
+- Summary: Extract pharmaceutical manufacturers and drug sponsors from official FDA Structured Product Labeling (SPL) records with brand names, generic names, boxed warnings, and application numbers.
+
+## #74 Europe PMC Clinical Trial Investigator Lead Scraper
+- Store URL: https://apify.com/zinjaink/europe-pmc-clinical-trial-and-preprint-investigator-leads
+- REST Webhook: https://wjxj6v0c4zdnujiwa.apify.actor/
+- OpenAPI 3.0 Spec: https://wjxj6v0c4zdnujiwa.apify.actor/openapi.json
+- Streamable HTTP MCP: https://wjxj6v0c4zdnujiwa.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/74-europe-pmc-clinical-trial-and-preprint-investigator-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/74-europe-pmc-clinical-trial-and-preprint-investigator-leads-sample.csv
+- Summary: Extract clinical trial investigators, translational medicine researchers, institutional affiliations, DOIs, and citation metrics from Europe PMC.
+
+## #75 Global Hospital & Academic Medical Center Lead Scraper
+- Store URL: https://apify.com/zinjaink/openalex-global-hospital-and-medical-center-leads
+- REST Webhook: https://zinjaink--openalex-global-hospital-and-medical-center-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openalex-global-hospital-and-medical-center-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openalex-global-hospital-and-medical-center-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/75-openalex-global-hospital-and-medical-center-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/75-openalex-global-hospital-and-medical-center-leads-sample.csv
+- Summary: Extract hospitals, academic medical centers, and health systems worldwide with official domains, ROR IDs, clinical research volume, citation counts, and specialties from OpenAlex.
+
+## #76 OpenLibrary Book, Technical & Media Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/openlibrary-book-and-media-publisher-leads
+- REST Webhook: https://zinjaink--openlibrary-book-and-media-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openlibrary-book-and-media-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openlibrary-book-and-media-publisher-leads.apify.actor/mcp
+- Price: $0.015 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/76-openlibrary-book-and-media-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/76-openlibrary-book-and-media-publisher-leads-sample.csv
+- Summary: Extract commercial book publishers, technical publishing imprints, authors, edition counts, and ISBN metadata from the OpenLibrary catalog.
+
+## #77 Global Think Tank & Nonprofit Research Institute Lead Scraper
+- Store URL: https://apify.com/zinjaink/openalex-nonprofit-think-tank-and-institute-leads
+- REST Webhook: https://zinjaink--openalex-nonprofit-think-tank-and-institute-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openalex-nonprofit-think-tank-and-institute-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openalex-nonprofit-think-tank-and-institute-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/77-openalex-nonprofit-think-tank-and-institute-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/77-openalex-nonprofit-think-tank-and-institute-leads-sample.csv
+- Summary: Extract nonprofit research institutes, policy think tanks, and scientific foundations with official website domains, ROR IDs, publication output, and citation impact.
+
+## #78 Technical Conference & Symposium Organizer Lead Scraper
+- Store URL: https://apify.com/zinjaink/crossref-conference-and-symposium-organizer-leads
+- REST Webhook: https://zinjaink--crossref-conference-and-symposium-organizer-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--crossref-conference-and-symposium-organizer-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--crossref-conference-and-symposium-organizer-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/78-crossref-conference-and-symposium-organizer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/78-crossref-conference-and-symposium-organizer-leads-sample.csv
+- Summary: Extract technical conferences, engineering symposiums, and event publishers from Crossref proceedings metadata with event names, sponsoring publishers, locations, and DOIs.
+
+## #79 DOAJ Open-Access Journal & Publisher Lead Scraper
+- Store URL: https://apify.com/zinjaink/doaj-open-access-journal-and-publisher-leads
+- REST Webhook: https://zinjaink--doaj-open-access-journal-and-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--doaj-open-access-journal-and-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--doaj-open-access-journal-and-publisher-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/79-doaj-open-access-journal-and-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/79-doaj-open-access-journal-and-publisher-leads-sample.csv
+- Summary: Extract open-access scientific journals and academic publishers from the Directory of Open Access Journals (DOAJ) with publisher names, countries, editorial review models, and URLs.
+
+## #80 ROR Government Agency & Public Sector Lead Scraper
+- Store URL: https://apify.com/zinjaink/ror-government-agency-and-national-lab-leads
+- REST Webhook: https://zinjaink--ror-government-agency-and-national-lab-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--ror-government-agency-and-national-lab-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--ror-government-agency-and-national-lab-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/80-ror-government-agency-and-national-lab-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/80-ror-government-agency-and-national-lab-leads-sample.csv
+- Summary: Extract government ministries, regulatory agencies, and sovereign research bureaus from the official Research Organization Registry (ROR) with websites, domains, and locations.
+
+## #81 Craft Brewery, Taproom & Beverage Producer Lead Scraper
+- Store URL: https://apify.com/zinjaink/openbrewerydb-craft-brewery-and-beverage-producer-leads
+- REST Webhook: https://op4amnsb7vixhgeth.apify.actor/
+- OpenAPI 3.0 Spec: https://op4amnsb7vixhgeth.apify.actor/openapi.json
+- Streamable HTTP MCP: https://op4amnsb7vixhgeth.apify.actor/mcp
+- Price: $0.015 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/81-openbrewerydb-craft-brewery-and-beverage-producer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/81-openbrewerydb-craft-brewery-and-beverage-producer-leads-sample.csv
+- Summary: Extract commercial craft breweries, microbreweries, contract brewers, and hospitality taprooms with street addresses, phone numbers, website URLs, and corporate domains.
+
+## #82 Cosmetics, Skincare & Personal Care Brand Lead Scraper
+- Store URL: https://apify.com/zinjaink/openbeautyfacts-cosmetics-and-personal-care-brand-leads
+- REST Webhook: https://ri7skmtiovkgbc1jh.apify.actor/
+- OpenAPI 3.0 Spec: https://ri7skmtiovkgbc1jh.apify.actor/openapi.json
+- Streamable HTTP MCP: https://ri7skmtiovkgbc1jh.apify.actor/mcp
+- Price: $0.015 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/82-openbeautyfacts-cosmetics-and-personal-care-brand-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/82-openbeautyfacts-cosmetics-and-personal-care-brand-leads-sample.csv
+- Summary: Extract commercial cosmetics, skincare, and personal care CPG brands from OpenBeautyFacts with brand names, product lines, packaging formats, and origin countries.
+
+## #83 NHTSA WMI Vehicle & Trailer Manufacturer Lead Scraper
+- Store URL: https://apify.com/zinjaink/nhtsa-wmi-vehicle-and-equipment-manufacturer-leads
+- REST Webhook: https://zinjaink--nhtsa-wmi-vehicle-and-equipment-manufacturer-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nhtsa-wmi-vehicle-and-equipment-manufacturer-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nhtsa-wmi-vehicle-and-equipment-manufacturer-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/83-nhtsa-wmi-vehicle-and-equipment-manufacturer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/83-nhtsa-wmi-vehicle-and-equipment-manufacturer-leads-sample.csv
+- Summary: Extract World Manufacturer Identifier (WMI) registered automotive, truck, trailer, and specialty vehicle manufacturers from the official US DOT NHTSA vPIC database.
+
+## #84 FDA Tobacco & Vape Product Compliance Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-tobacco-and-vape-compliance-report-leads
+- REST Webhook: https://zinjaink--fda-tobacco-and-vape-compliance-report-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-tobacco-and-vape-compliance-report-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-tobacco-and-vape-compliance-report-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/84-fda-tobacco-and-vape-compliance-report-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/84-fda-tobacco-and-vape-compliance-report-leads-sample.csv
+- Summary: Extract official FDA Center for Tobacco Products (CTP) product defect and safety reports with tobacco/ENDS product categories, reported product problems, and health events.
+
+## #85 FDA NSDE Comprehensive NDC & SPL Drug Package Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-nsde-ndc-spl-pharmaceutical-package-leads
+- REST Webhook: https://zinjaink--fda-nsde-ndc-spl-pharmaceutical-package-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-nsde-ndc-spl-pharmaceutical-package-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-nsde-ndc-spl-pharmaceutical-package-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/85-fda-nsde-ndc-spl-pharmaceutical-package-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/85-fda-nsde-ndc-spl-pharmaceutical-package-leads-sample.csv
+- Summary: Extract FDA Comprehensive NDC SPL Data Elements (NSDE) including 11-digit package NDCs, proprietary brand names, marketing categories, dosage forms, and start dates.
+
+## #86 NIST NVD CVE Cybersecurity Vulnerability Lead Scraper
+- Store URL: https://apify.com/zinjaink/nvd-nist-cve-cybersecurity-vulnerability-leads
+- REST Webhook: https://zinjaink--nvd-nist-cve-cybersecurity-vulnerability-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nvd-nist-cve-cybersecurity-vulnerability-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nvd-nist-cve-cybersecurity-vulnerability-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/86-nvd-nist-cve-cybersecurity-vulnerability-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/86-nvd-nist-cve-cybersecurity-vulnerability-leads-sample.csv
+- Summary: Extract CVEs from the official US NIST National Vulnerability Database (NVD 2.0) with CVSS severity scores, attack vectors, vulnerability statuses, and remediation references.
+
+## #87 GitHub Security Advisory (GHSA) & AppSec Lead Scraper
+- Store URL: https://apify.com/zinjaink/github-security-advisory-and-appsec-vendor-leads
+- REST Webhook: https://zinjaink--github-security-advisory-and-appsec-vendor-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--github-security-advisory-and-appsec-vendor-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--github-security-advisory-and-appsec-vendor-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/87-github-security-advisory-and-appsec-vendor-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/87-github-security-advisory-and-appsec-vendor-leads-sample.csv
+- Summary: Extract verified open-source supply-chain vulnerabilities from the GitHub Advisory Database (GHSA) with ecosystems, affected packages, CVSS scores, and patched versions.
+
+## #88 RemoteOK Distributed Startup & Tech Hiring Intent Lead Scraper
+- Store URL: https://apify.com/zinjaink/remoteok-distributed-startup-and-tech-hiring-leads
+- REST Webhook: https://zinjaink--remoteok-distributed-startup-and-tech-hiring-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--remoteok-distributed-startup-and-tech-hiring-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--remoteok-distributed-startup-and-tech-hiring-leads.apify.actor/mcp
+- Price: $0.018 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/88-remoteok-distributed-startup-and-tech-hiring-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/88-remoteok-distributed-startup-and-tech-hiring-leads-sample.csv
+- Summary: Extract remote-hiring startups and distributed tech companies from RemoteOK with company names, open engineering/product roles, salary ranges, tech stack tags, and apply links.
+
+## #89 European & Global Tech Employer Hiring Intent Lead Scraper
+- Store URL: https://apify.com/zinjaink/arbeitnow-european-and-global-tech-job-intent-leads
+- REST Webhook: https://zinjaink--arbeitnow-european-and-global-tech-job-intent-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--arbeitnow-european-and-global-tech-job-intent-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--arbeitnow-european-and-global-tech-job-intent-leads.apify.actor/mcp
+- Price: $0.016 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/89-arbeitnow-european-and-global-tech-job-intent-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/89-arbeitnow-european-and-global-tech-job-intent-leads-sample.csv
+- Summary: Extract European and global tech companies actively hiring engineering, product, and operations talent from Arbeitnow with company names, roles, locations, remote flags, and tags.
+
+## #90 Hacker News Who Is Hiring YC Employer Lead Scraper
+- Store URL: https://apify.com/zinjaink/hn-who-is-hiring-yc-engineering-employer-leads
+- REST Webhook: https://zinjaink--hn-who-is-hiring-yc-engineering-employer-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--hn-who-is-hiring-yc-engineering-employer-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--hn-who-is-hiring-yc-engineering-employer-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/90-hn-who-is-hiring-yc-engineering-employer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/90-hn-who-is-hiring-yc-engineering-employer-leads-sample.csv
+- Summary: Extract Y Combinator startups and engineering founders posting direct job listings on Hacker News "Who Is Hiring" threads with company headers, domains, and tech stacks.
+
+## #91 FDA Drugs@FDA NDA/ANDA Pharma Sponsor & Patent Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-orange-book-drug-patent-cliff-and-generic-leads
+- REST Webhook: https://zinjaink--fda-orange-book-drug-patent-cliff-and-generic-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-orange-book-drug-patent-cliff-and-generic-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-orange-book-drug-patent-cliff-and-generic-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/91-fda-orange-book-drug-patent-cliff-and-generic-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/91-fda-orange-book-drug-patent-cliff-and-generic-leads-sample.csv
+- Summary: Extract FDA-approved NDA, ANDA, and BLA pharmaceutical sponsors, brand names, active ingredients, dosage forms, and regulatory submission velocity with Cause & Effect buying intent.
+
+## #92 FDA MedTech Establishment & Direct US Agent Email Scraper
+- Store URL: https://apify.com/zinjaink/fda-global-medtech-us-agent-and-executive-email-leads
+- REST Webhook: https://zinjaink--fda-global-medtech-us-agent-and-executive-email-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-global-medtech-us-agent-and-executive-email-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-global-medtech-us-agent-and-executive-email-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/92-fda-global-medtech-us-agent-and-executive-email-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/92-fda-global-medtech-us-agent-and-executive-email-leads-sample.csv
+- Summary: Extract registered medical device manufacturers and their official US Agent executive contact names, direct corporate email addresses, phone numbers, and FEI numbers from OpenFDA.
+
+## #93 Phase 2 & 3 Biotech Clinical Trial Commercialization Scraper
+- Store URL: https://apify.com/zinjaink/clinicaltrials-phase3-biotech-commercialization-leads
+- REST Webhook: https://zinjaink--clinicaltrials-phase3-biotech-commercialization-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--clinicaltrials-phase3-biotech-commercialization-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--clinicaltrials-phase3-biotech-commercialization-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/93-clinicaltrials-phase3-biotech-commercialization-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/93-clinicaltrials-phase3-biotech-commercialization-leads-sample.csv
+- Summary: Extract late-stage Phase 2 and Phase 3 industry-sponsored biotech clinical trials approaching FDA NDA/BLA submission with lead sponsor, therapeutic condition, enrollment scale, and Cause & Effect intent.
+
+## #94 FDA 510(k) Radiology, AI & Surgical Device Clearance Scraper
+- Store URL: https://apify.com/zinjaink/fda-510k-ai-and-radiology-medtech-clearance-leads
+- REST Webhook: https://zinjaink--fda-510k-ai-and-radiology-medtech-clearance-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-510k-ai-and-radiology-medtech-clearance-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-510k-ai-and-radiology-medtech-clearance-leads.apify.actor/mcp
+- Price: $0.028 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/94-fda-510k-ai-and-radiology-medtech-clearance-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/94-fda-510k-ai-and-radiology-medtech-clearance-leads-sample.csv
+- Summary: Extract newly cleared FDA 510(k) Radiology, Cardiovascular, and Surgical medical device sponsors with named applicant contact, street address, clearance date, and commercialization signals.
+
+## #95 FDA Class I & II Pharmaceutical Enforcement Crisis Scraper
+- Store URL: https://apify.com/zinjaink/fda-enforcement-class1-urgent-crisis-response-leads
+- REST Webhook: https://zinjaink--fda-enforcement-class1-urgent-crisis-response-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-enforcement-class1-urgent-crisis-response-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-enforcement-class1-urgent-crisis-response-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/95-fda-enforcement-class1-urgent-crisis-response-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/95-fda-enforcement-class1-urgent-crisis-response-leads-sample.csv
+- Summary: Extract pharmaceutical and biotech companies undergoing active FDA Class I and Class II drug enforcement actions with recalling firm, root cause reason, distribution pattern, and crisis remediation intent.
+
+## #96 DefiLlama Institutional DeFi Treasury, RWA & Protocol Scraper
+- Store URL: https://apify.com/zinjaink/defillama-institutional-yield-pool-and-dex-treasury-leads
+- REST Webhook: https://k3fwnp77e6cbrmruu.apify.actor/
+- OpenAPI 3.0 Spec: https://k3fwnp77e6cbrmruu.apify.actor/openapi.json
+- Streamable HTTP MCP: https://k3fwnp77e6cbrmruu.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/96-defillama-institutional-yield-pool-and-dex-treasury-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/96-defillama-institutional-yield-pool-and-dex-treasury-leads-sample.csv
+- Summary: Extract high-TVL DeFi liquidity protocols, Real-World Asset (RWA) issuers, liquid staking platforms, website domains, X handles, audit status, and institutional treasury intelligence.
+
+## #97 GLEIF Institutional Asset Manager, SPV & Holding Fund Scraper
+- Store URL: https://apify.com/zinjaink/gleif-us-and-uk-parent-fund-and-holding-company-leads
+- REST Webhook: https://zinjaink--gleif-us-and-uk-parent-fund-and-holding-company-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--gleif-us-and-uk-parent-fund-and-holding-company-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--gleif-us-and-uk-parent-fund-and-holding-company-leads.apify.actor/mcp
+- Price: $0.028 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/97-gleif-us-and-uk-parent-fund-and-holding-company-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/97-gleif-us-and-uk-parent-fund-and-holding-company-leads-sample.csv
+- Summary: Extract verified US, UK, and European institutional funds, asset managers, trusts, and holding companies from the Global LEI Foundation (GLEIF) registry with BICs, headquarters, and compliance status.
+
+## #98 FDIC Commercial Bank Asset Growth & Treasury Lead Scraper
+- Store URL: https://apify.com/zinjaink/fdic-high-net-interest-margin-commercial-bank-leads
+- REST Webhook: https://zinjaink--fdic-high-net-interest-margin-commercial-bank-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fdic-high-net-interest-margin-commercial-bank-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fdic-high-net-interest-margin-commercial-bank-leads.apify.actor/mcp
+- Price: $0.028 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/98-fdic-high-net-interest-margin-commercial-bank-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/98-fdic-high-net-interest-margin-commercial-bank-leads-sample.csv
+- Summary: Extract active US commercial banks from the official FDIC BankFind API with total assets, deposits, net income, return on equity (ROE), corporate websites, and core-banking modernization intent.
+
+## #99 CoinGecko Global Crypto Exchange & OTC Liquidity Lead Scraper
+- Store URL: https://apify.com/zinjaink/coingecko-crypto-exchange-and-institutional-liquidity-leads
+- REST Webhook: https://0a6r0nija4uentkzd.apify.actor/
+- OpenAPI 3.0 Spec: https://0a6r0nija4uentkzd.apify.actor/openapi.json
+- Streamable HTTP MCP: https://0a6r0nija4uentkzd.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/99-coingecko-crypto-exchange-and-institutional-liquidity-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/99-coingecko-crypto-exchange-and-institutional-liquidity-leads-sample.csv
+- Summary: Extract global digital asset exchanges, institutional trading venues, 24h normalized BTC volume, trust scores, headquarters countries, and official URLs from CoinGecko.
+
+## #100 World Bank Sovereign Energy, Digital & Infrastructure Scraper
+- Store URL: https://apify.com/zinjaink/world-bank-sovereign-procurement-and-energy-grid-leads
+- REST Webhook: https://gemqgaldhqbd9lgc8.apify.actor/
+- OpenAPI 3.0 Spec: https://gemqgaldhqbd9lgc8.apify.actor/openapi.json
+- Streamable HTTP MCP: https://gemqgaldhqbd9lgc8.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/100-world-bank-sovereign-procurement-and-energy-grid-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/100-world-bank-sovereign-procurement-and-energy-grid-leads-sample.csv
+- Summary: Extract active World Bank sovereign infrastructure, renewable energy grid, transport, and digital government projects with implementing agencies, borrower ministries, and USD commitment budgets.
+
+## #101 Crates.io Rust AI, Zero-Knowledge & Systems Publisher Scraper
+- Store URL: https://apify.com/zinjaink/crates-io-rust-ai-and-blockchain-infrastructure-leads
+- REST Webhook: https://zinjaink--crates-io-rust-ai-and-blockchain-infrastructure-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--crates-io-rust-ai-and-blockchain-infrastructure-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--crates-io-rust-ai-and-blockchain-infrastructure-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/101-crates-io-rust-ai-and-blockchain-infrastructure-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/101-crates-io-rust-ai-and-blockchain-infrastructure-leads-sample.csv
+- Summary: Extract high-download Rust systems, AI inference, cryptography, and Web3 infrastructure publishers from Crates.io with repository URLs, homepage domains, download velocity, and DevTools buying intent.
+
+## #102 Packagist Enterprise Laravel, Symfony & E-Commerce Lead Scraper
+- Store URL: https://apify.com/zinjaink/packagist-enterprise-php-and-ecommerce-plugin-leads
+- REST Webhook: https://zinjaink--packagist-enterprise-php-and-ecommerce-plugin-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--packagist-enterprise-php-and-ecommerce-plugin-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--packagist-enterprise-php-and-ecommerce-plugin-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/102-packagist-enterprise-php-and-ecommerce-plugin-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/102-packagist-enterprise-php-and-ecommerce-plugin-leads-sample.csv
+- Summary: Extract high-download PHP, Laravel, Symfony, Magento, and e-commerce software publishers from Packagist with GitHub repositories, install counts, and agency partnership signals.
+
+## #103 NuGet Enterprise .NET, Azure Cloud & FinTech SDK Lead Scraper
+- Store URL: https://apify.com/zinjaink/nuget-enterprise-cloud-and-azure-sdk-publisher-leads
+- REST Webhook: https://zinjaink--nuget-enterprise-cloud-and-azure-sdk-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nuget-enterprise-cloud-and-azure-sdk-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nuget-enterprise-cloud-and-azure-sdk-publisher-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/103-nuget-enterprise-cloud-and-azure-sdk-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/103-nuget-enterprise-cloud-and-azure-sdk-publisher-leads-sample.csv
+- Summary: Extract verified enterprise .NET, C#, Azure cloud, and financial middleware software publishers from Microsoft NuGet with verified owner profiles, project URLs, and download metrics.
+
+## #104 RubyGems FinTech, Billing & B2B Rails SaaS Publisher Scraper
+- Store URL: https://apify.com/zinjaink/rubygems-fintech-and-b2b-saas-library-publisher-leads
+- REST Webhook: https://zinjaink--rubygems-fintech-and-b2b-saas-library-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--rubygems-fintech-and-b2b-saas-library-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--rubygems-fintech-and-b2b-saas-library-publisher-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/104-rubygems-fintech-and-b2b-saas-library-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/104-rubygems-fintech-and-b2b-saas-library-publisher-leads-sample.csv
+- Summary: Extract commercial Ruby on Rails SaaS, FinTech billing, authentication, and API publishers from RubyGems.org with homepage domains, source code URLs, authors, and download scale.
+
+## #105 WooCommerce & WordPress Commercial Plugin Agency Lead Scraper
+- Store URL: https://apify.com/zinjaink/wordpress-woocommerce-and-ecommerce-agency-plugin-leads
+- REST Webhook: https://4c4rpnj2lfis9cno2.apify.actor/
+- OpenAPI 3.0 Spec: https://4c4rpnj2lfis9cno2.apify.actor/openapi.json
+- Streamable HTTP MCP: https://4c4rpnj2lfis9cno2.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/105-wordpress-woocommerce-and-ecommerce-agency-plugin-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/105-wordpress-woocommerce-and-ecommerce-agency-plugin-leads-sample.csv
+- Summary: Extract commercial WooCommerce, checkout, payment gateway, and marketing automation plugin agencies from WordPress.org with active installs, corporate author websites, and support ratings.
+
+## #106 Global Semiconductor, Photonics & Quantum R&D Lab Lead Scraper
+- Store URL: https://apify.com/zinjaink/openalex-semiconductor-and-quantum-computing-lab-leads
+- REST Webhook: https://omkkg9tzbh1oadzqe.apify.actor/
+- OpenAPI 3.0 Spec: https://omkkg9tzbh1oadzqe.apify.actor/openapi.json
+- Streamable HTTP MCP: https://omkkg9tzbh1oadzqe.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/106-openalex-semiconductor-and-quantum-computing-lab-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/106-openalex-semiconductor-and-quantum-computing-lab-leads-sample.csv
+- Summary: Extract high-citation corporate and academic R&D centers in semiconductor fabrication, quantum computing, and AI hardware from OpenAlex with official domains, ROR IDs, and research output.
+
+## #107 Enterprise AI, LLM & Foundation Model Research Author Scraper
+- Store URL: https://apify.com/zinjaink/arxiv-enterprise-ai-and-llm-research-author-leads
+- REST Webhook: https://zinjaink--arxiv-enterprise-ai-and-llm-research-author-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--arxiv-enterprise-ai-and-llm-research-author-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--arxiv-enterprise-ai-and-llm-research-author-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/107-arxiv-enterprise-ai-and-llm-research-author-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/107-arxiv-enterprise-ai-and-llm-research-author-leads-sample.csv
+- Summary: Extract lead AI, Large Language Model (LLM), and Multimodal systems researchers, affiliated tech companies, ORCID profiles, and citation impact from OpenAlex.
+
+## #108 Crossref Funded Engineering, Defense & Aerospace Grant Scraper
+- Store URL: https://apify.com/zinjaink/crossref-ieee-and-acm-engineering-publisher-leads
+- REST Webhook: https://zinjaink--crossref-ieee-and-acm-engineering-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--crossref-ieee-and-acm-engineering-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--crossref-ieee-and-acm-engineering-publisher-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/108-crossref-ieee-and-acm-engineering-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/108-crossref-ieee-and-acm-engineering-publisher-leads-sample.csv
+- Summary: Extract funded engineering, defense electronics, robotics, and aerospace research programs from Crossref with grant award numbers, funding agencies, publisher organizations, and lead investigators.
+
+## #109 Europe PMC Oncology, CAR-T & Genomics Grant Winner Scraper
+- Store URL: https://apify.com/zinjaink/europe-pmc-oncology-and-immunotherapy-grant-winner-leads
+- REST Webhook: https://puymdzv4nyyyqgejq.apify.actor/
+- OpenAPI 3.0 Spec: https://puymdzv4nyyyqgejq.apify.actor/openapi.json
+- Streamable HTTP MCP: https://puymdzv4nyyyqgejq.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/109-europe-pmc-oncology-and-immunotherapy-grant-winner-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/109-europe-pmc-oncology-and-immunotherapy-grant-winner-leads-sample.csv
+- Summary: Extract funded oncology, immunotherapy, CRISPR, and genomics principal investigators from Europe PMC with institutional affiliations, grant agencies, and CRO/sequencing buying signals.
+
+## #110 ROR Global Biotech Cluster & Clean-Energy Research Org Scraper
+- Store URL: https://apify.com/zinjaink/ror-global-biotech-and-clean-energy-research-park-leads
+- REST Webhook: https://g79nd15v4n2cyfghw.apify.actor/
+- OpenAPI 3.0 Spec: https://g79nd15v4n2cyfghw.apify.actor/openapi.json
+- Streamable HTTP MCP: https://g79nd15v4n2cyfghw.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/110-ror-global-biotech-and-clean-energy-research-park-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/110-ror-global-biotech-and-clean-energy-research-park-leads-sample.csv
+- Summary: Extract verified biotechnology companies, clean-energy institutes, and industrial research centers from the Research Organization Registry (ROR v2) with official websites, countries, and ROR IDs.
+
+## #111 EPA Municipal & Private Water Utility Infrastructure Scraper
+- Store URL: https://apify.com/zinjaink/epa-safe-drinking-water-violator-and-utility-leads
+- REST Webhook: https://zinjaink--epa-safe-drinking-water-violator-and-utility-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--epa-safe-drinking-water-violator-and-utility-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--epa-safe-drinking-water-violator-and-utility-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/111-epa-safe-drinking-water-violator-and-utility-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/111-epa-safe-drinking-water-violator-and-utility-leads-sample.csv
+- Summary: Extract public and private water utilities from the EPA Safe Drinking Water Information System (SDWIS) with population served, water source, administrative contacts, and filtration upgrade intent.
+
+## #112 EPA RCRA Hazardous Waste & Industrial Plant Lead Scraper
+- Store URL: https://apify.com/zinjaink/epa-rcra-hazardous-waste-generator-facility-leads
+- REST Webhook: https://zinjaink--epa-rcra-hazardous-waste-generator-facility-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--epa-rcra-hazardous-waste-generator-facility-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--epa-rcra-hazardous-waste-generator-facility-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/112-epa-rcra-hazardous-waste-generator-facility-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/112-epa-rcra-hazardous-waste-generator-facility-leads-sample.csv
+- Summary: Extract EPA RCRA-regulated hazardous waste generators, chemical plants, and industrial manufacturing facilities from EPA Envirofacts with Registry IDs, street addresses, and EHS compliance hooks.
+
+## #113 NHTSA Commercial Truck, Trailer & Heavy Equipment OEM Scraper
+- Store URL: https://apify.com/zinjaink/nhtsa-commercial-truck-and-bus-equipment-oem-leads
+- REST Webhook: https://zinjaink--nhtsa-commercial-truck-and-bus-equipment-oem-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nhtsa-commercial-truck-and-bus-equipment-oem-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nhtsa-commercial-truck-and-bus-equipment-oem-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/113-nhtsa-commercial-truck-and-bus-equipment-oem-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/113-nhtsa-commercial-truck-and-bus-equipment-oem-leads-sample.csv
+- Summary: Extract DOT/NHTSA-registered commercial truck, semi-trailer, bus, and heavy equipment manufacturers with manufacturer IDs, headquarters countries, and industrial supply-chain buying intent.
+
+## #114 NHTSA Automotive Defect Investigation & Warranty Lead Scraper
+- Store URL: https://apify.com/zinjaink/nhtsa-consumer-safety-complaint-and-auto-defect-leads
+- REST Webhook: https://zinjaink--nhtsa-consumer-safety-complaint-and-auto-defect-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nhtsa-consumer-safety-complaint-and-auto-defect-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nhtsa-consumer-safety-complaint-and-auto-defect-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/114-nhtsa-consumer-safety-complaint-and-auto-defect-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/114-nhtsa-consumer-safety-complaint-and-auto-defect-leads-sample.csv
+- Summary: Extract automotive and EV manufacturers facing active NHTSA safety recalls, component defects, and remediation orders with campaign numbers, affected components, and quality engineering intent.
+
+## #115 USGS Industrial Quarry Blast, Mining & Geotechnical Scraper
+- Store URL: https://apify.com/zinjaink/usgs-critical-mineral-and-mining-seismic-zone-leads
+- REST Webhook: https://zinjaink--usgs-critical-mineral-and-mining-seismic-zone-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--usgs-critical-mineral-and-mining-seismic-zone-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--usgs-critical-mineral-and-mining-seismic-zone-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/115-usgs-critical-mineral-and-mining-seismic-zone-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/115-usgs-critical-mineral-and-mining-seismic-zone-leads-sample.csv
+- Summary: Extract industrial quarry blasts, mining seismic activity, and geotechnical ground-motion events from the official USGS FDSN API with coordinates, depths, magnitudes, and structural monitoring intent.
+
+## #116 IRS 990 Billion-Dollar Endowment & Private Foundation Scraper
+- Store URL: https://apify.com/zinjaink/propublica-billion-dollar-endowment-foundation-leads
+- REST Webhook: https://zinjaink--propublica-billion-dollar-endowment-foundation-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--propublica-billion-dollar-endowment-foundation-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--propublica-billion-dollar-endowment-foundation-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/116-propublica-billion-dollar-endowment-foundation-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/116-propublica-billion-dollar-endowment-foundation-leads-sample.csv
+- Summary: Extract high-asset private foundations, family offices, and endowments from IRS Form 990 filings via ProPublica with EINs, headquarters cities, and institutional OCIO/advisory intent.
+
+## #117 IRS 990 Nonprofit Hospital System & Medical Center Scraper
+- Store URL: https://apify.com/zinjaink/propublica-healthcare-and-hospital-system-990-leads
+- REST Webhook: https://zinjaink--propublica-healthcare-and-hospital-system-990-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--propublica-healthcare-and-hospital-system-990-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--propublica-healthcare-and-hospital-system-990-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/117-propublica-healthcare-and-hospital-system-990-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/117-propublica-healthcare-and-hospital-system-990-leads-sample.csv
+- Summary: Extract nonprofit hospital networks, regional medical centers, and surgical foundations from IRS Form 990 filings with EINs, locations, and healthcare revenue-cycle / EHR buying intent.
+
+## #118 Global CPG Food, Beverage & Retail Brand SKU Lead Scraper
+- Store URL: https://apify.com/zinjaink/openfoodfacts-global-cpg-food-beverage-brand-leads
+- REST Webhook: https://zinjaink--openfoodfacts-global-cpg-food-beverage-brand-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openfoodfacts-global-cpg-food-beverage-brand-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openfoodfacts-global-cpg-food-beverage-brand-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/118-openfoodfacts-global-cpg-food-beverage-brand-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/118-openfoodfacts-global-cpg-food-beverage-brand-leads-sample.csv
+- Summary: Extract commercial CPG food, beverage, and personal care brands with barcode SKUs, manufacturing locations, packaging types, and co-packing/retail distribution buying intent.
+
+## #119 US Craft Microbrewery, Taproom & Beverage Producer Scraper
+- Store URL: https://apify.com/zinjaink/openbrewerydb-regional-microbrewery-and-taproom-leads
+- REST Webhook: https://zinjaink--openbrewerydb-regional-microbrewery-and-taproom-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openbrewerydb-regional-microbrewery-and-taproom-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openbrewerydb-regional-microbrewery-and-taproom-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/119-openbrewerydb-regional-microbrewery-and-taproom-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/119-openbrewerydb-regional-microbrewery-and-taproom-leads-sample.csv
+- Summary: Extract verified US microbreweries, regional craft breweries, contract producers, and brewpubs with official websites, direct phone numbers, street addresses, and hospitality POS/equipment intent.
+
+## #120 FDA Veterinary Pharma & Pet Health Manufacturer Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-veterinary-adverse-event-pet-health-brand-leads
+- REST Webhook: https://zinjaink--fda-veterinary-adverse-event-pet-health-brand-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-veterinary-adverse-event-pet-health-brand-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-veterinary-adverse-event-pet-health-brand-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/120-fda-veterinary-adverse-event-pet-health-brand-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/120-fda-veterinary-adverse-event-pet-health-brand-leads-sample.csv
+- Summary: Extract veterinary pharmaceutical manufacturers, companion animal health brands, and livestock biologics sponsors from FDA Center for Veterinary Medicine (CVM) filings with pharmacovigilance intent.
+
+## #121 CISA Ransomware-Exploited CVE & Enterprise Vendor Lead Scraper
+- Store URL: https://apify.com/zinjaink/cisa-ransomware-exploited-cve-and-vendor-patch-leads
+- REST Webhook: https://zinjaink--cisa-ransomware-exploited-cve-and-vendor-patch-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--cisa-ransomware-exploited-cve-and-vendor-patch-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--cisa-ransomware-exploited-cve-and-vendor-patch-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/121-cisa-ransomware-exploited-cve-and-vendor-patch-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/121-cisa-ransomware-exploited-cve-and-vendor-patch-leads-sample.csv
+- Summary: Extract enterprise software and hardware vendors from the official CISA Known Exploited Vulnerabilities (KEV) catalog with active ransomware exploitation flags, mandatory patch deadlines, and MSSP intent.
+
+## #122 GitHub & OSV Open-Source Supply-Chain Security Lead Scraper
+- Store URL: https://apify.com/zinjaink/osv-open-source-supply-chain-security-advisory-leads
+- REST Webhook: https://zinjaink--osv-open-source-supply-chain-security-advisory-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--osv-open-source-supply-chain-security-advisory-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--osv-open-source-supply-chain-security-advisory-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/122-osv-open-source-supply-chain-security-advisory-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/122-osv-open-source-supply-chain-security-advisory-leads-sample.csv
+- Summary: Extract critical and high-severity open-source supply-chain security advisories (GHSA/CVE) across npm, PyPI, Go, Rust, and Maven with affected package maintainers, repositories, and AppSec intent.
+
+## #123 Hacker News "Show HN" AI & B2B SaaS Founder Launch Scraper
+- Store URL: https://apify.com/zinjaink/hackernews-show-hn-ai-and-b2b-saas-founder-leads
+- REST Webhook: https://zinjaink--hackernews-show-hn-ai-and-b2b-saas-founder-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--hackernews-show-hn-ai-and-b2b-saas-founder-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--hackernews-show-hn-ai-and-b2b-saas-founder-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/123-hackernews-show-hn-ai-and-b2b-saas-founder-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/123-hackernews-show-hn-ai-and-b2b-saas-founder-leads-sample.csv
+- Summary: Extract technical founders launching new AI, developer tools, and B2B SaaS products on Hacker News (Show HN) with live product URLs, founder handles, community upvotes, and GTM buying intent.
+
+## #124 Remotive Global Remote SaaS & AI Engineering Employer Scraper
+- Store URL: https://apify.com/zinjaink/remotive-global-remote-saas-eng-employer-leads
+- REST Webhook: https://zinjaink--remotive-global-remote-saas-eng-employer-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--remotive-global-remote-saas-eng-employer-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--remotive-global-remote-saas-eng-employer-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/124-remotive-global-remote-saas-eng-employer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/124-remotive-global-remote-saas-eng-employer-leads-sample.csv
+- Summary: Extract actively hiring remote-first SaaS, AI, and FinTech companies from the official Remotive API with company names, open engineering roles, salary bands, and EOR/recruiting buying intent.
+
+## #125 PeeringDB Hyperscale Data Center & Colocation Facility Scraper
+- Store URL: https://apify.com/zinjaink/peeringdb-cloud-ixp-and-hyperscale-colocation-leads
+- REST Webhook: https://zinjaink--peeringdb-cloud-ixp-and-hyperscale-colocation-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--peeringdb-cloud-ixp-and-hyperscale-colocation-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--peeringdb-cloud-ixp-and-hyperscale-colocation-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/125-peeringdb-cloud-ixp-and-hyperscale-colocation-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/125-peeringdb-cloud-ixp-and-hyperscale-colocation-leads-sample.csv
+- Summary: Extract carrier-neutral data centers, hyperscale colocation facilities, and interconnection hubs from PeeringDB with operator names, corporate websites, cities, countries, and network count.
+
+## #126 FDA GUDID UDI Medical Device OEM & Direct Contact Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-udi-gudid-medical-device-identifier-and-oem-leads
+- REST Webhook: https://zinjaink--fda-udi-gudid-medical-device-identifier-and-oem-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-udi-gudid-medical-device-identifier-and-oem-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-udi-gudid-medical-device-identifier-and-oem-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/126-fda-udi-gudid-medical-device-identifier-and-oem-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/126-fda-udi-gudid-medical-device-identifier-and-oem-leads-sample.csv
+- Summary: Extract FDA GUDID Unique Device Identifier (UDI) medical device OEMs, direct regulatory contact emails, phone numbers, MRI safety status, and sterilization flags with Cause & Effect intent.
+
+## #127 FDA Class II/III & De Novo Medical Device Classification Leads
+- Store URL: https://apify.com/zinjaink/fda-denovo-breakthrough-medical-device-sponsor-leads
+- REST Webhook: https://zinjaink--fda-denovo-breakthrough-medical-device-sponsor-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-denovo-breakthrough-medical-device-sponsor-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-denovo-breakthrough-medical-device-sponsor-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/127-fda-denovo-breakthrough-medical-device-sponsor-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/127-fda-denovo-breakthrough-medical-device-sponsor-leads-sample.csv
+- Summary: Extract FDA medical device classification panels, Class II/III high-risk implant and life-sustain categories, CFR regulation numbers, and product codes with Cause & Effect buying intent.
+
+## #128 FDA MAUDE Surgical & Implant Adverse Event OEM Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-maude-surgical-robotics-and-implant-adverse-leads
+- REST Webhook: https://zinjaink--fda-maude-surgical-robotics-and-implant-adverse-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-maude-surgical-robotics-and-implant-adverse-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-maude-surgical-robotics-and-implant-adverse-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/128-fda-maude-surgical-robotics-and-implant-adverse-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/128-fda-maude-surgical-robotics-and-implant-adverse-leads-sample.csv
+- Summary: Extract medical device OEMs facing FDA MAUDE malfunction, injury, and surgical implant adverse event reports with manufacturer addresses and Cause & Effect CAPA remediation intent.
+
+## #129 ClinicalTrials.gov CAR-T, Cell & Gene Therapy Biotech Leads
+- Store URL: https://apify.com/zinjaink/clinicaltrials-cell-and-gene-therapy-biotech-leads
+- REST Webhook: https://zinjaink--clinicaltrials-cell-and-gene-therapy-biotech-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--clinicaltrials-cell-and-gene-therapy-biotech-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--clinicaltrials-cell-and-gene-therapy-biotech-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/129-clinicaltrials-cell-and-gene-therapy-biotech-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/129-clinicaltrials-cell-and-gene-therapy-biotech-leads-sample.csv
+- Summary: Extract biotech and pharma sponsors running CAR-T, CRISPR, AAV viral vector, and cell & gene therapy clinical trials with PI contacts and Cause & Effect viral vector CDMO buying intent.
+
+## #130 FDA NDC Biologics (BLA) & Biosimilar Manufacturer Lead Scraper
+- Store URL: https://apify.com/zinjaink/fda-ndc-biologics-and-biosimilar-manufacturer-leads
+- REST Webhook: https://zinjaink--fda-ndc-biologics-and-biosimilar-manufacturer-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fda-ndc-biologics-and-biosimilar-manufacturer-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fda-ndc-biologics-and-biosimilar-manufacturer-leads.apify.actor/mcp
+- Price: $0.028 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/130-fda-ndc-biologics-and-biosimilar-manufacturer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/130-fda-ndc-biologics-and-biosimilar-manufacturer-leads-sample.csv
+- Summary: Extract FDA National Drug Code (NDC) Biologics License Application (BLA) manufacturers, monoclonal antibodies, sterile injectables, and packaging configurations with Cause & Effect intent.
+
+## #131 DeFiLlama Stablecoin Issuer & RWA Treasury Lead Scraper
+- Store URL: https://apify.com/zinjaink/defillama-stablecoin-issuer-cross-chain-bridge-leads
+- REST Webhook: https://zinjaink--defillama-stablecoin-issuer-cross-chain-bridge-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--defillama-stablecoin-issuer-cross-chain-bridge-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--defillama-stablecoin-issuer-cross-chain-bridge-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/131-defillama-stablecoin-issuer-cross-chain-bridge-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/131-defillama-stablecoin-issuer-cross-chain-bridge-leads-sample.csv
+- Summary: Extract institutional stablecoin issuers, RWA-backed digital asset treasuries, circulating supply, peg mechanisms, and multi-chain deployment footprints with Cause & Effect buying intent.
+
+## #132 GLEIF Cayman, Luxembourg & Ireland SPV & Hedge Fund Leads
+- Store URL: https://apify.com/zinjaink/gleif-cayman-luxembourg-and-delaware-spv-fund-leads
+- REST Webhook: https://zinjaink--gleif-cayman-luxembourg-and-delaware-spv-fund-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--gleif-cayman-luxembourg-and-delaware-spv-fund-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--gleif-cayman-luxembourg-and-delaware-spv-fund-leads.apify.actor/mcp
+- Price: $0.028 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/132-gleif-cayman-luxembourg-and-delaware-spv-fund-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/132-gleif-cayman-luxembourg-and-delaware-spv-fund-leads-sample.csv
+- Summary: Extract verified Legal Entity Identifiers (LEIs) for Cayman Islands, Luxembourg, and Ireland offshore funds, SPVs, and securitization vehicles with Cause & Effect fund administration intent.
+
+## #133 FDIC Wealth Management, Trust & High-ROE Bank Lead Scraper
+- Store URL: https://apify.com/zinjaink/fdic-wealth-management-and-trust-powers-bank-leads
+- REST Webhook: https://zinjaink--fdic-wealth-management-and-trust-powers-bank-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--fdic-wealth-management-and-trust-powers-bank-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--fdic-wealth-management-and-trust-powers-bank-leads.apify.actor/mcp
+- Price: $0.028 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/133-fdic-wealth-management-and-trust-powers-bank-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/133-fdic-wealth-management-and-trust-powers-bank-leads-sample.csv
+- Summary: Extract FDIC-insured banks ranked by net income, return on equity (ROE), asset size, and fiduciary trust powers with headquarters addresses and Cause & Effect wealth-tech buying intent.
+
+## #134 CoinGecko Layer-1 & Layer-2 Blockchain Foundation Leads
+- Store URL: https://apify.com/zinjaink/coingecko-layer1-layer2-blockchain-foundation-leads
+- REST Webhook: https://zinjaink--coingecko-layer1-layer2-blockchain-foundation-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--coingecko-layer1-layer2-blockchain-foundation-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--coingecko-layer1-layer2-blockchain-foundation-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/134-coingecko-layer1-layer2-blockchain-foundation-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/134-coingecko-layer1-layer2-blockchain-foundation-leads-sample.csv
+- Summary: Extract Layer-1 and Layer-2 smart contract platform foundations, market capitalizations, 24h trading volumes, and ATH drawdowns with Cause & Effect ecosystem grant and security buying intent.
+
+## #135 World Bank Water, Desalination & Climate Project Leads
+- Store URL: https://apify.com/zinjaink/world-bank-water-sanitation-climate-resilience-leads
+- REST Webhook: https://zinjaink--world-bank-water-sanitation-climate-resilience-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--world-bank-water-sanitation-climate-resilience-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--world-bank-water-sanitation-climate-resilience-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/135-world-bank-water-sanitation-climate-resilience-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/135-world-bank-water-sanitation-climate-resilience-leads-sample.csv
+- Summary: Extract World Bank-financed water supply, sanitation, desalination, and flood-resilience infrastructure projects, borrower ministries, implementing agencies, and loan commitments with Cause & Effect intent.
+
+## #136 ArtifactHub Kubernetes Security & Observability Vendor Leads
+- Store URL: https://apify.com/zinjaink/artifacthub-cloud-native-security-monitoring-leads
+- REST Webhook: https://zinjaink--artifacthub-cloud-native-security-monitoring-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--artifacthub-cloud-native-security-monitoring-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--artifacthub-cloud-native-security-monitoring-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/136-artifacthub-cloud-native-security-monitoring-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/136-artifacthub-cloud-native-security-monitoring-leads-sample.csv
+- Summary: Extract Kubernetes Helm chart and cloud-native security, eBPF monitoring, and zero-trust publishers on ArtifactHub with verified orgs, stars, and Cause & Effect DevSecOps buying intent.
+
+## #137 OpenVSX AI Coding Assistant & Cursor/VSCode Extension Leads
+- Store URL: https://apify.com/zinjaink/openvsx-ai-coding-assistant-and-developer-tool-leads
+- REST Webhook: https://zinjaink--openvsx-ai-coding-assistant-and-developer-tool-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openvsx-ai-coding-assistant-and-developer-tool-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openvsx-ai-coding-assistant-and-developer-tool-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/137-openvsx-ai-coding-assistant-and-developer-tool-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/137-openvsx-ai-coding-assistant-and-developer-tool-leads-sample.csv
+- Summary: Extract AI coding assistant, LLM copilot, and developer tool publishers on the Eclipse OpenVSX Registry (used by Cursor, Windsurf, VSCodium) with download velocity and Cause & Effect intent.
+
+## #138 NPM TypeScript, React & Next.js UI Library Maintainer Leads
+- Store URL: https://apify.com/zinjaink/npms-typescript-react-and-nextjs-ui-vendor-leads
+- REST Webhook: https://zinjaink--npms-typescript-react-and-nextjs-ui-vendor-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--npms-typescript-react-and-nextjs-ui-vendor-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--npms-typescript-react-and-nextjs-ui-vendor-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/138-npms-typescript-react-and-nextjs-ui-vendor-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/138-npms-typescript-react-and-nextjs-ui-vendor-leads-sample.csv
+- Summary: Extract TypeScript, React, and Next.js UI component library publishers and frontend SDK maintainers from the NPM Registry with direct maintainer emails and Cause & Effect intent.
+
+## #139 Crates.io Rust WebAssembly (Wasm) & Edge Cloud Vendor Leads
+- Store URL: https://apify.com/zinjaink/crates-io-webassembly-and-edge-cloud-publisher-leads
+- REST Webhook: https://zinjaink--crates-io-webassembly-and-edge-cloud-publisher-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--crates-io-webassembly-and-edge-cloud-publisher-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--crates-io-webassembly-and-edge-cloud-publisher-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/139-crates-io-webassembly-and-edge-cloud-publisher-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/139-crates-io-webassembly-and-edge-cloud-publisher-leads-sample.csv
+- Summary: Extract high-download Rust WebAssembly (Wasm), WASI, and edge compute library publishers on Crates.io with repository links, recent downloads, and Cause & Effect edge cloud buying intent.
+
+## #140 WordPress B2B CRM, Booking & Membership Plugin SaaS Leads
+- Store URL: https://apify.com/zinjaink/wordpress-b2b-crm-booking-and-membership-plugin-leads
+- REST Webhook: https://zinjaink--wordpress-b2b-crm-booking-and-membership-plugin-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--wordpress-b2b-crm-booking-and-membership-plugin-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--wordpress-b2b-crm-booking-and-membership-plugin-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/140-wordpress-b2b-crm-booking-and-membership-plugin-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/140-wordpress-b2b-crm-booking-and-membership-plugin-leads-sample.csv
+- Summary: Extract WordPress B2B CRM, appointment booking, and membership plugin vendors with active install counts, support ticket resolution rates, and Cause & Effect SaaS expansion buying intent.

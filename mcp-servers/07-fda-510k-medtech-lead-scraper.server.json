@@ -1,0 +1,17 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
+  "name": "io.github.thairumwangi/fda-510k-medtech-lead-scraper",
+  "version": "1.0.0",
+  "title": "New FDA 510(k) Medical Device Clearances and Enrich MedTech Sponsors",
+  "description": "The 90 days right after FDA 510(k) clearance is when medical device companies hire commercial teams and lock in manufacturing partners. Fetches newly cleared FDA 510(k) medical device submissions including applicant company, device class, advisory committee, and decision date.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--fda-510k-medtech-lead-scraper.apify.actor/mcp"
+    }
+  ]
+}

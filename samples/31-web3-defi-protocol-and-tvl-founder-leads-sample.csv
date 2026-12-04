@@ -1,0 +1,11 @@
+protocolName,symbol,category,websiteDomain,websiteUrl,twitterHandle,twitterUrl,tvlUsd,primaryChain,supportedChains,auditsCount,scrapedAt
+Binance CEX,BNB,CEX,binance.com,https://www.binance.com,@binance,https://x.com/binance,135069942580,Multi-Chain,"Ethereum, Bitcoin, Solana, Binance, Ripple, Tron",0,2026-11-01T08:43:47.519Z
+OKX,OKB,CEX,okx.com,https://www.okx.com,@okx,https://x.com/okx,28572143204,Multi-Chain,"Ethereum, Bitcoin, X Layer, Solana, Tron, Doge",0,2026-11-01T08:43:47.590Z
+Lido,LDO,Liquid Staking,lido.fi,https://lido.fi/,@LidoFinance,https://x.com/LidoFinance,22022694138,Multi-Chain,"Ethereum, Solana, Terra, Moonriver, Moonbeam",2,2026-11-01T08:43:47.621Z
+LayerZero V2,ZRO,Bridge,layerzero.network,https://layerzero.network/,@LayerZero_Core,https://x.com/LayerZero_Core,16666094685,Multi-Chain,"Polygon, Ethereum, ApeChain, Arbitrum, Base, Tron",2,2026-11-01T08:43:47.679Z
+Aave V3,AAVE,Lending,aave.com,https://aave.com,@aave,https://x.com/aave,15332741951,Multi-Chain,"Ethereum, Base, Arbitrum, Plasma, Avalanche, Monad",2,2026-11-01T08:43:47.707Z
+Bybit,-,CEX,bybit.com,https://www.bybit.com,@Bybit_Official,https://x.com/Bybit_Official,14654374129,Multi-Chain,"Bitcoin, Ethereum, Tron, Solana, Binance, Mantle",0,2026-11-01T08:43:47.736Z
+Bitfinex,-,CEX,bitfinex.com,https://www.bitfinex.com,@bitfinex,https://x.com/bitfinex,14515657783,Multi-Chain,"Bitcoin, Ethereum, Tron, Solana, Avalanche, Near",0,2026-11-01T08:43:47.783Z
+Robinhood,-,CEX,robinhood.com,https://robinhood.com,@RobinhoodApp,https://x.com/RobinhoodApp,14053226137,Multi-Chain,"Bitcoin, Ethereum, Polygon, Avalanche",0,2026-11-01T08:43:47.813Z
+SSV Network,SSV,Staking Pool,ssv.network,https://ssv.network/,@ssv_network,https://x.com/ssv_network,11871881201,Ethereum,Ethereum,2,2026-11-01T08:43:47.848Z
+Morpho Blue,MORPHO,Lending,app.morpho.org,https://app.morpho.org,@Morpho,https://x.com/Morpho,10996537865,Multi-Chain,"Ethereum, Base, Robinhood Chain, Arc, Arbitrum, Monad",2,2026-11-01T08:43:47.898Z

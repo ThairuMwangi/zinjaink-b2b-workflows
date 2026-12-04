@@ -1,0 +1,53 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
+  "name": "io.github.thairumwangi/zinjaink-b2b-intelligence",
+  "version": "1.0.0",
+  "title": "ZinjaInk B2B Regulatory, Financial & Domain Intelligence MCP Suite",
+  "description": "Remote Streamable HTTP MCP servers for FDA 510(k)/Drugs, ClinicalTrials.gov, USDOT FMCSA fleets, FDIC banks, US Federal Contracts, NIH grants, EPA compliance, CISA KEVs, and B2B website email enrichment.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThairuMwangi/zinjaink-b2b-workflows"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--b2b-company-enricher.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--fmcsa-carrier-scraper.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--us-federal-contract-winner-leads.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--fda-510k-medtech-lead-scraper.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--biotech-clinical-trial-sponsor-leads.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--fdic-bank-and-financial-institution-leads.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--epa-industrial-facility-compliance-leads.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--nih-biomedical-grant-and-sbir-winner-leads.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--cisa-cybersecurity-vulnerability-and-vendor-leads.apify.actor/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://zinjaink--fda-orange-book-drug-patent-cliff-and-generic-leads.apify.actor/mcp"
+    }
+  ]
+}

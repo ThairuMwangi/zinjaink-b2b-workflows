@@ -1,0 +1,11 @@
+sponsorCompany,deviceTradeName,genericName,medicalSpecialty,streetAddress,city,state,zipCode,pmaNumber,decisionCode,decisionDate,scrapedAt
+"Medtronic Vascular, Inc.",Abre Venous Self-Expanding Stent System,"Stent, iliac vein",Cardiovascular,3033 Campus Dr.,Plymouth,MN,55441,P200026,OK30,2026-10-16,2026-11-01T08:43:51.921Z
+"Biotronik, Inc.",BIOexpress,"DEFIBRILLATOR, IMPLANTABLE, DUAL-CHAMBER",Cardiovascular,6024 Jean Rd.,Lake Oswego,OR,97035,P050023,APPR,2026-10-16,2026-11-01T08:43:52.004Z
+ZOLL Medical Corporation,ZOLL R Series Monitor/Defibrillator,Automated external defibrillators (non-wearable),Cardiovascular,269 & 271 Mill Rd.,Chelsmford,MA,01824,P160022,OK30,2026-10-16,2026-11-01T08:43:52.043Z
+"Saluda Medical Pty, Ltd.",Saluda Medical Evoke SCS System,"Stimulator, spinal-cord, totally implanted for pain relief",Neurology,"Level 1, 407 Pacific Hwy.",Atarmon,,NSW 2064,P190002,OK30,2026-10-16,2026-11-01T08:43:52.081Z
+"Endotronix, Inc.",Cordelia Pulmonary Artery Pressure Sensor System (CorPASS),"System, hemodynamic, implantable",Cardiovascular,1415 W. Diehl Rd.,Naperville,IL,60563,P230040,APPR,2026-10-16,2026-11-01T08:43:52.128Z
+"Lung Bioengineering, Inc.",LungFX Device,Normothermic preservation system for transplantation of initially unacceptable donor lungs,"Gastroenterology, Urology",Lb1 Bldg.,Silver Spring,MD,20910,P240033,APPR,2026-10-16,2026-11-01T08:43:52.168Z
+"Endologix, LLC",DETOUR System,"Stent graft, bypass, superficial femoral artery",Cardiovascular,3910 Brickway Blvd.,Santa Rosa,CA,95403,P220021,OK30,2026-10-16,2026-11-01T08:43:52.212Z
+"Vistakon, Division of Johnson & Johnson Vision Car",VISTAKON® (senofilcon A) Brand Contact Lenses,"Lenses, soft contact, extended wear",Ophthalmic,7500 Centurion Pkwy.,Jacksonville,FL,32256,P040045,OK30,2026-10-16,2026-11-01T08:43:52.252Z
+Caris Life Sciences,MI Cancer Seek,"Next generation sequencing oncology panel, somatic or germline variant detection system",Medical Genetics,4610 S. 44th Pl.,Phoenix,AZ,85040,P240010,APPR,2026-10-16,2026-11-01T08:43:52.286Z
+Medtronic Cardiac Rhythm Disease Management,MEDTRONIC SELECTSECURE LEAD MODEL 3830,Drug eluting permanent right ventricular (RV) or right atrial (RA) pacemaker electrodes,Cardiovascular,8200 Coral Sea St. N.E,Mounds View,MN,55112,P030036,OK30,2026-10-16,2026-11-01T08:43:52.324Z
