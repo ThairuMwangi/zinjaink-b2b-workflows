@@ -3,66 +3,66 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Track FDA Drugs@FDA NDA and Generic ANDA Approvals with Website Contact Enrichment\n\n### How it works\n1. **Scheduled Signal Run:** Triggers weekly on Monday morning and calls the [fda-orange-book-drug-patent-cliff-and-generic-leads](https://apify.com/zinjaink/fda-orange-book-drug-patent-cliff-and-generic-leads) Apify Actor using authenticated HTTP headers.\n2. **Signal Qualification & Deduplication:** Filters raw regulatory/market records for actionable entries and normalizes corporate domains.\n3. **2-Stage Contact Enrichment:** Passes qualified corporate domains into [b2b-company-enricher](https://apify.com/zinjaink/b2b-company-enricher) to append public emails, phone numbers, and LinkedIn company links before formatting the final CRM payload.\n\n### Setup\n1. Sign in to [Apify Console](https://console.apify.com/settings/integrations) and copy your API token.\n2. In n8n, create an **HTTP Header Auth** credential with **Name:** `Authorization` and **Value:** `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential inside the Apify HTTP Request node(s) and run a test execution.\n\n### Customization\n- Adjust filter parameters in the first HTTP Request JSON body (e.g., `maxResults`, geographic filters, or thresholds).\n- Connect the final **Format CRM Lead Payload** node to HubSpot, Salesforce, Google Sheets, Airtable, or Slack.",
-        "height": 500,
-        "width": 460,
+        "content": "## Track FDA Drugs@FDA NDA and Generic ANDA Approvals with Website Contact Enrichment\n\n### How it works\n1. **Weekly Schedule Trigger:** Runs automatically every Monday at 8:00 AM to capture fresh B2B records.\n2. **Primary Registry Extraction:** Calls the Apify Actor [`zinjaink/fda-orange-book-drug-patent-cliff-and-generic-leads`](https://apify.com/zinjaink/fda-orange-book-drug-patent-cliff-and-generic-leads) to pull structured records from official public filings.\n3. **Qualification & Domain Normalization:** Filters valid organizations, deduplicates records, and extracts clean corporate domains (automatically ignoring free webmail providers).\n4. **Website Enrichment & Google Sheets Sync:** Enriches corporate domains via [`zinjaink/b2b-company-enricher`](https://apify.com/zinjaink/b2b-company-enricher) for public website emails and LinkedIn company pages, merges the contact fields, and appends rows to Google Sheets.\n\n### Setup\n1. Copy your API token from [Apify Console -> Integrations](https://console.apify.com/settings/integrations).\n2. In n8n, create an **HTTP Header Auth** credential named `Apify Header Auth` with Header Name `Authorization` and Value `Bearer <paste-apify-token>`, then select it in the HTTP Request node(s).\n3. Connect your **Google Sheets OAuth2** credential in the **Append Leads to Google Sheets** node and select your destination spreadsheet and sheet tab.\n\n### Customization\n- Edit the JSON payload in **Extract Primary Signals (Apify)** to adjust geographic filters, thresholds, or `maxResults`.\n- Replace or supplement the Google Sheets node with HubSpot, Pipedrive, Salesforce, or Slack notifications.",
+        "height": 540,
+        "width": 480,
         "color": 4
       },
-      "id": "overview-note-91",
-      "name": "Sticky Note - Overview",
+      "id": "ec25cdff-03f0-4bf4-bf6d-2152080b0a0c",
+      "name": "Overview & Setup Guide",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        -340,
-        120
+        -380,
+        100
       ]
     },
     {
       "parameters": {
-        "content": "### Stage 1: Trigger & Buying Signal Extraction\nRuns on a weekly schedule and calls `zinjaink/fda-orange-book-drug-patent-cliff-and-generic-leads` on Apify via native Header Auth credentials.",
-        "height": 280,
-        "width": 500,
+        "content": "### Stage 1: Scheduled Trigger & Apify Extraction\nTriggers weekly and queries `zinjaink/fda-orange-book-drug-patent-cliff-and-generic-leads` using n8n HTTP Header Auth credentials.",
+        "height": 300,
+        "width": 480,
         "color": 5
       },
-      "id": "stage1-note-91",
-      "name": "Sticky Note - Stage 1",
+      "id": "9734b321-ac2e-41ab-a3c6-c367b9f06a8c",
+      "name": "Stage 1 Note",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        180,
-        160
+        160,
+        140
       ]
     },
     {
       "parameters": {
-        "content": "### Stage 2: Qualification & Deduplication\nRemoves empty rows and deduplicates organizations so downstream enrichment never bills twice for the same company.",
-        "height": 280,
+        "content": "### Stage 2: Filter & Corporate Domain Prep\nKeeps valid company records, removes duplicates, and derives clean corporate domains.",
+        "height": 300,
         "width": 500,
         "color": 6
       },
-      "id": "stage2-note-91",
-      "name": "Sticky Note - Stage 2",
+      "id": "eb61155d-ba9c-4246-a881-4dab77dcaa08",
+      "name": "Stage 2 Note",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        720,
-        160
+        680,
+        140
       ]
     },
     {
       "parameters": {
-        "content": "### Stage 3: Website Contact Enrichment & CRM Output\nEnriches corporate domains via `zinjaink/b2b-company-enricher` and maps verified outreach fields.",
-        "height": 280,
-        "width": 520,
+        "content": "### Stage 3: Contact Enrichment & Google Sheets Export\nEnriches corporate domains, formats clean outreach columns, and appends leads to Google Sheets.",
+        "height": 300,
+        "width": 740,
         "color": 7
       },
-      "id": "stage3-note-91",
-      "name": "Sticky Note - Stage 3",
+      "id": "fe0425a0-b480-4c03-a82a-5fd6a01b02d0",
+      "name": "Stage 3 Note",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        1260,
-        160
+        1220,
+        140
       ]
     },
     {
@@ -79,13 +79,13 @@
           ]
         }
       },
-      "id": "schedule-91",
-      "name": "Weekly Monday 8AM Trigger",
+      "id": "b7d3fb34-bc0a-4ecd-8f0b-82e922032814",
+      "name": "Weekly Monday 8AM Schedule",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
       "position": [
-        220,
-        280
+        200,
+        260
       ]
     },
     {
@@ -101,13 +101,13 @@
           "timeout": 120000
         }
       },
-      "id": "apify-extract-91",
-      "name": "Extract Vertical Signals (Apify)",
+      "id": "55586741-50ca-4054-ad57-46a1d5aa87c6",
+      "name": "Extract Primary Signals (Apify)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        460,
-        280
+        440,
+        260
       ]
     },
     {
@@ -120,8 +120,8 @@
           },
           "conditions": [
             {
-              "id": "cond-91",
-              "leftValue": "={{ $json.companyName || $json.organizationName || $json.sponsorName || $json.legalName || $json.vendorProject || $json.domain || $json.url || \"valid\" }}",
+              "id": "4b331125-4b36-451a-97b8-1740fbb8187b",
+              "leftValue": "={{ $json.legalName || $json.companyName || $json.applicantCompany || $json.leadSponsorName || $json.sponsorName || $json.organizationName || $json.vendorProject || $json.domain || $json.url || \"\" }}",
               "rightValue": "",
               "operator": {
                 "type": "string",
@@ -134,26 +134,26 @@
         },
         "options": {}
       },
-      "id": "filter-91",
-      "name": "Filter Non-Empty Leads",
+      "id": "233a3b8e-ef4a-48a5-9aa7-a5f262980751",
+      "name": "Filter Qualified Organizations",
       "type": "n8n-nodes-base.filter",
       "typeVersion": 2.2,
       "position": [
-        760,
-        280
+        720,
+        260
       ]
     },
     {
       "parameters": {
-        "jsCode": "const seen = new Set();\nconst output = [];\nfor (const item of $input.all()) {\n  const d = item.json || {};\n  const key = String(d.domain || d.website || d.companyName || d.organizationName || d.sponsorName || d.legalName || JSON.stringify(d).slice(0, 80)).toLowerCase().trim();\n  if (!key || seen.has(key)) continue;\n  seen.add(key);\n  output.push({ json: d });\n}\nreturn output;"
+        "jsCode": "const freeMail = new Set(['gmail.com','yahoo.com','hotmail.com','outlook.com','aol.com','icloud.com','msn.com','live.com','me.com','comcast.net','att.net','sbcglobal.net']);\nconst seen = new Set();\nconst results = [];\n\nfor (const item of $input.all()) {\n  const d = item.json || {};\n  const orgName = String(d.legalName || d.companyName || d.applicantCompany || d.leadSponsorName || d.sponsorName || d.organizationName || d.vendorProject || d.domain || '').trim();\n  let rawSite = String(d.website || d.companyWebsite || d.webaddr || d.domain || d.url || '').trim().toLowerCase();\n  const rawEmail = String(d.email || d.bestEmail || d.centralContactEmail || '').trim().toLowerCase();\n  if (!rawSite && rawEmail.includes('@')) {\n    const emailHost = rawEmail.split('@')[1];\n    if (emailHost && !freeMail.has(emailHost) && !emailHost.endsWith('.gov') && !emailHost.endsWith('.edu')) {\n      rawSite = emailHost;\n    }\n  }\n  const cleanDomain = rawSite.replace(/^https?:\\/\\//, '').replace(/^www\\./, '').split('/')[0];\n  const dedupeKey = (cleanDomain || orgName).toLowerCase();\n  if (!dedupeKey || seen.has(dedupeKey)) continue;\n  seen.add(dedupeKey);\n  results.push({ json: { ...d, _orgName: orgName, _corporateDomain: cleanDomain || '' } });\n}\nreturn results;"
       },
-      "id": "dedupe-91",
-      "name": "Deduplicate Organizations",
+      "id": "cfd6cd20-98b8-4cf8-83f8-c85898327524",
+      "name": "Deduplicate & Extract Corporate Domains",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        1000,
-        280
+        960,
+        260
       ]
     },
     {
@@ -164,118 +164,128 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ urls: $input.all().map(i => i.json.website || i.json.companyWebsite || i.json.webaddr || i.json.domain).filter(Boolean).slice(0, 25), maxPagesPerDomain: 3 }) }}",
+        "jsonBody": "={{ JSON.stringify({ urls: $input.all().map(i => i.json._corporateDomain).filter(Boolean).slice(0, 25), maxPagesPerDomain: 3, onlyWithEmails: false }) }}",
         "options": {
           "timeout": 120000
         }
       },
-      "id": "enrich-domains-91",
-      "name": "Enrich Company Contacts (Apify)",
+      "id": "fbf1290b-a51c-4277-9ab8-303b4f01d4cd",
+      "name": "Enrich Corporate Websites (Apify)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        1300,
-        280
+        1260,
+        260
       ]
     },
     {
       "parameters": {
-        "assignments": {
-          "assignments": [
-            {
-              "id": "f1-91",
-              "name": "companyOrEntity",
-              "value": "={{ $json.companyName || $json.title || $json.organizationName || $json.sponsorName || $json.legalName || $json.domain || \"\" }}",
-              "type": "string"
-            },
-            {
-              "id": "f2-91",
-              "name": "website",
-              "value": "={{ $json.url || $json.website || $json.domain || \"\" }}",
-              "type": "string"
-            },
-            {
-              "id": "f3-91",
-              "name": "emails",
-              "value": "={{ Array.isArray($json.emails) ? $json.emails.join(\", \") : ($json.primaryEmail || $json.email || \"\") }}",
-              "type": "string"
-            },
-            {
-              "id": "f4-91",
-              "name": "phones",
-              "value": "={{ Array.isArray($json.phones) ? $json.phones.join(\", \") : ($json.primaryPhone || $json.phone || \"\") }}",
-              "type": "string"
-            },
-            {
-              "id": "f5-91",
-              "name": "buyingSignalAngle",
-              "value": "={{ $json.outreachAngle || $json.buyingTriggerCause || $json.description || \"Verified vertical signal lead\" }}",
-              "type": "string"
-            }
-          ]
+        "jsCode": "const enrichedByDomain = new Map();\nfor (const item of $input.all()) {\n  const e = item.json || {};\n  const dom = String(e.domain || e.url || '').replace(/^https?:\\/\\//, '').replace(/^www\\./, '').split('/')[0].toLowerCase();\n  if (dom) enrichedByDomain.set(dom, e);\n}\n\nconst baseItems = $('Deduplicate & Extract Corporate Domains').all();\nreturn baseItems.map((b) => {\n  const d = b.json || {};\n  const match = d._corporateDomain ? enrichedByDomain.get(d._corporateDomain.toLowerCase()) : null;\n  const primaryEmail = d.email || d.centralContactEmail || match?.bestEmail || (Array.isArray(match?.allEmails) ? match.allEmails[0] : '') || '';\n  const primaryPhone = d.phoneFormatted || d.phone || d.centralContactPhone || '';\n  const contactPerson = d.primaryOfficer || d.contactName || d.centralContactName || d.principalInvestigator || '';\n  const signalSummary = d.outreachAngle || d.commercializationSignal || d.buyingTriggerCause || (d.powerUnits ? ('Active Fleet: ' + d.powerUnits + ' Power Units (DOT ' + d.dotNumber + ')') : '') || d.studyTitle || d.deviceName || 'Verified registry buying signal';\n  return {\n    json: {\n      organization: d._orgName,\n      contactName: contactPerson,\n      email: primaryEmail,\n      phone: primaryPhone,\n      domain: d._corporateDomain,\n      linkedinUrl: match?.linkedinUrl || '',\n      buyingSignal: signalSummary\n    }\n  };\n});"
+      },
+      "id": "615740dc-008d-4626-ad94-0f2f815bf730",
+      "name": "Merge Registry & Website Contacts",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1500,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": "B2B Buying Signal Leads"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": []
         },
         "options": {}
       },
-      "id": "crm-payload-91",
-      "name": "Format CRM Lead Payload",
-      "type": "n8n-nodes-base.set",
-      "typeVersion": 3.4,
+      "id": "6143d973-95d3-4902-bd79-e38b56657342",
+      "name": "Append Leads to Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
       "position": [
-        1560,
-        280
+        1740,
+        260
       ]
     }
   ],
+  "pinData": {},
   "connections": {
-    "Weekly Monday 8AM Trigger": {
+    "Weekly Monday 8AM Schedule": {
       "main": [
         [
           {
-            "node": "Extract Vertical Signals (Apify)",
+            "node": "Extract Primary Signals (Apify)",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Extract Vertical Signals (Apify)": {
+    "Extract Primary Signals (Apify)": {
       "main": [
         [
           {
-            "node": "Filter Non-Empty Leads",
+            "node": "Filter Qualified Organizations",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Filter Non-Empty Leads": {
+    "Filter Qualified Organizations": {
       "main": [
         [
           {
-            "node": "Deduplicate Organizations",
+            "node": "Deduplicate & Extract Corporate Domains",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Deduplicate Organizations": {
+    "Deduplicate & Extract Corporate Domains": {
       "main": [
         [
           {
-            "node": "Enrich Company Contacts (Apify)",
+            "node": "Enrich Corporate Websites (Apify)",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Enrich Company Contacts (Apify)": {
+    "Enrich Corporate Websites (Apify)": {
       "main": [
         [
           {
-            "node": "Format CRM Lead Payload",
+            "node": "Merge Registry & Website Contacts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge Registry & Website Contacts": {
+      "main": [
+        [
+          {
+            "node": "Append Leads to Google Sheets",
             "type": "main",
             "index": 0
           }
@@ -283,7 +293,11 @@
       ]
     }
   },
+  "active": false,
   "settings": {
     "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
   }
 }
