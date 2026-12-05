@@ -1,4 +1,4 @@
-# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-04)
+# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-05)
 
 ## #01 B2B Company, Contact, Tech Stack & Buying Signal Enricher
 - Store URL: https://apify.com/zinjaink/b2b-company-enricher
@@ -1399,3 +1399,53 @@
 - n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/140-wordpress-b2b-crm-booking-and-membership-plugin-leads.json
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/140-wordpress-b2b-crm-booking-and-membership-plugin-leads-sample.csv
 - Summary: Extract WordPress B2B CRM, appointment booking, and membership plugin vendors with active install counts, support ticket resolution rates, and Cause & Effect SaaS expansion buying intent.
+
+## #141 OpenAlex Solid-State Battery & Electrochemistry Lab Leads
+- Store URL: https://apify.com/zinjaink/openalex-solid-state-battery-energy-storage-leads
+- REST Webhook: https://zinjaink--openalex-solid-state-battery-energy-storage-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openalex-solid-state-battery-energy-storage-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openalex-solid-state-battery-energy-storage-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/141-openalex-solid-state-battery-energy-storage-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/141-openalex-solid-state-battery-energy-storage-leads-sample.csv
+- Summary: Extract principal investigators, electrochemistry R&D labs, and corporate battery institutions publishing high-impact solid-state electrolyte research with Cause & Effect lab equipment intent.
+
+## #142 OpenAlex Humanoid Robotics & Embodied AI Lab Lead Scraper
+- Store URL: https://apify.com/zinjaink/openalex-humanoid-robotics-autonomous-systems-leads
+- REST Webhook: https://zinjaink--openalex-humanoid-robotics-autonomous-systems-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openalex-humanoid-robotics-autonomous-systems-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openalex-humanoid-robotics-autonomous-systems-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/142-openalex-humanoid-robotics-autonomous-systems-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/142-openalex-humanoid-robotics-autonomous-systems-leads-sample.csv
+- Summary: Extract robotics laboratories, embodied AI researchers, and autonomous manipulation institutions from OpenAlex with citation velocity and Cause & Effect actuator and sensor buying intent.
+
+## #143 Europe PMC Neurology, CNS & Longevity Research Lab Leads
+- Store URL: https://apify.com/zinjaink/europe-pmc-longevity-neurology-and-rare-disease-leads
+- REST Webhook: https://zinjaink--europe-pmc-longevity-neurology-and-rare-disease-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--europe-pmc-longevity-neurology-and-rare-disease-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--europe-pmc-longevity-neurology-and-rare-disease-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/143-europe-pmc-longevity-neurology-and-rare-disease-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/143-europe-pmc-longevity-neurology-and-rare-disease-leads-sample.csv
+- Summary: Extract neurodegenerative disease, Alzheimer’s, Parkinson’s, and longevity biomedical investigators and institutions from Europe PMC with PMIDs and Cause & Effect CNS reagent intent.
+
+## #144 Crossref Funded Clean-Tech, Hydrogen & Semiconductor Leads
+- Store URL: https://apify.com/zinjaink/crossref-semiconductor-clean-tech-patent-grant-leads
+- REST Webhook: https://zinjaink--crossref-semiconductor-clean-tech-patent-grant-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--crossref-semiconductor-clean-tech-patent-grant-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--crossref-semiconductor-clean-tech-patent-grant-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/144-crossref-semiconductor-clean-tech-patent-grant-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/144-crossref-semiconductor-clean-tech-patent-grant-leads-sample.csv
+- Summary: Extract grant-funded hydrogen fuel cell, semiconductor packaging, and clean-tech engineering teams from Crossref with funder award numbers, publishers, and Cause & Effect R&D procurement intent.
+
+## #145 ROR Global Hospital Network & Academic Medical Center Leads
+- Store URL: https://apify.com/zinjaink/ror-global-hospital-network-and-clinical-center-leads
+- REST Webhook: https://zinjaink--ror-global-hospital-network-and-clinical-center-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--ror-global-hospital-network-and-clinical-center-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--ror-global-hospital-network-and-clinical-center-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/145-ror-global-hospital-network-and-clinical-center-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/145-ror-global-hospital-network-and-clinical-center-leads-sample.csv
+- Summary: Extract verified global hospital networks, academic medical centers, and clinical health systems from the Research Organization Registry (ROR v2) with domains and Cause & Effect health-IT intent.

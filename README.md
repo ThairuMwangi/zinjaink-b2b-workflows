@@ -1,6 +1,6 @@
 # ZinjaInk B2B Buying-Trigger Workflows (`n8n` + REST Webhooks + `MCP`)
 
-*Last updated: 2026-12-04 · **140 Live Store Actors** (expanding daily by 5/day to **440 total**)*
+*Last updated: 2026-12-05 · **145 Live Store Actors** (expanding daily by 5/day to **440 total**)*
 
 Open-source repository of **440 `n8n` automation workflows (`.json`)**, **10 multi-node Creator Hub pipelines**, **Model Context Protocol (`MCP`) server manifests**, and **440 sample lead datasets (`.csv`)** built on public regulatory, financial, scientific, and developer registries via [Apify Store (`zinjaink`)](https://apify.com/zinjaink).
 
@@ -56,7 +56,7 @@ Add any live endpoint below to **Claude Desktop, Claude Code, Cursor, Windsurf, 
 
 ---
 
-## Live Apify Store Catalog (140 Active Actors Today)
+## Live Apify Store Catalog (145 Active Actors Today)
 
 Searchable web view: **https://thairumwangi.github.io/zinjaink-b2b-workflows/**
 
@@ -202,17 +202,17 @@ Searchable web view: **https://thairumwangi.github.io/zinjaink-b2b-workflows/**
 | **#138** | [NPM TypeScript, React & Next.js UI Library Maintainer Leads](https://apify.com/zinjaink/npms-typescript-react-and-nextjs-ui-vendor-leads) | `https://zinjaink--npms-typescript-react-and-nextjs-ui-vendor-leads.apify.actor/mcp` | [n8n JSON](./n8n/138-npms-typescript-react-and-nextjs-ui-vendor-leads.json) | [Sample CSV](./samples/138-npms-typescript-react-and-nextjs-ui-vendor-leads-sample.csv) |
 | **#139** | [Crates.io Rust WebAssembly (Wasm) & Edge Cloud Vendor Leads](https://apify.com/zinjaink/crates-io-webassembly-and-edge-cloud-publisher-leads) | `https://zinjaink--crates-io-webassembly-and-edge-cloud-publisher-leads.apify.actor/mcp` | [n8n JSON](./n8n/139-crates-io-webassembly-and-edge-cloud-publisher-leads.json) | [Sample CSV](./samples/139-crates-io-webassembly-and-edge-cloud-publisher-leads-sample.csv) |
 | **#140** | [WordPress B2B CRM, Booking & Membership Plugin SaaS Leads](https://apify.com/zinjaink/wordpress-b2b-crm-booking-and-membership-plugin-leads) | `https://zinjaink--wordpress-b2b-crm-booking-and-membership-plugin-leads.apify.actor/mcp` | [n8n JSON](./n8n/140-wordpress-b2b-crm-booking-and-membership-plugin-leads.json) | [Sample CSV](./samples/140-wordpress-b2b-crm-booking-and-membership-plugin-leads-sample.csv) |
+| **#141** | [OpenAlex Solid-State Battery & Electrochemistry Lab Leads](https://apify.com/zinjaink/openalex-solid-state-battery-energy-storage-leads) | `https://zinjaink--openalex-solid-state-battery-energy-storage-leads.apify.actor/mcp` | [n8n JSON](./n8n/141-openalex-solid-state-battery-energy-storage-leads.json) | [Sample CSV](./samples/141-openalex-solid-state-battery-energy-storage-leads-sample.csv) |
+| **#142** | [OpenAlex Humanoid Robotics & Embodied AI Lab Lead Scraper](https://apify.com/zinjaink/openalex-humanoid-robotics-autonomous-systems-leads) | `https://zinjaink--openalex-humanoid-robotics-autonomous-systems-leads.apify.actor/mcp` | [n8n JSON](./n8n/142-openalex-humanoid-robotics-autonomous-systems-leads.json) | [Sample CSV](./samples/142-openalex-humanoid-robotics-autonomous-systems-leads-sample.csv) |
+| **#143** | [Europe PMC Neurology, CNS & Longevity Research Lab Leads](https://apify.com/zinjaink/europe-pmc-longevity-neurology-and-rare-disease-leads) | `https://zinjaink--europe-pmc-longevity-neurology-and-rare-disease-leads.apify.actor/mcp` | [n8n JSON](./n8n/143-europe-pmc-longevity-neurology-and-rare-disease-leads.json) | [Sample CSV](./samples/143-europe-pmc-longevity-neurology-and-rare-disease-leads-sample.csv) |
+| **#144** | [Crossref Funded Clean-Tech, Hydrogen & Semiconductor Leads](https://apify.com/zinjaink/crossref-semiconductor-clean-tech-patent-grant-leads) | `https://zinjaink--crossref-semiconductor-clean-tech-patent-grant-leads.apify.actor/mcp` | [n8n JSON](./n8n/144-crossref-semiconductor-clean-tech-patent-grant-leads.json) | [Sample CSV](./samples/144-crossref-semiconductor-clean-tech-patent-grant-leads-sample.csv) |
+| **#145** | [ROR Global Hospital Network & Academic Medical Center Leads](https://apify.com/zinjaink/ror-global-hospital-network-and-clinical-center-leads) | `https://zinjaink--ror-global-hospital-network-and-clinical-center-leads.apify.actor/mcp` | [n8n JSON](./n8n/145-ror-global-hospital-network-and-clinical-center-leads.json) | [Sample CSV](./samples/145-ror-global-hospital-network-and-clinical-center-leads-sample.csv) |
 
 <details>
-<summary><strong>Upcoming Daily Release Queue (300 Pre-Built Workflows & Sample Datasets — 5 Added Live Daily)</strong></summary>
+<summary><strong>Upcoming Daily Release Queue (295 Pre-Built Workflows & Sample Datasets — 5 Added Live Daily)</strong></summary>
 
 | # | Scheduled Actor | Store Rollout | `n8n` Workflow | Sample CSV |
 | :--- | :--- | :---: | :---: | :---: |
-| **#141** | OpenAlex Solid-State Battery & Electrochemistry Lab Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/141-openalex-solid-state-battery-energy-storage-leads.json) | [Sample CSV](./samples/141-openalex-solid-state-battery-energy-storage-leads-sample.csv) |
-| **#142** | OpenAlex Humanoid Robotics & Embodied AI Lab Lead Scraper *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/142-openalex-humanoid-robotics-autonomous-systems-leads.json) | [Sample CSV](./samples/142-openalex-humanoid-robotics-autonomous-systems-leads-sample.csv) |
-| **#143** | Europe PMC Neurology, CNS & Longevity Research Lab Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/143-europe-pmc-longevity-neurology-and-rare-disease-leads.json) | [Sample CSV](./samples/143-europe-pmc-longevity-neurology-and-rare-disease-leads-sample.csv) |
-| **#144** | Crossref Funded Clean-Tech, Hydrogen & Semiconductor Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/144-crossref-semiconductor-clean-tech-patent-grant-leads.json) | [Sample CSV](./samples/144-crossref-semiconductor-clean-tech-patent-grant-leads-sample.csv) |
-| **#145** | ROR Global Hospital Network & Academic Medical Center Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/145-ror-global-hospital-network-and-clinical-center-leads.json) | [Sample CSV](./samples/145-ror-global-hospital-network-and-clinical-center-leads-sample.csv) |
 | **#146** | EPA TRI Industrial Chemical & Emissions Facility Lead Scraper *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/146-epa-clean-air-and-industrial-emissions-facility-leads.json) | [Sample CSV](./samples/146-epa-clean-air-and-industrial-emissions-facility-leads-sample.csv) |
 | **#147** | EPA SEMS Superfund & Brownfield Environmental Site Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/147-epa-superfund-and-brownfield-remediation-site-leads.json) | [Sample CSV](./samples/147-epa-superfund-and-brownfield-remediation-site-leads-sample.csv) |
 | **#148** | NHTSA vPIC Vehicle, Trailer & Specialty Equipment OEM Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/148-nhtsa-ev-battery-and-powertrain-equipment-oem-leads.json) | [Sample CSV](./samples/148-nhtsa-ev-battery-and-powertrain-equipment-oem-leads-sample.csv) |
