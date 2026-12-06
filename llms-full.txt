@@ -1,4 +1,4 @@
-# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-05)
+# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-06)
 
 ## #01 B2B Company, Contact, Tech Stack & Buying Signal Enricher
 - Store URL: https://apify.com/zinjaink/b2b-company-enricher

@@ -1,6 +1,6 @@
 # ZinjaInk B2B Buying-Trigger Workflows (`n8n` + REST Webhooks + `MCP`)
 
-*Last updated: 2026-12-05 · **145 Live Store Actors** (expanding daily by 5/day to **440 total**)*
+*Last updated: 2026-12-06 · **145 Live Store Actors** (expanding daily by 5/day to **440 total**)*
 
 Open-source repository of **440 `n8n` automation workflows (`.json`)**, **10 multi-node Creator Hub pipelines**, **Model Context Protocol (`MCP`) server manifests**, and **440 sample lead datasets (`.csv`)** built on public regulatory, financial, scientific, and developer registries via [Apify Store (`zinjaink`)](https://apify.com/zinjaink).
 
