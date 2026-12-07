@@ -24,7 +24,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain)" ]; then
-            git add README.md index.html llms.txt llms-full.txt sitemap.xml
-            git commit -m "chore(catalog): auto-unlock newly published Store Actors"
+            git add README.md index.html llms.txt llms-full.txt sitemap.xml actors
+            git commit -m "chore(catalog): auto-unlock newly published Store Actors & SEO pages"
             git push
           fi

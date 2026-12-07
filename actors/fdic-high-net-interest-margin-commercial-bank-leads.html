@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FDIC Commercial Bank Asset Growth &amp; Treasury Lead Scraper — B2B Leads API, n8n Workflow, Sample CSV &amp; MCP Server</title>
+  <meta name="description" content="Extract active US commercial banks from the official FDIC BankFind API with total assets, deposits, net income, return on equity (ROE), corporate websites, and core-banking modernization intent. Download the free n8n workflow JSON, inspect live sample CSV rows, or call via sub-second REST webhook and MCP." />
+  <link rel="canonical" href="https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fdic-high-net-interest-margin-commercial-bank-leads.html" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Dataset","name":"FDIC Commercial Bank Asset Growth & Treasury Lead Scraper — Sample B2B Dataset & Pipeline","description":"Extract active US commercial banks from the official FDIC BankFind API with total assets, deposits, net income, return on equity (ROE), corporate websites, and core-banking modernization intent.","url":"https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fdic-high-net-interest-margin-commercial-bank-leads.html","dateModified":"2026-12-07","license":"https://opensource.org/licenses/MIT","creator":{"@type":"Organization","name":"ZinjaInk","url":"https://apify.com/zinjaink"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/98-fdic-high-net-interest-margin-commercial-bank-leads-sample.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/98-fdic-high-net-interest-margin-commercial-bank-leads.json"}]},{"@type":"SoftwareApplication","name":"FDIC Commercial Bank Asset Growth & Treasury Lead Scraper","applicationCategory":"BusinessApplication","operatingSystem":"Cloud, REST API, Model Context Protocol (MCP), n8n","url":"https://apify.com/zinjaink/fdic-high-net-interest-margin-commercial-bank-leads","offers":{"@type":"Offer","price":"0.028","priceCurrency":"USD","description":"Pay-per-event: $0.028 per extracted B2B lead record"}}]}</script>
+  <style>
+    :root { --bg:#0d0d10; --card:#16161b; --line:#292932; --fg:#f4f2ec; --muted:#a2a09a; --accent:#e8380d; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.6; padding:32px 20px 80px; }
+    .wrap { max-width:1040px; margin:0 auto; }
+    .crumb { font-size:13px; color:var(--muted); margin-bottom:18px; }
+    .crumb a { color:var(--fg); text-decoration:none; }
+    h1 { font-size:clamp(24px,3.6vw,36px); letter-spacing:-.02em; margin-bottom:12px; }
+    .desc { color:var(--muted); font-size:16px; max-width:820px; margin-bottom:22px; }
+    .cta-row { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:32px; }
+    .btn { display:inline-block; padding:10px 16px; border:1px solid var(--line); border-radius:5px; color:var(--fg); text-decoration:none; font-size:13.5px; font-weight:600; background:#1e1e26; }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    section { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:22px; margin-bottom:20px; }
+    h2 { font-size:18px; margin-bottom:12px; }
+    pre { background:#09090b; border:1px solid var(--line); border-radius:5px; padding:12px; overflow-x:auto; font-size:12.5px; color:#e2e8f0; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:12.5px; }
+    th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+    th { background:#09090b; color:#fff; font-family:ui-monospace,monospace; }
+    td { color:#d4d4d8; }
+    .muted { color:var(--muted); font-size:13.5px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="crumb"><a href="../index.html">← All ZinjaInk B2B Pipelines</a> · Actor #98 · Updated 2026-12-07</nav>
+    <h1>FDIC Commercial Bank Asset Growth &amp; Treasury Lead Scraper</h1>
+    <p class="desc">Extract active US commercial banks from the official FDIC BankFind API with total assets, deposits, net income, return on equity (ROE), corporate websites, and core-banking modernization intent.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://apify.com/zinjaink/fdic-high-net-interest-margin-commercial-bank-leads" target="_blank" rel="noopener">Run Live on Apify Store ($0.028/lead) ↗</a>
+      <a class="btn" href="../n8n/98-fdic-high-net-interest-margin-commercial-bank-leads.json" download>Download n8n Workflow (.JSON)</a>
+      <a class="btn" href="../samples/98-fdic-high-net-interest-margin-commercial-bank-leads-sample.csv" download>Download Verified Sample (.CSV)</a>
+    </div>
+
+    <section>
+      <h2>Live Sample Output Preview (First 5 Verified Rows)</h2>
+      <div class="table-wrap">
+      <table>
+        <thead><tr><th>buyingTriggerCause</th><th>city</th><th>commercialEffectAction</th><th>decisionMakerTargetRole</th><th>fdicCert</th><th>institutionName</th></tr></thead>
+        <tbody>
+          <tr><td>Charles Schwab Bank, SSB (FDIC Cert #57450, Westlake, TX) manages $250828M in assets and $225247M in deposits with 18.03</td><td>Westlake</td><td>Requires commercial treasury management onboarding, FedNow instant payment rails, and automated KYC/BSA fraud prevention</td><td>Chief Information Officer (CIO), Chief Lending Officer, EVP of Digital Banking</td><td>57450</td><td>Charles Schwab Bank, SSB</td></tr>
+          <tr><td>Frost  Bank (FDIC Cert #5510, San Antonio, TX) manages $53950.1M in assets and $43669.5M in deposits with 15.3% ROE.</td><td>San Antonio</td><td>Requires commercial treasury management onboarding, FedNow instant payment rails, and automated KYC/BSA fraud prevention</td><td>Chief Information Officer (CIO), Chief Lending Officer, EVP of Digital Banking</td><td>5510</td><td>Frost  Bank</td></tr>
+          <tr><td>Prosperity Bank (FDIC Cert #16835, El Campo, TX) manages $43875.3M in assets and $32931.1M in deposits with 7.42% ROE.</td><td>El Campo</td><td>Requires commercial treasury management onboarding, FedNow instant payment rails, and automated KYC/BSA fraud prevention</td><td>Chief Information Officer (CIO), Chief Lending Officer, EVP of Digital Banking</td><td>16835</td><td>Prosperity Bank</td></tr>
+          <tr><td>Texas Capital Bank (FDIC Cert #34383, Dallas, TX) manages $33623M in assets and $29376.6M in deposits with 9.55% ROE.</td><td>Dallas</td><td>Requires commercial treasury management onboarding, FedNow instant payment rails, and automated KYC/BSA fraud prevention</td><td>Chief Information Officer (CIO), Chief Lending Officer, EVP of Digital Banking</td><td>34383</td><td>Texas Capital Bank</td></tr>
+          <tr><td>Charles Schwab Premier Bank, SSB (FDIC Cert #33497, Westlake, TX) manages $26576M in assets and $24456M in deposits with</td><td>Westlake</td><td>Requires commercial treasury management onboarding, FedNow instant payment rails, and automated KYC/BSA fraud prevention</td><td>Chief Information Officer (CIO), Chief Lending Officer, EVP of Digital Banking</td><td>33497</td><td>Charles Schwab Premier Bank, SSB</td></tr>
+        </tbody>
+      </table>
+    </div>
+    </section>
+
+    <section>
+      <h2>1. Real-Time Webhook (Clay, HubSpot, Make, Zapier, cURL)</h2>
+      <pre>curl "https://zinjaink--fdic-high-net-interest-margin-commercial-bank-leads.apify.actor/?token=YOUR_APIFY_TOKEN&amp;maxResults=5"</pre>
+    </section>
+
+    <section>
+      <h2>2. Model Context Protocol (Claude Desktop, Cursor, Windsurf, AI Agents)</h2>
+      <pre>{
+  "mcpServers": {
+    "fdic-high-net-interest-margin-commercial-bank-leads": {
+      "type": "http",
+      "url": "https://zinjaink--fdic-high-net-interest-margin-commercial-bank-leads.apify.actor/mcp?token=YOUR_APIFY_TOKEN"
+    }
+  }
+}</pre>
+    </section>
+
+    <section>
+      <h2>3. Automated n8n Pipeline Setup</h2>
+      <p class="muted">1. Download <a href="../n8n/98-fdic-high-net-interest-margin-commercial-bank-leads.json" style="color:#fff" download>98-fdic-high-net-interest-margin-commercial-bank-leads.json</a> and import it into n8n.<br/>2. Create an <strong>HTTP Header Auth</strong> credential with Name <code>Authorization</code> and Value <code>Bearer YOUR_APIFY_TOKEN</code>.<br/>3. Chain directly into <a href="https://apify.com/zinjaink/b2b-company-enricher" style="color:#fff" target="_blank" rel="noopener">zinjaink/b2b-company-enricher</a> for corporate website emails, phone lines, and LinkedIn company pages.</p>
+    </section>
+  </div>
+</body>
+</html>

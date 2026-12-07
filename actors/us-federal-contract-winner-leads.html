@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>US Federal Contract &amp; Grant Winner Lead Scraper (USASpending) — B2B Leads API, n8n Workflow, Sample CSV &amp; MCP Server</title>
+  <meta name="description" content="Extract B2B companies that recently won $50K-$50M+ US Federal Contracts or SBIR Grants from the official USASpending.gov API. Filter by keyword (AI, Cyber, Construction, Medical), state, agency, and award amount. Download the free n8n workflow JSON, inspect live sample CSV rows, or call via sub-second REST webhook and MCP." />
+  <link rel="canonical" href="https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/us-federal-contract-winner-leads.html" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Dataset","name":"US Federal Contract & Grant Winner Lead Scraper (USASpending) — Sample B2B Dataset & Pipeline","description":"Extract B2B companies that recently won $50K-$50M+ US Federal Contracts or SBIR Grants from the official USASpending.gov API. Filter by keyword (AI, Cyber, Construction, Medical), state, agency, and award amount.","url":"https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/us-federal-contract-winner-leads.html","dateModified":"2026-12-07","license":"https://opensource.org/licenses/MIT","creator":{"@type":"Organization","name":"ZinjaInk","url":"https://apify.com/zinjaink"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/06-us-federal-contract-winners-sample.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/06-us-federal-contract-winners.json"}]},{"@type":"SoftwareApplication","name":"US Federal Contract & Grant Winner Lead Scraper (USASpending)","applicationCategory":"BusinessApplication","operatingSystem":"Cloud, REST API, Model Context Protocol (MCP), n8n","url":"https://apify.com/zinjaink/us-federal-contract-winner-leads","offers":{"@type":"Offer","price":"0.025","priceCurrency":"USD","description":"Pay-per-event: $0.025 per extracted B2B lead record"}}]}</script>
+  <style>
+    :root { --bg:#0d0d10; --card:#16161b; --line:#292932; --fg:#f4f2ec; --muted:#a2a09a; --accent:#e8380d; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.6; padding:32px 20px 80px; }
+    .wrap { max-width:1040px; margin:0 auto; }
+    .crumb { font-size:13px; color:var(--muted); margin-bottom:18px; }
+    .crumb a { color:var(--fg); text-decoration:none; }
+    h1 { font-size:clamp(24px,3.6vw,36px); letter-spacing:-.02em; margin-bottom:12px; }
+    .desc { color:var(--muted); font-size:16px; max-width:820px; margin-bottom:22px; }
+    .cta-row { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:32px; }
+    .btn { display:inline-block; padding:10px 16px; border:1px solid var(--line); border-radius:5px; color:var(--fg); text-decoration:none; font-size:13.5px; font-weight:600; background:#1e1e26; }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    section { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:22px; margin-bottom:20px; }
+    h2 { font-size:18px; margin-bottom:12px; }
+    pre { background:#09090b; border:1px solid var(--line); border-radius:5px; padding:12px; overflow-x:auto; font-size:12.5px; color:#e2e8f0; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:12.5px; }
+    th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+    th { background:#09090b; color:#fff; font-family:ui-monospace,monospace; }
+    td { color:#d4d4d8; }
+    .muted { color:var(--muted); font-size:13.5px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="crumb"><a href="../index.html">← All ZinjaInk B2B Pipelines</a> · Actor #06 · Updated 2026-12-07</nav>
+    <h1>US Federal Contract &amp; Grant Winner Lead Scraper (USASpending)</h1>
+    <p class="desc">Extract B2B companies that recently won $50K-$50M+ US Federal Contracts or SBIR Grants from the official USASpending.gov API. Filter by keyword (AI, Cyber, Construction, Medical), state, agency, and award amount.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://apify.com/zinjaink/us-federal-contract-winner-leads" target="_blank" rel="noopener">Run Live on Apify Store ($0.025/lead) ↗</a>
+      <a class="btn" href="../n8n/06-us-federal-contract-winners.json" download>Download n8n Workflow (.JSON)</a>
+      <a class="btn" href="../samples/06-us-federal-contract-winners-sample.csv" download>Download Verified Sample (.CSV)</a>
+    </div>
+
+    <section>
+      <h2>Live Sample Output Preview (First 5 Verified Rows)</h2>
+      <div class="table-wrap">
+      <table>
+        <thead><tr><th>awardAmountFormatted</th><th>awardAmountUsd</th><th>awardId</th><th>awardingAgency</th><th>awardingSubAgency</th><th>buyingTriggerSignal</th></tr></thead>
+        <tbody>
+          <tr><td>$14,982,964</td><td>14982964.48</td><td>N0018919FZ039</td><td>Department of Defense</td><td>Department of the Navy</td><td>DoD Award Winner (CMMC 2.0 / Cleared Staffing &amp; Subcontracting Trigger)</td></tr>
+          <tr><td>$14,941,687</td><td>14941687.22</td><td>19AQMM22C0070</td><td>Department of State</td><td>Department of State</td><td>Federal Tech/Cyber Delivery (Engineering Scale &amp; FedRAMP/SOC2 Need)</td></tr>
+          <tr><td>$14,935,931</td><td>14935930.97</td><td>N0018919FZ138</td><td>Department of Defense</td><td>Defense Contract Management Agency</td><td>DoD Award Winner (CMMC 2.0 / Cleared Staffing &amp; Subcontracting Trigger)</td></tr>
+          <tr><td>$14,889,127</td><td>14889126.8</td><td>W519TC23F0336</td><td>Department of Defense</td><td>Department of the Army</td><td>DoD Award Winner (CMMC 2.0 / Cleared Staffing &amp; Subcontracting Trigger)</td></tr>
+          <tr><td>$14,883,564</td><td>14883564.02</td><td>W56KGY25F0111</td><td>Department of Defense</td><td>Department of the Army</td><td>DoD Award Winner (CMMC 2.0 / Cleared Staffing &amp; Subcontracting Trigger) | Federal Tech/Cyber Delivery (Engineering Scale</td></tr>
+        </tbody>
+      </table>
+    </div>
+    </section>
+
+    <section>
+      <h2>1. Real-Time Webhook (Clay, HubSpot, Make, Zapier, cURL)</h2>
+      <pre>curl "https://zinjaink--us-federal-contract-winner-leads.apify.actor/?token=YOUR_APIFY_TOKEN&amp;maxResults=5"</pre>
+    </section>
+
+    <section>
+      <h2>2. Model Context Protocol (Claude Desktop, Cursor, Windsurf, AI Agents)</h2>
+      <pre>{
+  "mcpServers": {
+    "us-federal-contract-winner-leads": {
+      "type": "http",
+      "url": "https://zinjaink--us-federal-contract-winner-leads.apify.actor/mcp?token=YOUR_APIFY_TOKEN"
+    }
+  }
+}</pre>
+    </section>
+
+    <section>
+      <h2>3. Automated n8n Pipeline Setup</h2>
+      <p class="muted">1. Download <a href="../n8n/06-us-federal-contract-winners.json" style="color:#fff" download>06-us-federal-contract-winners.json</a> and import it into n8n.<br/>2. Create an <strong>HTTP Header Auth</strong> credential with Name <code>Authorization</code> and Value <code>Bearer YOUR_APIFY_TOKEN</code>.<br/>3. Chain directly into <a href="https://apify.com/zinjaink/b2b-company-enricher" style="color:#fff" target="_blank" rel="noopener">zinjaink/b2b-company-enricher</a> for corporate website emails, phone lines, and LinkedIn company pages.</p>
+    </section>
+  </div>
+</body>
+</html>

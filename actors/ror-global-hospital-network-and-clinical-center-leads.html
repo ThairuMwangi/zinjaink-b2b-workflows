@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROR Global Hospital Network &amp; Academic Medical Center Leads — B2B Leads API, n8n Workflow, Sample CSV &amp; MCP Server</title>
+  <meta name="description" content="Extract verified global hospital networks, academic medical centers, and clinical health systems from the Research Organization Registry (ROR v2) with domains and Cause &amp; Effect health-IT intent. Download the free n8n workflow JSON, inspect live sample CSV rows, or call via sub-second REST webhook and MCP." />
+  <link rel="canonical" href="https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/ror-global-hospital-network-and-clinical-center-leads.html" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Dataset","name":"ROR Global Hospital Network & Academic Medical Center Leads — Sample B2B Dataset & Pipeline","description":"Extract verified global hospital networks, academic medical centers, and clinical health systems from the Research Organization Registry (ROR v2) with domains and Cause & Effect health-IT intent.","url":"https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/ror-global-hospital-network-and-clinical-center-leads.html","dateModified":"2026-12-07","license":"https://opensource.org/licenses/MIT","creator":{"@type":"Organization","name":"ZinjaInk","url":"https://apify.com/zinjaink"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/145-ror-global-hospital-network-and-clinical-center-leads-sample.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/145-ror-global-hospital-network-and-clinical-center-leads.json"}]},{"@type":"SoftwareApplication","name":"ROR Global Hospital Network & Academic Medical Center Leads","applicationCategory":"BusinessApplication","operatingSystem":"Cloud, REST API, Model Context Protocol (MCP), n8n","url":"https://apify.com/zinjaink/ror-global-hospital-network-and-clinical-center-leads","offers":{"@type":"Offer","price":"0.025","priceCurrency":"USD","description":"Pay-per-event: $0.025 per extracted B2B lead record"}}]}</script>
+  <style>
+    :root { --bg:#0d0d10; --card:#16161b; --line:#292932; --fg:#f4f2ec; --muted:#a2a09a; --accent:#e8380d; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.6; padding:32px 20px 80px; }
+    .wrap { max-width:1040px; margin:0 auto; }
+    .crumb { font-size:13px; color:var(--muted); margin-bottom:18px; }
+    .crumb a { color:var(--fg); text-decoration:none; }
+    h1 { font-size:clamp(24px,3.6vw,36px); letter-spacing:-.02em; margin-bottom:12px; }
+    .desc { color:var(--muted); font-size:16px; max-width:820px; margin-bottom:22px; }
+    .cta-row { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:32px; }
+    .btn { display:inline-block; padding:10px 16px; border:1px solid var(--line); border-radius:5px; color:var(--fg); text-decoration:none; font-size:13.5px; font-weight:600; background:#1e1e26; }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    section { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:22px; margin-bottom:20px; }
+    h2 { font-size:18px; margin-bottom:12px; }
+    pre { background:#09090b; border:1px solid var(--line); border-radius:5px; padding:12px; overflow-x:auto; font-size:12.5px; color:#e2e8f0; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:12.5px; }
+    th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+    th { background:#09090b; color:#fff; font-family:ui-monospace,monospace; }
+    td { color:#d4d4d8; }
+    .muted { color:var(--muted); font-size:13.5px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="crumb"><a href="../index.html">← All ZinjaInk B2B Pipelines</a> · Actor #145 · Updated 2026-12-07</nav>
+    <h1>ROR Global Hospital Network &amp; Academic Medical Center Leads</h1>
+    <p class="desc">Extract verified global hospital networks, academic medical centers, and clinical health systems from the Research Organization Registry (ROR v2) with domains and Cause &amp; Effect health-IT intent.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://apify.com/zinjaink/ror-global-hospital-network-and-clinical-center-leads" target="_blank" rel="noopener">Run Live on Apify Store ($0.025/lead) ↗</a>
+      <a class="btn" href="../n8n/145-ror-global-hospital-network-and-clinical-center-leads.json" download>Download n8n Workflow (.JSON)</a>
+      <a class="btn" href="../samples/145-ror-global-hospital-network-and-clinical-center-leads-sample.csv" download>Download Verified Sample (.CSV)</a>
+    </div>
+
+    <section>
+      <h2>Live Sample Output Preview (First 5 Verified Rows)</h2>
+      <div class="table-wrap">
+      <table>
+        <thead><tr><th>buyingTriggerCause</th><th>cityName</th><th>commercialEffectAction</th><th>countryName</th><th>decisionMakerTargetRole</th><th>establishedYear</th></tr></thead>
+        <tbody>
+          <tr><td>College Medical Center (Long Beach, United States) operates an active clinical &amp; research healthcare network (https://ro</td><td>Long Beach</td><td>Multi-facility academic medical centers require Epic/Cerner FHIR R4 interoperability, HIPAA-compliant ambient clinical d</td><td>United States</td><td>Chief Medical Information Officer (CMIO), VP of Clinical Research Operations, Chief Digital Health Officer</td><td>1932</td></tr>
+          <tr><td>Sanford Medical Center (Bismarck, United States) operates an active clinical &amp; research healthcare network (https://ror.</td><td>Bismarck</td><td>Multi-facility academic medical centers require Epic/Cerner FHIR R4 interoperability, HIPAA-compliant ambient clinical d</td><td>United States</td><td>Chief Medical Information Officer (CMIO), VP of Clinical Research Operations, Chief Digital Health Officer</td><td>1980</td></tr>
+          <tr><td>Keiju Medical Center (Nanao, Japan) operates an active clinical &amp; research healthcare network (https://ror.org/03t7c1217</td><td>Nanao</td><td>Multi-facility academic medical centers require Epic/Cerner FHIR R4 interoperability, HIPAA-compliant ambient clinical d</td><td>Japan</td><td>Chief Medical Information Officer (CMIO), VP of Clinical Research Operations, Chief Digital Health Officer</td><td>1934</td></tr>
+          <tr><td>Ehime Medical Center (Matsuyama, Japan) operates an active clinical &amp; research healthcare network (https://ror.org/00se6</td><td>Matsuyama</td><td>Multi-facility academic medical centers require Epic/Cerner FHIR R4 interoperability, HIPAA-compliant ambient clinical d</td><td>Japan</td><td>Chief Medical Information Officer (CMIO), VP of Clinical Research Operations, Chief Digital Health Officer</td><td>1980</td></tr>
+          <tr><td>Kobe Medical Center (Kobe, Japan) operates an active clinical &amp; research healthcare network (https://ror.org/00161f548) </td><td>Kobe</td><td>Multi-facility academic medical centers require Epic/Cerner FHIR R4 interoperability, HIPAA-compliant ambient clinical d</td><td>Japan</td><td>Chief Medical Information Officer (CMIO), VP of Clinical Research Operations, Chief Digital Health Officer</td><td>1918</td></tr>
+        </tbody>
+      </table>
+    </div>
+    </section>
+
+    <section>
+      <h2>1. Real-Time Webhook (Clay, HubSpot, Make, Zapier, cURL)</h2>
+      <pre>curl "https://zinjaink--ror-global-hospital-network-and-clinical-center-leads.apify.actor/?token=YOUR_APIFY_TOKEN&amp;maxResults=5"</pre>
+    </section>
+
+    <section>
+      <h2>2. Model Context Protocol (Claude Desktop, Cursor, Windsurf, AI Agents)</h2>
+      <pre>{
+  "mcpServers": {
+    "ror-global-hospital-network-and-clinical-center-leads": {
+      "type": "http",
+      "url": "https://zinjaink--ror-global-hospital-network-and-clinical-center-leads.apify.actor/mcp?token=YOUR_APIFY_TOKEN"
+    }
+  }
+}</pre>
+    </section>
+
+    <section>
+      <h2>3. Automated n8n Pipeline Setup</h2>
+      <p class="muted">1. Download <a href="../n8n/145-ror-global-hospital-network-and-clinical-center-leads.json" style="color:#fff" download>145-ror-global-hospital-network-and-clinical-center-leads.json</a> and import it into n8n.<br/>2. Create an <strong>HTTP Header Auth</strong> credential with Name <code>Authorization</code> and Value <code>Bearer YOUR_APIFY_TOKEN</code>.<br/>3. Chain directly into <a href="https://apify.com/zinjaink/b2b-company-enricher" style="color:#fff" target="_blank" rel="noopener">zinjaink/b2b-company-enricher</a> for corporate website emails, phone lines, and LinkedIn company pages.</p>
+    </section>
+  </div>
+</body>
+</html>
