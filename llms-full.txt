@@ -1,4 +1,4 @@
-# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-06)
+# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-07)
 
 ## #01 B2B Company, Contact, Tech Stack & Buying Signal Enricher
 - Store URL: https://apify.com/zinjaink/b2b-company-enricher
@@ -1449,3 +1449,103 @@
 - n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/145-ror-global-hospital-network-and-clinical-center-leads.json
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/145-ror-global-hospital-network-and-clinical-center-leads-sample.csv
 - Summary: Extract verified global hospital networks, academic medical centers, and clinical health systems from the Research Organization Registry (ROR v2) with domains and Cause & Effect health-IT intent.
+
+## #146 EPA TRI Industrial Chemical & Emissions Facility Lead Scraper
+- Store URL: https://apify.com/zinjaink/epa-clean-air-and-industrial-emissions-facility-leads
+- REST Webhook: https://zinjaink--epa-clean-air-and-industrial-emissions-facility-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--epa-clean-air-and-industrial-emissions-facility-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--epa-clean-air-and-industrial-emissions-facility-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/146-epa-clean-air-and-industrial-emissions-facility-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/146-epa-clean-air-and-industrial-emissions-facility-leads-sample.csv
+- Summary: Extract EPA Toxics Release Inventory (TRI) industrial manufacturing plants, parent corporations, environmental compliance contacts, and phone numbers with Cause & Effect EHS scrubber buying intent.
+
+## #147 EPA SEMS Superfund & Brownfield Environmental Site Leads
+- Store URL: https://apify.com/zinjaink/epa-superfund-and-brownfield-remediation-site-leads
+- REST Webhook: https://zinjaink--epa-superfund-and-brownfield-remediation-site-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--epa-superfund-and-brownfield-remediation-site-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--epa-superfund-and-brownfield-remediation-site-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/147-epa-superfund-and-brownfield-remediation-site-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/147-epa-superfund-and-brownfield-remediation-site-leads-sample.csv
+- Summary: Extract EPA Superfund Enterprise Management System (SEMS) and Brownfield hazardous waste sites, FRS registry IDs, addresses, and counties with Cause & Effect environmental engineering intent.
+
+## #148 NHTSA vPIC Vehicle, Trailer & Specialty Equipment OEM Leads
+- Store URL: https://apify.com/zinjaink/nhtsa-ev-battery-and-powertrain-equipment-oem-leads
+- REST Webhook: https://zinjaink--nhtsa-ev-battery-and-powertrain-equipment-oem-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nhtsa-ev-battery-and-powertrain-equipment-oem-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nhtsa-ev-battery-and-powertrain-equipment-oem-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/148-nhtsa-ev-battery-and-powertrain-equipment-oem-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/148-nhtsa-ev-battery-and-powertrain-equipment-oem-leads-sample.csv
+- Summary: Extract NHTSA vPIC-registered automotive, electric vehicle, commercial trailer, and specialty powertrain equipment manufacturers with headquarters countries and Cause & Effect supply-chain intent.
+
+## #149 NHTSA Heavy-Duty Commercial Truck & Fleet Recall Leads
+- Store URL: https://apify.com/zinjaink/nhtsa-heavy-duty-truck-fleet-recall-leads
+- REST Webhook: https://zinjaink--nhtsa-heavy-duty-truck-fleet-recall-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--nhtsa-heavy-duty-truck-fleet-recall-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--nhtsa-heavy-duty-truck-fleet-recall-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/149-nhtsa-heavy-duty-truck-fleet-recall-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/149-nhtsa-heavy-duty-truck-fleet-recall-leads-sample.csv
+- Summary: Extract NHTSA heavy-duty Class 8 commercial truck safety recalls (Freightliner, Kenworth, Peterbilt, Volvo, Mack) with NHTSA campaign numbers, defect summaries, and fleet remediation buying intent.
+
+## #150 NOAA Severe Storm, Hail & Commercial Roofing Territory Leads
+- Store URL: https://apify.com/zinjaink/noaa-commercial-roofing-and-storm-restoration-leads
+- REST Webhook: https://zinjaink--noaa-commercial-roofing-and-storm-restoration-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--noaa-commercial-roofing-and-storm-restoration-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--noaa-commercial-roofing-and-storm-restoration-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/150-noaa-commercial-roofing-and-storm-restoration-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/150-noaa-commercial-roofing-and-storm-restoration-leads-sample.csv
+- Summary: Extract live NOAA National Weather Service (NWS) severe thunderstorm, hail, flood, and high-wind warning territories, affected counties, and UGC zones with Cause & Effect roofing restoration intent.
+
+## #151 IRS 990 University Endowment & Higher-Ed Foundation Leads
+- Store URL: https://apify.com/zinjaink/propublica-university-endowment-private-school-leads
+- REST Webhook: https://zinjaink--propublica-university-endowment-private-school-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--propublica-university-endowment-private-school-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--propublica-university-endowment-private-school-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/151-propublica-university-endowment-private-school-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/151-propublica-university-endowment-private-school-leads-sample.csv
+- Summary: Extract university endowments, private college foundations, and scholarship trusts from ProPublica IRS Form 990 filings with EINs, cities, NTEE codes, and Cause & Effect OCIO/EdTech buying intent.
+
+## #152 IRS 990 National Trade Association & 501(c)(6) Chamber Leads
+- Store URL: https://apify.com/zinjaink/propublica-national-trade-association-and-501c6-leads
+- REST Webhook: https://zinjaink--propublica-national-trade-association-and-501c6-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--propublica-national-trade-association-and-501c6-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--propublica-national-trade-association-and-501c6-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/152-propublica-national-trade-association-and-501c6-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/152-propublica-national-trade-association-and-501c6-leads-sample.csv
+- Summary: Extract national trade associations, professional societies, and 501(c)(6) industry chambers from ProPublica IRS Form 990 filings with EINs and Cause & Effect B2B conference & AMS buying intent.
+
+## #153 OpenFoodFacts Organic & Plant-Based CPG Brand SKU Leads
+- Store URL: https://apify.com/zinjaink/openfoodfacts-organic-and-plant-based-cpg-brand-leads
+- REST Webhook: https://zinjaink--openfoodfacts-organic-and-plant-based-cpg-brand-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openfoodfacts-organic-and-plant-based-cpg-brand-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openfoodfacts-organic-and-plant-based-cpg-brand-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/153-openfoodfacts-organic-and-plant-based-cpg-brand-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/153-openfoodfacts-organic-and-plant-based-cpg-brand-leads-sample.csv
+- Summary: Extract organic, plant-based, and natural CPG food & beverage brands, GTIN barcodes, packaging materials, and retail distribution footprints with Cause & Effect co-packing and retail broker intent.
+
+## #154 OpenPetFoodFacts Pet Food & Companion Animal CPG Brand Leads
+- Store URL: https://apify.com/zinjaink/openpetfoodfacts-companion-animal-pet-leads
+- REST Webhook: https://zinjaink--openpetfoodfacts-companion-animal-pet-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openpetfoodfacts-companion-animal-pet-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openpetfoodfacts-companion-animal-pet-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/154-openpetfoodfacts-companion-animal-pet-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/154-openpetfoodfacts-companion-animal-pet-leads-sample.csv
+- Summary: Extract companion animal nutrition, dog/cat kibble, wet retort pouch, and veterinary supplement brands from OpenPetFoodFacts with GTIN barcodes, packaging specs, and Cause & Effect co-packer intent.
+
+## #155 OpenBreweryDB Regional & Contract Beverage Co-Packer Leads
+- Store URL: https://apify.com/zinjaink/openbrewerydb-contract-brewer-beverage-leads
+- REST Webhook: https://zinjaink--openbrewerydb-contract-brewer-beverage-leads.apify.actor/
+- OpenAPI 3.0 Spec: https://zinjaink--openbrewerydb-contract-brewer-beverage-leads.apify.actor/openapi.json
+- Streamable HTTP MCP: https://zinjaink--openbrewerydb-contract-brewer-beverage-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/155-openbrewerydb-contract-brewer-beverage-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/155-openbrewerydb-contract-brewer-beverage-leads-sample.csv
+- Summary: Extract regional, large-scale, and contract production breweries from OpenBreweryDB with direct phone numbers, websites, street addresses, and Cause & Effect canning & cold-chain buying intent.
