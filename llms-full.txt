@@ -1599,3 +1599,53 @@
 - n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/160-peeringdb-global-internet-exchange-ixp-operator-leads.json
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/160-peeringdb-global-internet-exchange-ixp-operator-leads-sample.csv
 - Summary: Extract global Internet Exchange Point (IXP) operators, connected colocation facility counts, peering fabric media, and direct NOC/technical emails & phones from PeeringDB with Cause & Effect intent.
+
+## #161 FDA 510(k) Cardiovascular & Orthopedic Implant Sponsor Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-510k-cardiovascular-orthopedic-implant-leads.html
+- Store URL: https://apify.com/zinjaink/fda-510k-cardiovascular-orthopedic-implant-leads
+- REST Webhook: https://zinjaink--fda-510k-cardiovascular-orthopedic-implant-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fda-510k-cardiovascular-orthopedic-implant-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/161-fda-510k-cardiovascular-orthopedic-implant-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/161-fda-510k-cardiovascular-orthopedic-implant-leads-sample.csv
+- Summary: Extract FDA 510(k) cleared cardiovascular and orthopedic surgical implant sponsors, applicant executives, regulatory correspondents, and decision dates with Cause & Effect MedTech launch intent.
+
+## #162 FDA GUDID In-Vitro Diagnostic (IVD) & Pathology OEM Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-udi-gudid-in-vitro-diagnostic-pathology-leads.html
+- Store URL: https://apify.com/zinjaink/fda-udi-gudid-in-vitro-diagnostic-pathology-leads
+- REST Webhook: https://zinjaink--fda-udi-gudid-in-vitro-diagnostic-pathology-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fda-udi-gudid-in-vitro-diagnostic-pathology-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/162-fda-udi-gudid-in-vitro-diagnostic-pathology-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/162-fda-udi-gudid-in-vitro-diagnostic-pathology-leads-sample.csv
+- Summary: Extract FDA GUDID registered In-Vitro Diagnostic (IVD), clinical chemistry, and molecular pathology device OEMs with direct customer contact emails and phone numbers.
+
+## #163 FDA NDC Injectable & Sterile Parenteral Pharma Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-drug-ndc-injectable-sterile-parenteral-leads.html
+- Store URL: https://apify.com/zinjaink/fda-drug-ndc-injectable-sterile-parenteral-leads
+- REST Webhook: https://zinjaink--fda-drug-ndc-injectable-sterile-parenteral-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fda-drug-ndc-injectable-sterile-parenteral-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/163-fda-drug-ndc-injectable-sterile-parenteral-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/163-fda-drug-ndc-injectable-sterile-parenteral-leads-sample.csv
+- Summary: Extract FDA National Drug Code (NDC) injectable, intravenous, and sterile parenteral drug manufacturers, active ingredients, and NDA/ANDA application numbers with aseptic CDMO intent.
+
+## #164 ClinicalTrials.gov MedTech Device & Diagnostic Trial Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/clinicaltrials-phase2-phase3-medtech-device-leads.html
+- Store URL: https://apify.com/zinjaink/clinicaltrials-phase2-phase3-medtech-device-leads
+- REST Webhook: https://zinjaink--clinicaltrials-phase2-phase3-medtech-device-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--clinicaltrials-phase2-phase3-medtech-device-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/164-clinicaltrials-phase2-phase3-medtech-device-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/164-clinicaltrials-phase2-phase3-medtech-device-leads-sample.csv
+- Summary: Extract active interventional medical device, surgical implant, and diagnostic clinical trials, lead sponsor organizations, principal investigators, and enrollment targets.
+
+## #165 FDA Sterile Compounding & Biopharma Recall Remediation Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-recall-sterile-compounding-biopharma-leads.html
+- Store URL: https://apify.com/zinjaink/fda-recall-sterile-compounding-biopharma-leads
+- REST Webhook: https://zinjaink--fda-recall-sterile-compounding-biopharma-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fda-recall-sterile-compounding-biopharma-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/165-fda-recall-sterile-compounding-biopharma-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/165-fda-recall-sterile-compounding-biopharma-leads-sample.csv
+- Summary: Extract FDA drug enforcement recalls involving sterility assurance, microbial contamination, and cGMP deviations with urgent QA remediation buying triggers.
