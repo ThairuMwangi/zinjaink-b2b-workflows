@@ -1,4 +1,4 @@
-# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-08)
+# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-09)
 
 ## #01 B2B Company, Contact, Tech Stack & Buying Signal Enricher
 - Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/b2b-company-enricher.html
@@ -1559,6 +1559,16 @@
 - n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/156-nvd-critical-zero-day-and-cloud-cve-vendor-leads.json
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/156-nvd-critical-zero-day-and-cloud-cve-vendor-leads-sample.csv
 - Summary: Extract software and hardware vendors hit by CRITICAL (CVSS v3 9.0–10.0) vulnerabilities from the NIST National Vulnerability Database (NVD 2.0) with CWEs and Cause & Effect AppSec buying intent.
+
+## #157 NPM MCP Server & AI Agent Maintainer Direct Email Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/npms-ai-agent-and-mcp-server-maintainer-email-leads.html
+- Store URL: https://apify.com/zinjaink/npms-ai-agent-and-mcp-server-maintainer-email-leads
+- REST Webhook: https://zinjaink--npms-ai-agent-and-mcp-server-maintainer-email-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--npms-ai-agent-and-mcp-server-maintainer-email-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/157-npms-ai-agent-and-mcp-server-maintainer-email-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/157-npms-ai-agent-and-mcp-server-maintainer-email-leads-sample.csv
+- Summary: Extract Model Context Protocol (MCP) server, AI agent SDK, and LLM tool publishers from the NPM Registry with direct maintainer email addresses, repo links, and Cause & Effect AI infra intent.
 
 ## #158 Y Combinator Launch HN Startup Founder & Seed Cohort Leads
 - Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/hackernews-yc-launch-hn-and-funded-startup-leads.html

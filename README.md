@@ -1,6 +1,6 @@
 # ZinjaInk B2B Buying-Trigger Workflows (`n8n` + REST Webhooks + `MCP`)
 
-*Last updated: 2026-12-08 · **159 Live Store Actors** (expanding automatically by 5/day to **440 total**)*
+*Last updated: 2026-12-09 · **160 Live Store Actors** (expanding automatically by 5/day to **440 total**)*
 
 Open-source catalog of **440 `n8n` automation workflows (`.json`)**, **10 multi-stage Google Sheets enrichment pipelines**, **Model Context Protocol (`MCP`) remote endpoints**, and **440 verified sample lead datasets (`.csv`)** powered by [ZinjaInk on Apify Store](https://apify.com/zinjaink).
 
@@ -34,7 +34,7 @@ Import directly from GitHub into any self-hosted or cloud `n8n` workspace (uses 
 
 ---
 
-## Live Apify Store Catalog (159 Active Actors Today)
+## Live Apify Store Catalog (160 Active Actors Today)
 
 | # | Live Apify Store Actor & Sample Preview | Streamable HTTP MCP Endpoint | `n8n` Workflow | Sample CSV |
 | :--- | :--- | :--- | :---: | :---: |
@@ -194,16 +194,16 @@ Import directly from GitHub into any self-hosted or cloud `n8n` workspace (uses 
 | **#154** | [OpenPetFoodFacts Pet Food & Companion Animal CPG Brand Leads](https://apify.com/zinjaink/openpetfoodfacts-companion-animal-pet-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/openpetfoodfacts-companion-animal-pet-leads.html) | `https://zinjaink--openpetfoodfacts-companion-animal-pet-leads.apify.actor/mcp` | [n8n JSON](./n8n/154-openpetfoodfacts-companion-animal-pet-leads.json) | [Sample CSV](./samples/154-openpetfoodfacts-companion-animal-pet-leads-sample.csv) |
 | **#155** | [OpenBreweryDB Regional & Contract Beverage Co-Packer Leads](https://apify.com/zinjaink/openbrewerydb-contract-brewer-beverage-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/openbrewerydb-contract-brewer-beverage-leads.html) | `https://zinjaink--openbrewerydb-contract-brewer-beverage-leads.apify.actor/mcp` | [n8n JSON](./n8n/155-openbrewerydb-contract-brewer-beverage-leads.json) | [Sample CSV](./samples/155-openbrewerydb-contract-brewer-beverage-leads-sample.csv) |
 | **#156** | [NIST NVD Critical CVSS 9.0+ CVE & Zero-Day Vendor Leads](https://apify.com/zinjaink/nvd-critical-zero-day-and-cloud-cve-vendor-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/nvd-critical-zero-day-and-cloud-cve-vendor-leads.html) | `https://zinjaink--nvd-critical-zero-day-and-cloud-cve-vendor-leads.apify.actor/mcp` | [n8n JSON](./n8n/156-nvd-critical-zero-day-and-cloud-cve-vendor-leads.json) | [Sample CSV](./samples/156-nvd-critical-zero-day-and-cloud-cve-vendor-leads-sample.csv) |
+| **#157** | [NPM MCP Server & AI Agent Maintainer Direct Email Leads](https://apify.com/zinjaink/npms-ai-agent-and-mcp-server-maintainer-email-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/npms-ai-agent-and-mcp-server-maintainer-email-leads.html) | `https://zinjaink--npms-ai-agent-and-mcp-server-maintainer-email-leads.apify.actor/mcp` | [n8n JSON](./n8n/157-npms-ai-agent-and-mcp-server-maintainer-email-leads.json) | [Sample CSV](./samples/157-npms-ai-agent-and-mcp-server-maintainer-email-leads-sample.csv) |
 | **#158** | [Y Combinator Launch HN Startup Founder & Seed Cohort Leads](https://apify.com/zinjaink/hackernews-yc-launch-hn-and-funded-startup-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/hackernews-yc-launch-hn-and-funded-startup-leads.html) | `https://zinjaink--hackernews-yc-launch-hn-and-funded-startup-leads.apify.actor/mcp` | [n8n JSON](./n8n/158-hackernews-yc-launch-hn-and-funded-startup-leads.json) | [Sample CSV](./samples/158-hackernews-yc-launch-hn-and-funded-startup-leads-sample.csv) |
 | **#159** | [Arbeitnow European & Remote Tech Employer Hiring Leads](https://apify.com/zinjaink/arbeitnow-remote-cloud-and-devops-employer-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/arbeitnow-remote-cloud-and-devops-employer-leads.html) | `https://zinjaink--arbeitnow-remote-cloud-and-devops-employer-leads.apify.actor/mcp` | [n8n JSON](./n8n/159-arbeitnow-remote-cloud-and-devops-employer-leads.json) | [Sample CSV](./samples/159-arbeitnow-remote-cloud-and-devops-employer-leads-sample.csv) |
 | **#160** | [PeeringDB Global Internet Exchange (IXP) & NOC Email Leads](https://apify.com/zinjaink/peeringdb-global-internet-exchange-ixp-operator-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/peeringdb-global-internet-exchange-ixp-operator-leads.html) | `https://zinjaink--peeringdb-global-internet-exchange-ixp-operator-leads.apify.actor/mcp` | [n8n JSON](./n8n/160-peeringdb-global-internet-exchange-ixp-operator-leads.json) | [Sample CSV](./samples/160-peeringdb-global-internet-exchange-ixp-operator-leads-sample.csv) |
 
 <details>
-<summary><strong>Upcoming Daily Release Queue (281 Pre-Built Workflows & Sample Datasets — 5 Added Live Daily)</strong></summary>
+<summary><strong>Upcoming Daily Release Queue (280 Pre-Built Workflows & Sample Datasets — 5 Added Live Daily)</strong></summary>
 
 | # | Scheduled Actor | Store Rollout | `n8n` Workflow | Sample CSV |
 | :--- | :--- | :---: | :---: | :---: |
-| **#157** | NPM MCP Server & AI Agent Maintainer Direct Email Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/157-npms-ai-agent-and-mcp-server-maintainer-email-leads.json) | [Sample CSV](./samples/157-npms-ai-agent-and-mcp-server-maintainer-email-leads-sample.csv) |
 | **#161** | FDA 510(k) Cardiovascular & Orthopedic Implant Sponsor Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/161-fda-510k-cardiovascular-orthopedic-implant-leads.json) | [Sample CSV](./samples/161-fda-510k-cardiovascular-orthopedic-implant-leads-sample.csv) |
 | **#162** | FDA GUDID In-Vitro Diagnostic (IVD) & Pathology OEM Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/162-fda-udi-gudid-in-vitro-diagnostic-pathology-leads.json) | [Sample CSV](./samples/162-fda-udi-gudid-in-vitro-diagnostic-pathology-leads-sample.csv) |
 | **#163** | FDA NDC Injectable & Sterile Parenteral Pharma Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/163-fda-drug-ndc-injectable-sterile-parenteral-leads.json) | [Sample CSV](./samples/163-fda-drug-ndc-injectable-sterile-parenteral-leads-sample.csv) |
