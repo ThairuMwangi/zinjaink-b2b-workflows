@@ -1,4 +1,4 @@
-# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-09)
+# ZinjaInk Complete Live B2B Intelligence Actor & MCP Index (Updated 2026-12-10)
 
 ## #01 B2B Company, Contact, Tech Stack & Buying Signal Enricher
 - Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/b2b-company-enricher.html
@@ -1649,3 +1649,13 @@
 - n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/165-fda-recall-sterile-compounding-biopharma-leads.json
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/165-fda-recall-sterile-compounding-biopharma-leads-sample.csv
 - Summary: Extract FDA drug enforcement recalls involving sterility assurance, microbial contamination, and cGMP deviations with urgent QA remediation buying triggers.
+
+## #166 DeFiLlama RWA & Tokenized Treasury Protocol Founder Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/defillama-real-world-asset-rwa-tokenized-leads.html
+- Store URL: https://apify.com/zinjaink/defillama-real-world-asset-rwa-tokenized-leads
+- REST Webhook: https://zinjaink--defillama-real-world-asset-rwa-tokenized-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--defillama-real-world-asset-rwa-tokenized-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/166-defillama-real-world-asset-rwa-tokenized-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/166-defillama-real-world-asset-rwa-tokenized-leads-sample.csv
+- Summary: Extract institutional Real-World Asset (RWA), tokenized US Treasury, and private credit DeFi protocols from DeFiLlama with TVL, websites, X handles, and custody/audit intent.

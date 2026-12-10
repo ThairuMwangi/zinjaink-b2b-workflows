@@ -1,6 +1,6 @@
 # ZinjaInk B2B Buying-Trigger Workflows (`n8n` + REST Webhooks + `MCP`)
 
-*Last updated: 2026-12-09 · **165 Live Store Actors** (expanding automatically by 5/day to **440 total**)*
+*Last updated: 2026-12-10 · **166 Live Store Actors** (expanding automatically by 5/day to **440 total**)*
 
 Open-source catalog of **440 `n8n` automation workflows (`.json`)**, **10 multi-stage Google Sheets enrichment pipelines**, **Model Context Protocol (`MCP`) remote endpoints**, and **440 verified sample lead datasets (`.csv`)** powered by [ZinjaInk on Apify Store](https://apify.com/zinjaink).
 
@@ -34,7 +34,7 @@ Import directly from GitHub into any self-hosted or cloud `n8n` workspace (uses 
 
 ---
 
-## Live Apify Store Catalog (165 Active Actors Today)
+## Live Apify Store Catalog (166 Active Actors Today)
 
 | # | Live Apify Store Actor & Sample Preview | Streamable HTTP MCP Endpoint | `n8n` Workflow | Sample CSV |
 | :--- | :--- | :--- | :---: | :---: |
@@ -203,13 +203,13 @@ Import directly from GitHub into any self-hosted or cloud `n8n` workspace (uses 
 | **#163** | [FDA NDC Injectable & Sterile Parenteral Pharma Leads](https://apify.com/zinjaink/fda-drug-ndc-injectable-sterile-parenteral-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-drug-ndc-injectable-sterile-parenteral-leads.html) | `https://zinjaink--fda-drug-ndc-injectable-sterile-parenteral-leads.apify.actor/mcp` | [n8n JSON](./n8n/163-fda-drug-ndc-injectable-sterile-parenteral-leads.json) | [Sample CSV](./samples/163-fda-drug-ndc-injectable-sterile-parenteral-leads-sample.csv) |
 | **#164** | [ClinicalTrials.gov MedTech Device & Diagnostic Trial Leads](https://apify.com/zinjaink/clinicaltrials-phase2-phase3-medtech-device-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/clinicaltrials-phase2-phase3-medtech-device-leads.html) | `https://zinjaink--clinicaltrials-phase2-phase3-medtech-device-leads.apify.actor/mcp` | [n8n JSON](./n8n/164-clinicaltrials-phase2-phase3-medtech-device-leads.json) | [Sample CSV](./samples/164-clinicaltrials-phase2-phase3-medtech-device-leads-sample.csv) |
 | **#165** | [FDA Sterile Compounding & Biopharma Recall Remediation Leads](https://apify.com/zinjaink/fda-recall-sterile-compounding-biopharma-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-recall-sterile-compounding-biopharma-leads.html) | `https://zinjaink--fda-recall-sterile-compounding-biopharma-leads.apify.actor/mcp` | [n8n JSON](./n8n/165-fda-recall-sterile-compounding-biopharma-leads.json) | [Sample CSV](./samples/165-fda-recall-sterile-compounding-biopharma-leads-sample.csv) |
+| **#166** | [DeFiLlama RWA & Tokenized Treasury Protocol Founder Leads](https://apify.com/zinjaink/defillama-real-world-asset-rwa-tokenized-leads) · [Preview](https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/defillama-real-world-asset-rwa-tokenized-leads.html) | `https://zinjaink--defillama-real-world-asset-rwa-tokenized-leads.apify.actor/mcp` | [n8n JSON](./n8n/166-defillama-real-world-asset-rwa-tokenized-leads.json) | [Sample CSV](./samples/166-defillama-real-world-asset-rwa-tokenized-leads-sample.csv) |
 
 <details>
-<summary><strong>Upcoming Daily Release Queue (275 Pre-Built Workflows & Sample Datasets — 5 Added Live Daily)</strong></summary>
+<summary><strong>Upcoming Daily Release Queue (274 Pre-Built Workflows & Sample Datasets — 5 Added Live Daily)</strong></summary>
 
 | # | Scheduled Actor | Store Rollout | `n8n` Workflow | Sample CSV |
 | :--- | :--- | :---: | :---: | :---: |
-| **#166** | DeFiLlama RWA & Tokenized Treasury Protocol Founder Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/166-defillama-real-world-asset-rwa-tokenized-leads.json) | [Sample CSV](./samples/166-defillama-real-world-asset-rwa-tokenized-leads-sample.csv) |
 | **#167** | GLEIF Singapore, Swiss & Global Wealth Fund LEI Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/167-gleif-singapore-dubai-swiss-inst-wealth-fund-leads.json) | [Sample CSV](./samples/167-gleif-singapore-dubai-swiss-inst-wealth-fund-leads-sample.csv) |
 | **#168** | FDIC Commercial Real Estate & Construction Lender Bank Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/168-fdic-comm-real-estate-construction-lender-bank-leads.json) | [Sample CSV](./samples/168-fdic-comm-real-estate-construction-lender-bank-leads-sample.csv) |
 | **#169** | CoinGecko Institutional Crypto Exchange & Liquidity Leads *([Store Profile](https://apify.com/zinjaink))* | `Rolling out` | [n8n JSON](./n8n/169-coingecko-institutional-defi-and-perpetual-dex-leads.json) | [Sample CSV](./samples/169-coingecko-institutional-defi-and-perpetual-dex-leads-sample.csv) |
