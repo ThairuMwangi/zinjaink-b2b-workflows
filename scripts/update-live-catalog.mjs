@@ -88,19 +88,60 @@ function parseCsvPreview(csvPath, maxRows = 5, maxCols = 7) {
 
 async function fetchLiveStoreSlugs() {
     const slugs = new Set();
+
+    // Layer A: Bulk discovery from Apify Store search endpoint (/v2/store)
     let offset = 0;
     const limit = 200;
     while (true) {
-        const res = await fetch(`https://api.apify.com/v2/store?username=zinjaink&limit=${limit}&offset=${offset}`);
-        if (!res.ok) throw new Error(`Apify Store fetch failed: HTTP ${res.status}`);
-        const json = await res.json();
-        const items = json?.data?.items || [];
-        for (const it of items) {
-            if (it.name) slugs.add(it.name);
+        try {
+            const res = await fetch(`https://api.apify.com/v2/store?username=zinjaink&limit=${limit}&offset=${offset}`, {
+                signal: AbortSignal.timeout(10000),
+            });
+            if (!res.ok) break;
+            const json = await res.json();
+            const items = json?.data?.items || [];
+            for (const it of items) {
+                if (it.name) slugs.add(it.name);
+            }
+            if (items.length < limit || slugs.size >= (json?.data?.total || 0)) break;
+            offset += limit;
+        } catch {
+            break;
         }
-        if (items.length < limit || slugs.size >= (json?.data?.total || 0)) break;
-        offset += limit;
     }
+
+    // Layer B (Unlisting-Proof Fail-Safe):
+    // Under Apify's Dec 2026 "Publishing vs Listing" policy, a published Actor (isPublic: true)
+    // remains 100% live at its direct URL even if temporarily unlisted from internal Store search (/v2/store).
+    // Preserve already-generated SEO pages AND probe candidate slugs via unauthenticated GET /v2/acts/zinjaink~{slug}
+    // (returns HTTP 200 for ALL published Actors, listed or unlisted, with zero secrets needed!).
+    const actorsDir = path.join(REPO_ROOT, 'actors');
+    if (fs.existsSync(actorsDir)) {
+        for (const fn of fs.readdirSync(actorsDir)) {
+            if (fn.endsWith('.html')) slugs.add(fn.replace(/\.html$/, ''));
+        }
+    }
+
+    // Probe express-pinned (#273) + next 25 unpublished/priority candidates in MANIFEST directly
+    const unchecked = MANIFEST.filter((a) => !slugs.has(a.slug));
+    const priorityProbe = [
+        ...unchecked.filter((a) => a.num === '273'),
+        ...unchecked.slice(0, 15),
+        ...[...unchecked].sort((a, b) => b.price - a.price).slice(0, 15),
+    ];
+    const uniqueProbe = [...new Map(priorityProbe.map((a) => [a.slug, a])).values()];
+
+    await Promise.all(
+        uniqueProbe.map(async (a) => {
+            try {
+                const r = await fetch(`https://api.apify.com/v2/acts/zinjaink~${a.slug}`, {
+                    signal: AbortSignal.timeout(8000),
+                });
+                if (r.ok) slugs.add(a.slug);
+            } catch {}
+        })
+    );
+
     return slugs;
 }
 

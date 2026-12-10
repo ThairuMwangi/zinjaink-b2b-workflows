@@ -1659,3 +1659,43 @@
 - n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/166-defillama-real-world-asset-rwa-tokenized-leads.json
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/166-defillama-real-world-asset-rwa-tokenized-leads-sample.csv
 - Summary: Extract institutional Real-World Asset (RWA), tokenized US Treasury, and private credit DeFi protocols from DeFiLlama with TVL, websites, X handles, and custody/audit intent.
+
+## #167 GLEIF Singapore, Swiss & Global Wealth Fund LEI Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/gleif-singapore-dubai-swiss-inst-wealth-fund-leads.html
+- Store URL: https://apify.com/zinjaink/gleif-singapore-dubai-swiss-inst-wealth-fund-leads
+- REST Webhook: https://zinjaink--gleif-singapore-dubai-swiss-inst-wealth-fund-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--gleif-singapore-dubai-swiss-inst-wealth-fund-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/167-gleif-singapore-dubai-swiss-inst-wealth-fund-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/167-gleif-singapore-dubai-swiss-inst-wealth-fund-leads-sample.csv
+- Summary: Extract active GLEIF Legal Entity Identifier (LEI) registered institutional wealth funds, asset managers, and holding companies in Singapore, Switzerland, and major financial hubs.
+
+## #168 FDIC Commercial Real Estate & Construction Lender Bank Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fdic-comm-real-estate-construction-lender-bank-leads.html
+- Store URL: https://apify.com/zinjaink/fdic-comm-real-estate-construction-lender-bank-leads
+- REST Webhook: https://zinjaink--fdic-comm-real-estate-construction-lender-bank-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fdic-comm-real-estate-construction-lender-bank-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/168-fdic-comm-real-estate-construction-lender-bank-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/168-fdic-comm-real-estate-construction-lender-bank-leads-sample.csv
+- Summary: Extract active FDIC-insured commercial banks with over $1B in assets, return on assets (ROA), net income, and headquarters domains for CRE portfolio analytics & FinTech outreach.
+
+## #169 CoinGecko Institutional Crypto Exchange & Liquidity Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/coingecko-institutional-defi-and-perpetual-dex-leads.html
+- Store URL: https://apify.com/zinjaink/coingecko-institutional-defi-and-perpetual-dex-leads
+- REST Webhook: https://zinjaink--coingecko-institutional-defi-and-perpetual-dex-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--coingecko-institutional-defi-and-perpetual-dex-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/169-coingecko-institutional-defi-and-perpetual-dex-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/169-coingecko-institutional-defi-and-perpetual-dex-leads-sample.csv
+- Summary: Extract top institutional digital asset exchanges and liquidity venues from CoinGecko with 24h BTC trade volume, trust scores, official URLs, and KYT/custody outreach intent.
+
+## #170 World Bank Sovereign Healthcare & Hospital Procurement Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/world-bank-sovereign-healthcare-pharma-supply-leads.html
+- Store URL: https://apify.com/zinjaink/world-bank-sovereign-healthcare-pharma-supply-leads
+- REST Webhook: https://zinjaink--world-bank-sovereign-healthcare-pharma-supply-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--world-bank-sovereign-healthcare-pharma-supply-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/170-world-bank-sovereign-healthcare-pharma-supply-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/170-world-bank-sovereign-healthcare-pharma-supply-leads-sample.csv
+- Summary: Extract active World Bank sovereign health systems, hospital infrastructure, and pharmaceutical supply chain projects with implementing ministries and USD commitment budgets.
