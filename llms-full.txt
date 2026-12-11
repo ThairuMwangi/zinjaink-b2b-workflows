@@ -1699,3 +1699,53 @@
 - n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/170-world-bank-sovereign-healthcare-pharma-supply-leads.json
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/170-world-bank-sovereign-healthcare-pharma-supply-leads-sample.csv
 - Summary: Extract active World Bank sovereign health systems, hospital infrastructure, and pharmaceutical supply chain projects with implementing ministries and USD commitment budgets.
+
+## #171 ArtifactHub Kubernetes AI, Vector DB & GPU Operator Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/artifacthub-kubernetes-ai-inference-gpu-leads.html
+- Store URL: https://apify.com/zinjaink/artifacthub-kubernetes-ai-inference-gpu-leads
+- REST Webhook: https://zinjaink--artifacthub-kubernetes-ai-inference-gpu-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--artifacthub-kubernetes-ai-inference-gpu-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/171-artifacthub-kubernetes-ai-inference-gpu-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/171-artifacthub-kubernetes-ai-inference-gpu-leads-sample.csv
+- Summary: Extract Kubernetes Helm chart publishers building AI inference engines, GPU operators, and MLOps infrastructure on ArtifactHub with verified maintainer emails.
+
+## #172 OpenVSX Cloud DevOps, Terraform & Kubernetes Extension Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/openvsx-cloud-devops-terraform-kubernetes-leads.html
+- Store URL: https://apify.com/zinjaink/openvsx-cloud-devops-terraform-kubernetes-leads
+- REST Webhook: https://zinjaink--openvsx-cloud-devops-terraform-kubernetes-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--openvsx-cloud-devops-terraform-kubernetes-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/172-openvsx-cloud-devops-terraform-kubernetes-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/172-openvsx-cloud-devops-terraform-kubernetes-leads-sample.csv
+- Summary: Extract IDE extension publishers building Terraform, Kubernetes, Docker, and Cloud DevOps tooling on OpenVSX with download counts, GitHub repos, and developer GTM intent.
+
+## #173 NPM GraphQL, ORM & Database SDK Maintainer Email Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/npms-graphql-prisma-database-orm-maintainer-leads.html
+- Store URL: https://apify.com/zinjaink/npms-graphql-prisma-database-orm-maintainer-leads
+- REST Webhook: https://zinjaink--npms-graphql-prisma-database-orm-maintainer-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--npms-graphql-prisma-database-orm-maintainer-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/173-npms-graphql-prisma-database-orm-maintainer-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/173-npms-graphql-prisma-database-orm-maintainer-leads-sample.csv
+- Summary: Extract JavaScript and TypeScript database ORM, GraphQL, Postgres, and data-layer SDK maintainers with direct verified publisher emails and repository URLs.
+
+## #174 Crates.io Rust Cryptography, ZK & Security Publisher Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/crates-io-cryptography-zero-knowledge-security-leads.html
+- Store URL: https://apify.com/zinjaink/crates-io-cryptography-zero-knowledge-security-leads
+- REST Webhook: https://zinjaink--crates-io-cryptography-zero-knowledge-security-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--crates-io-cryptography-zero-knowledge-security-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/174-crates-io-cryptography-zero-knowledge-security-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/174-crates-io-cryptography-zero-knowledge-security-leads-sample.csv
+- Summary: Extract Rust crates.io publishers building zero-knowledge proofs (ZK-SNARKs), post-quantum cryptography, and systems security libraries with download telemetry and repo links.
+
+## #273 FDIC Florida Commercial & Private Wealth Bank Lead Scraper
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fdic-florida-commercial-and-private-wealth-bank-leads.html
+- Store URL: https://apify.com/zinjaink/fdic-florida-commercial-and-private-wealth-bank-leads
+- REST Webhook: https://zinjaink--fdic-florida-commercial-and-private-wealth-bank-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fdic-florida-commercial-and-private-wealth-bank-leads.apify.actor/mcp
+- Price: $0.028 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/273-fdic-florida-commercial-and-private-wealth-bank-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/273-fdic-florida-commercial-and-private-wealth-bank-leads-sample.csv
+- Summary: Extract FDIC-insured Florida commercial and private wealth banks in Miami, Tampa, Orlando, and Palm Beach with bilingual wealth portal and commercial lending SaaS intent.
