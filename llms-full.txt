@@ -1740,6 +1740,56 @@
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/174-crates-io-cryptography-zero-knowledge-security-leads-sample.csv
 - Summary: Extract Rust crates.io publishers building zero-knowledge proofs (ZK-SNARKs), post-quantum cryptography, and systems security libraries with download telemetry and repo links.
 
+## #175 WordPress FinTech Payment Gateway & Checkout Plugin Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/wordpress-fintech-payment-gateway-checkout-leads.html
+- Store URL: https://apify.com/zinjaink/wordpress-fintech-payment-gateway-checkout-leads
+- REST Webhook: https://zinjaink--wordpress-fintech-payment-gateway-checkout-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--wordpress-fintech-payment-gateway-checkout-leads.apify.actor/mcp
+- Price: $0.020 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/175-wordpress-fintech-payment-gateway-checkout-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/175-wordpress-fintech-payment-gateway-checkout-leads-sample.csv
+- Summary: Extract commercial WordPress and WooCommerce payment gateway, Stripe/crypto checkout, and subscription billing plugin publishers with active installs and author domains.
+
+## #176 OpenAlex Silicon Photonics & AI Optical Interconnect Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/openalex-silicon-photonics-optical-leads.html
+- Store URL: https://apify.com/zinjaink/openalex-silicon-photonics-optical-leads
+- REST Webhook: https://zinjaink--openalex-silicon-photonics-optical-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--openalex-silicon-photonics-optical-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/176-openalex-silicon-photonics-optical-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/176-openalex-silicon-photonics-optical-leads-sample.csv
+- Summary: Extract principal investigators, optoelectronics R&D labs, and semiconductor photonics institutions publishing co-packaged optics and 800G/1.6T optical interconnect research.
+
+## #177 OpenAlex CRISPR Gene Editing & Synthetic Biology Lab Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/openalex-crispr-gene-editing-synthetic-biology-leads.html
+- Store URL: https://apify.com/zinjaink/openalex-crispr-gene-editing-synthetic-biology-leads
+- REST Webhook: https://zinjaink--openalex-crispr-gene-editing-synthetic-biology-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--openalex-crispr-gene-editing-synthetic-biology-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/177-openalex-crispr-gene-editing-synthetic-biology-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/177-openalex-crispr-gene-editing-synthetic-biology-leads-sample.csv
+- Summary: Extract CRISPR-Cas9, prime/base editing, lipid nanoparticle (LNP) delivery, and synthetic biology laboratories & principal investigators with oligo/sequencing procurement intent.
+
+## #178 Europe PMC GLP-1 Metabolic & Cardiology Investigator Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/europe-pmc-cardiology-metabolic-clinical-leads.html
+- Store URL: https://apify.com/zinjaink/europe-pmc-cardiology-metabolic-clinical-leads
+- REST Webhook: https://zinjaink--europe-pmc-cardiology-metabolic-clinical-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--europe-pmc-cardiology-metabolic-clinical-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/178-europe-pmc-cardiology-metabolic-clinical-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/178-europe-pmc-cardiology-metabolic-clinical-leads-sample.csv
+- Summary: Extract clinical investigators, hospital endocrinology/cardiology departments, and grant-backed biomedical authors publishing GLP-1 metabolic and cardiovascular studies on Europe PMC.
+
+## #179 Crossref Funded Aerospace, Satellite & Propulsion Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/crossref-aerospace-hypersonics-satellite-eng-leads.html
+- Store URL: https://apify.com/zinjaink/crossref-aerospace-hypersonics-satellite-eng-leads
+- REST Webhook: https://zinjaink--crossref-aerospace-hypersonics-satellite-eng-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--crossref-aerospace-hypersonics-satellite-eng-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/179-crossref-aerospace-hypersonics-satellite-eng-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/179-crossref-aerospace-hypersonics-satellite-eng-leads-sample.csv
+- Summary: Extract grant-funded satellite constellation, electric propulsion, UAV avionics, and aerospace materials engineering teams from Crossref with funder award IDs and R&D intent.
+
 ## #273 FDIC Florida Commercial & Private Wealth Bank Lead Scraper
 - Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fdic-florida-commercial-and-private-wealth-bank-leads.html
 - Store URL: https://apify.com/zinjaink/fdic-florida-commercial-and-private-wealth-bank-leads
