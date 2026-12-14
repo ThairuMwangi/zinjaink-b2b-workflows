@@ -1840,6 +1840,56 @@
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/184-nhtsa-autonomous-adas-ev-software-recall-leads-sample.csv
 - Summary: Extract NHTSA electric vehicle (EV), ADAS autonomy, battery management, and OTA software safety recalls (Tesla, Rivian, Ford, Hyundai) with campaign IDs and supplier QA intent.
 
+## #196 FDA 510(k) Surgical Robotics & Endoscopy Sponsor Lead Scraper
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-510k-surgical-robotics-endoscopy-sponsor-leads.html
+- Store URL: https://apify.com/zinjaink/fda-510k-surgical-robotics-endoscopy-sponsor-leads
+- REST Webhook: https://zinjaink--fda-510k-surgical-robotics-endoscopy-sponsor-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fda-510k-surgical-robotics-endoscopy-sponsor-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/196-fda-510k-surgical-robotics-endoscopy-sponsor-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/196-fda-510k-surgical-robotics-endoscopy-sponsor-leads-sample.csv
+- Summary: Extract FDA 510(k) cleared surgical robotics, laparoscopic, and endoscopy device sponsors, regulatory contacts, and clearance dates with Cause & Effect OEM intent.
+
+## #197 FDA PMA Neurology & Neuromodulation Class III Sponsor Scraper
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-pma-neurology-neuromodulation-device-leads.html
+- Store URL: https://apify.com/zinjaink/fda-pma-neurology-neuromodulation-device-leads
+- REST Webhook: https://zinjaink--fda-pma-neurology-neuromodulation-device-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fda-pma-neurology-neuromodulation-device-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/197-fda-pma-neurology-neuromodulation-device-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/197-fda-pma-neurology-neuromodulation-device-leads-sample.csv
+- Summary: Extract FDA Premarket Approval (PMA) Class III neurology, neurovascular, and implantable neuromodulation device sponsors with Cause & Effect MedTech commercialization intent.
+
+## #199 ClinicalTrials Immunology & Autoimmune Biotech Sponsor Scraper
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/clinicaltrials-immunology-autoimmune-biotech-leads.html
+- Store URL: https://apify.com/zinjaink/clinicaltrials-immunology-autoimmune-biotech-leads
+- REST Webhook: https://zinjaink--clinicaltrials-immunology-autoimmune-biotech-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--clinicaltrials-immunology-autoimmune-biotech-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/199-clinicaltrials-immunology-autoimmune-biotech-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/199-clinicaltrials-immunology-autoimmune-biotech-leads-sample.csv
+- Summary: Extract recruiting Phase 2 and Phase 3 immunology, rheumatology, and autoimmune clinical trial sponsors and direct study contacts from ClinicalTrials.gov v2.
+
+## #200 FDA Device Sterilization & Packaging Enforcement Recall Scraper
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-device-recall-sterilization-packaging-leads.html
+- Store URL: https://apify.com/zinjaink/fda-device-recall-sterilization-packaging-leads
+- REST Webhook: https://zinjaink--fda-device-recall-sterilization-packaging-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fda-device-recall-sterilization-packaging-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/200-fda-device-recall-sterilization-packaging-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/200-fda-device-recall-sterilization-packaging-leads-sample.csv
+- Summary: Extract medical device manufacturers facing FDA sterilization, sterile barrier pouch, and labeling enforcement recalls with urgent CAPA and ISO 11607 remediation intent.
+
+## #201 DeFiLlama Liquid Staking, Restaking & Validator Protocol Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/defillama-liquid-staking-restaking-validator-leads.html
+- Store URL: https://apify.com/zinjaink/defillama-liquid-staking-restaking-validator-leads
+- REST Webhook: https://zinjaink--defillama-liquid-staking-restaking-validator-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--defillama-liquid-staking-restaking-validator-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/201-defillama-liquid-staking-restaking-validator-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/201-defillama-liquid-staking-restaking-validator-leads-sample.csv
+- Summary: Extract institutional liquid staking, restaking (LRT/AVS), and Proof-of-Stake validator protocols from DeFiLlama with TVL, chains, and institutional custody/audit intent.
+
 ## #273 FDIC Florida Commercial & Private Wealth Bank Lead Scraper
 - Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fdic-florida-commercial-and-private-wealth-bank-leads.html
 - Store URL: https://apify.com/zinjaink/fdic-florida-commercial-and-private-wealth-bank-leads
