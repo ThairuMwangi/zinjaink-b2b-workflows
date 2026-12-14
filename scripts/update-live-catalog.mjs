@@ -125,7 +125,7 @@ async function fetchLiveStoreSlugs() {
     // Probe express-pinned (#273) + next 25 unpublished/priority candidates in MANIFEST directly
     const unchecked = MANIFEST.filter((a) => !slugs.has(a.slug));
     const priorityProbe = [
-        ...unchecked.filter((a) => a.num === '273'),
+        ...unchecked.filter((a) => ['273', '289', '369', '418'].includes(a.num)),
         ...unchecked.slice(0, 15),
         ...[...unchecked].sort((a, b) => b.price - a.price).slice(0, 15),
     ];
@@ -158,7 +158,7 @@ function renderActorSeoPage(a, today) {
         '@graph': [
             {
                 '@type': 'Dataset',
-                name: `${a.title} — Sample B2B Dataset & Pipeline`,
+                name: `${a.title} â€” Sample B2B Dataset & Pipeline`,
                 description: a.description,
                 url: pageUrl,
                 dateModified: today,
@@ -210,7 +210,7 @@ function renderActorSeoPage(a, today) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${escapeHtml(a.title)} — B2B Leads API, n8n Workflow, Sample CSV &amp; MCP Server</title>
+  <title>${escapeHtml(a.title)} â€” B2B Leads API, n8n Workflow, Sample CSV &amp; MCP Server</title>
   <meta name="description" content="${escapeHtml(a.description)} Download the free n8n workflow JSON, inspect live sample CSV rows, or call via sub-second REST webhook and MCP." />
   <link rel="canonical" href="${pageUrl}" />
   <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
@@ -239,11 +239,11 @@ function renderActorSeoPage(a, today) {
 </head>
 <body>
   <div class="wrap">
-    <nav class="crumb"><a href="../index.html">← All ZinjaInk B2B Pipelines</a> · Actor #${a.num} · Updated ${today}</nav>
+    <nav class="crumb"><a href="../index.html">â† All ZinjaInk B2B Pipelines</a> Â· Actor #${a.num} Â· Updated ${today}</nav>
     <h1>${escapeHtml(a.title)}</h1>
     <p class="desc">${escapeHtml(a.description)}</p>
     <div class="cta-row">
-      <a class="btn primary" href="${storeUrl}" target="_blank" rel="noopener">Run Live on Apify Store ($${a.price.toFixed(3)}/lead) ↗</a>
+      <a class="btn primary" href="${storeUrl}" target="_blank" rel="noopener">Run Live on Apify Store ($${a.price.toFixed(3)}/lead) â†—</a>
       <a class="btn" href="../${a.n8n}" download>Download n8n Workflow (.JSON)</a>
       <a class="btn" href="../${a.csv}" download>Download Verified Sample (.CSV)</a>
     </div>
@@ -302,7 +302,7 @@ async function main() {
     // 1. Generate README.md
     const liveTableRows = liveActors.map(
         (a) =>
-            `| **#${a.num}** | [${a.title}](https://apify.com/zinjaink/${a.slug}) · [Preview](${SITE_URL}/actors/${a.slug}.html) | \`${a.standbyBase}/mcp\` | [n8n JSON](./${a.n8n}) | [Sample CSV](./${a.csv}) |`
+            `| **#${a.num}** | [${a.title}](https://apify.com/zinjaink/${a.slug}) Â· [Preview](${SITE_URL}/actors/${a.slug}.html) | \`${a.standbyBase}/mcp\` | [n8n JSON](./${a.n8n}) | [Sample CSV](./${a.csv}) |`
     );
 
     const queuedTableRows = queuedActors.map(
@@ -312,7 +312,7 @@ async function main() {
 
     const readme = `# ZinjaInk B2B Buying-Trigger Workflows (\`n8n\` + REST Webhooks + \`MCP\`)
 
-*Last updated: ${today} · **${liveActors.length} Live Store Actors** (expanding automatically by 5/day to **${MANIFEST.length} total**)*
+*Last updated: ${today} Â· **${liveActors.length} Live Store Actors** (expanding automatically by 5/day to **${MANIFEST.length} total**)*
 
 Open-source catalog of **${MANIFEST.length} \`n8n\` automation workflows (\`.json\`)**, **10 multi-stage Google Sheets enrichment pipelines**, **Model Context Protocol (\`MCP\`) remote endpoints**, and **${MANIFEST.length} verified sample lead datasets (\`.csv\`)** powered by [ZinjaInk on Apify Store](https://apify.com/zinjaink).
 
@@ -323,9 +323,9 @@ Open-source catalog of **${MANIFEST.length} \`n8n\` automation workflows (\`.jso
 
 | Interface | Endpoint Pattern | Best For | Median Latency |
 | :--- | :--- | :--- | :--- |
-| **1. Batch Dataset (\`Input\`)** | \`POST https://api.apify.com/v2/acts/zinjaink~{actor}/run-sync-get-dataset-items\` | Scheduled weekly/daily lists in \`n8n\`, Make, Python, or CSV export | \`1.5s – 4.0s\` |
-| **2. Real-Time Webhook (\`Server\`)** | \`GET\` / \`POST https://zinjaink--{actor}.apify.actor/\` | Single-lead on-demand enrichment in **Clay, HubSpot, Salesforce, Pipedrive** | \`0.4s – 1.4s\` |
-| **3. AI Agent Tool (\`MCP\`)** | \`POST https://zinjaink--{actor}.apify.actor/mcp\` | Streamable HTTP MCP (\`2025-06-18\` / \`2025-03-26\`) for **Claude, Cursor, Windsurf, LangChain** | \`0.5s – 1.5s\` |
+| **1. Batch Dataset (\`Input\`)** | \`POST https://api.apify.com/v2/acts/zinjaink~{actor}/run-sync-get-dataset-items\` | Scheduled weekly/daily lists in \`n8n\`, Make, Python, or CSV export | \`1.5s â€“ 4.0s\` |
+| **2. Real-Time Webhook (\`Server\`)** | \`GET\` / \`POST https://zinjaink--{actor}.apify.actor/\` | Single-lead on-demand enrichment in **Clay, HubSpot, Salesforce, Pipedrive** | \`0.4s â€“ 1.4s\` |
+| **3. AI Agent Tool (\`MCP\`)** | \`POST https://zinjaink--{actor}.apify.actor/mcp\` | Streamable HTTP MCP (\`2025-06-18\` / \`2025-03-26\`) for **Claude, Cursor, Windsurf, LangChain** | \`0.5s â€“ 1.5s\` |
 
 ---
 
@@ -333,16 +333,16 @@ Open-source catalog of **${MANIFEST.length} \`n8n\` automation workflows (\`.jso
 
 Import directly from GitHub into any self-hosted or cloud \`n8n\` workspace (uses native \`HTTP Header Auth\` with \`Authorization: Bearer YOUR_APIFY_TOKEN\`):
 
-1. **B2B Domain Contact Enricher:** [\`01-b2b-company-enricher-creator-hub.json\`](./creator-hub-submissions/01-b2b-company-enricher-creator-hub.json) · [Live Preview](${SITE_URL}/actors/b2b-company-enricher.html)
-2. **USDOT FMCSA Trucking Fleets:** [\`03-fmcsa-UPDATED-FINAL.json\`](./creator-hub-submissions/03-fmcsa-UPDATED-FINAL.json) · [Live Preview](${SITE_URL}/actors/fmcsa-carrier-scraper.html)
-3. **US Federal Contract Winners:** [\`06-us-federal-contract-winner-leads-creator-hub.json\`](./creator-hub-submissions/06-us-federal-contract-winner-leads-creator-hub.json) · [Live Preview](${SITE_URL}/actors/us-federal-contract-winner-leads.html)
-4. **FDA 510(k) MedTech Clearances:** [\`07-fda-510k-medtech-lead-scraper-creator-hub.json\`](./creator-hub-submissions/07-fda-510k-medtech-lead-scraper-creator-hub.json) · [Live Preview](${SITE_URL}/actors/fda-510k-medtech-lead-scraper.html)
-5. **Biotech Clinical Trial Sponsors:** [\`08-biotech-clinical-trial-sponsor-leads-creator-hub.json\`](./creator-hub-submissions/08-biotech-clinical-trial-sponsor-leads-creator-hub.json) · [Live Preview](${SITE_URL}/actors/biotech-clinical-trial-sponsor-leads.html)
-6. **FDIC Commercial Banks:** [\`09-fdic-bank-and-financial-institution-leads-creator-hub.json\`](./creator-hub-submissions/09-fdic-bank-and-financial-institution-leads-creator-hub.json) · [Live Preview](${SITE_URL}/actors/fdic-bank-and-financial-institution-leads.html)
-7. **EPA Industrial Compliance:** [\`13-epa-industrial-facility-compliance-leads-creator-hub.json\`](./creator-hub-submissions/13-epa-industrial-facility-compliance-leads-creator-hub.json) · [Live Preview](${SITE_URL}/actors/epa-industrial-facility-compliance-leads.html)
-8. **NIH SBIR Biomedical Grants:** [\`41-nih-biomedical-grant-and-sbir-winner-leads-creator-hub.json\`](./creator-hub-submissions/41-nih-biomedical-grant-and-sbir-winner-leads-creator-hub.json) · [Live Preview](${SITE_URL}/actors/nih-biomedical-grant-and-sbir-winner-leads.html)
-9. **CISA Exploited Vulnerability Vendors:** [\`55-cisa-cybersecurity-vulnerability-and-vendor-leads-creator-hub.json\`](./creator-hub-submissions/55-cisa-cybersecurity-vulnerability-and-vendor-leads-creator-hub.json) · [Live Preview](${SITE_URL}/actors/cisa-cybersecurity-vulnerability-and-vendor-leads.html)
-10. **FDA NDA & Generic ANDA Approvals:** [\`91-fda-orange-book-drug-patent-cliff-and-generic-leads-creator-hub.json\`](./creator-hub-submissions/91-fda-orange-book-drug-patent-cliff-and-generic-leads-creator-hub.json) · [Live Preview](${SITE_URL}/actors/fda-orange-book-drug-patent-cliff-and-generic-leads.html)
+1. **B2B Domain Contact Enricher:** [\`01-b2b-company-enricher-creator-hub.json\`](./creator-hub-submissions/01-b2b-company-enricher-creator-hub.json) Â· [Live Preview](${SITE_URL}/actors/b2b-company-enricher.html)
+2. **USDOT FMCSA Trucking Fleets:** [\`03-fmcsa-UPDATED-FINAL.json\`](./creator-hub-submissions/03-fmcsa-UPDATED-FINAL.json) Â· [Live Preview](${SITE_URL}/actors/fmcsa-carrier-scraper.html)
+3. **US Federal Contract Winners:** [\`06-us-federal-contract-winner-leads-creator-hub.json\`](./creator-hub-submissions/06-us-federal-contract-winner-leads-creator-hub.json) Â· [Live Preview](${SITE_URL}/actors/us-federal-contract-winner-leads.html)
+4. **FDA 510(k) MedTech Clearances:** [\`07-fda-510k-medtech-lead-scraper-creator-hub.json\`](./creator-hub-submissions/07-fda-510k-medtech-lead-scraper-creator-hub.json) Â· [Live Preview](${SITE_URL}/actors/fda-510k-medtech-lead-scraper.html)
+5. **Biotech Clinical Trial Sponsors:** [\`08-biotech-clinical-trial-sponsor-leads-creator-hub.json\`](./creator-hub-submissions/08-biotech-clinical-trial-sponsor-leads-creator-hub.json) Â· [Live Preview](${SITE_URL}/actors/biotech-clinical-trial-sponsor-leads.html)
+6. **FDIC Commercial Banks:** [\`09-fdic-bank-and-financial-institution-leads-creator-hub.json\`](./creator-hub-submissions/09-fdic-bank-and-financial-institution-leads-creator-hub.json) Â· [Live Preview](${SITE_URL}/actors/fdic-bank-and-financial-institution-leads.html)
+7. **EPA Industrial Compliance:** [\`13-epa-industrial-facility-compliance-leads-creator-hub.json\`](./creator-hub-submissions/13-epa-industrial-facility-compliance-leads-creator-hub.json) Â· [Live Preview](${SITE_URL}/actors/epa-industrial-facility-compliance-leads.html)
+8. **NIH SBIR Biomedical Grants:** [\`41-nih-biomedical-grant-and-sbir-winner-leads-creator-hub.json\`](./creator-hub-submissions/41-nih-biomedical-grant-and-sbir-winner-leads-creator-hub.json) Â· [Live Preview](${SITE_URL}/actors/nih-biomedical-grant-and-sbir-winner-leads.html)
+9. **CISA Exploited Vulnerability Vendors:** [\`55-cisa-cybersecurity-vulnerability-and-vendor-leads-creator-hub.json\`](./creator-hub-submissions/55-cisa-cybersecurity-vulnerability-and-vendor-leads-creator-hub.json) Â· [Live Preview](${SITE_URL}/actors/cisa-cybersecurity-vulnerability-and-vendor-leads.html)
+10. **FDA NDA & Generic ANDA Approvals:** [\`91-fda-orange-book-drug-patent-cliff-and-generic-leads-creator-hub.json\`](./creator-hub-submissions/91-fda-orange-book-drug-patent-cliff-and-generic-leads-creator-hub.json) Â· [Live Preview](${SITE_URL}/actors/fda-orange-book-drug-patent-cliff-and-generic-leads.html)
 
 ---
 
@@ -353,7 +353,7 @@ Import directly from GitHub into any self-hosted or cloud \`n8n\` workspace (use
 ${liveTableRows.join('\n')}
 
 <details>
-<summary><strong>Upcoming Daily Release Queue (${queuedActors.length} Pre-Built Workflows & Sample Datasets — 5 Added Live Daily)</strong></summary>
+<summary><strong>Upcoming Daily Release Queue (${queuedActors.length} Pre-Built Workflows & Sample Datasets â€” 5 Added Live Daily)</strong></summary>
 
 | # | Scheduled Actor | Store Rollout | \`n8n\` Workflow | Sample CSV |
 | :--- | :--- | :---: | :---: | :---: |
@@ -412,14 +412,14 @@ ${queuedTableRows.join('\n')}
         .map(
             (a) => `<article class="card" data-search="${escapeHtml(`${a.num} ${a.slug} ${a.title} ${a.description}`.toLowerCase())}">
   <div class="card-top">
-    <span class="badge">#${a.num} · LIVE</span>
+    <span class="badge">#${a.num} Â· LIVE</span>
     <span class="price">$${a.price.toFixed(3)} / lead</span>
   </div>
   <h2><a href="./actors/${a.slug}.html">${escapeHtml(a.title)}</a></h2>
   <p>${escapeHtml(a.description)}</p>
   <div class="mcp-box"><code>${escapeHtml(a.standbyBase)}/mcp</code></div>
   <div class="actions">
-    <a class="btn primary" href="https://apify.com/zinjaink/${a.slug}" target="_blank" rel="noopener">Apify Store ↗</a>
+    <a class="btn primary" href="https://apify.com/zinjaink/${a.slug}" target="_blank" rel="noopener">Apify Store â†—</a>
     <a class="btn" href="./actors/${a.slug}.html">Preview Data</a>
     <a class="btn" href="./${a.n8n}" download>n8n JSON</a>
     <a class="btn" href="./${a.csv}" download>CSV</a>
@@ -433,7 +433,7 @@ ${queuedTableRows.join('\n')}
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ZinjaInk — ${liveActors.length} Live B2B Lead Generation Workflows (n8n, Clay Webhooks &amp; MCP)</title>
+  <title>ZinjaInk â€” ${liveActors.length} Live B2B Lead Generation Workflows (n8n, Clay Webhooks &amp; MCP)</title>
   <meta name="description" content="Direct-download n8n workflow templates, live CSV sample previews, and remote Streamable HTTP MCP endpoints for FDA, FMCSA, ClinicalTrials, FDIC, EPA, NIH, and B2B website enrichment." />
   <link rel="canonical" href="${SITE_URL}/" />
   <style>
@@ -467,11 +467,11 @@ ${queuedTableRows.join('\n')}
 <body>
   <div class="wrap">
     <header>
-      <div class="eyebrow">Sovereign B2B Intelligence · Updated ${today}</div>
+      <div class="eyebrow">Sovereign B2B Intelligence Â· Updated ${today}</div>
       <h1>${liveActors.length} Live B2B Buying-Trigger Actors, n8n Pipelines &amp; MCP Servers</h1>
       <p class="lead">Inspect live verified CSV rows, download ready-to-import n8n workflows directly without gatekeepers, or query over sub-second Clay/CRM webhooks and Streamable HTTP MCP.</p>
       <div class="top-links">
-        <a class="btn primary" href="https://apify.com/zinjaink" target="_blank" rel="noopener">View ZinjaInk on Apify Store ↗</a>
+        <a class="btn primary" href="https://apify.com/zinjaink" target="_blank" rel="noopener">View ZinjaInk on Apify Store â†—</a>
         <a class="btn" href="${REPO_URL}/tree/main/creator-hub-submissions" target="_blank" rel="noopener">10 Multi-Stage Google Sheets Pipelines</a>
         <a class="btn" href="./llms.txt">llms.txt (AI Index)</a>
         <a class="btn" href="./sitemap.xml">Sitemap (${sitemapUrls.length} Pages)</a>
@@ -482,8 +482,8 @@ ${queuedTableRows.join('\n')}
 ${cardsHtml}
     </main>
     <footer>
-      <span>ZinjaInk B2B Intelligence · ${liveActors.length} Live / ${MANIFEST.length} Total Workflows</span>
-      <span><a href="${REPO_URL}">GitHub Repository</a> · <a href="./sitemap.xml">Sitemap</a> · <a href="./llms-full.txt">Full LLM Catalog</a></span>
+      <span>ZinjaInk B2B Intelligence Â· ${liveActors.length} Live / ${MANIFEST.length} Total Workflows</span>
+      <span><a href="${REPO_URL}">GitHub Repository</a> Â· <a href="./sitemap.xml">Sitemap</a> Â· <a href="./llms-full.txt">Full LLM Catalog</a></span>
     </footer>
   </div>
   <script>
