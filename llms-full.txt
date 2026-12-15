@@ -1890,6 +1890,26 @@
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/201-defillama-liquid-staking-restaking-validator-leads-sample.csv
 - Summary: Extract institutional liquid staking, restaking (LRT/AVS), and Proof-of-Stake validator protocols from DeFiLlama with TVL, chains, and institutional custody/audit intent.
 
+## #205 World Bank Digital Government, Telecom & Cloud Tender Scraper
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/world-bank-digital-government-telecom-cloud-leads.html
+- Store URL: https://apify.com/zinjaink/world-bank-digital-government-telecom-cloud-leads
+- REST Webhook: https://zinjaink--world-bank-digital-government-telecom-cloud-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--world-bank-digital-government-telecom-cloud-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/205-world-bank-digital-government-telecom-cloud-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/205-world-bank-digital-government-telecom-cloud-leads-sample.csv
+- Summary: Extract sovereign World Bank-funded digital government, national broadband fiber, cybersecurity, and public cloud infrastructure projects with systems integrator intent.
+
+## #231 FDA 510(k) Dental Implant & Orthodontic Sponsor Lead Scraper
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fda-510k-dental-implant-and-orthodontic-sponsor-leads.html
+- Store URL: https://apify.com/zinjaink/fda-510k-dental-implant-and-orthodontic-sponsor-leads
+- REST Webhook: https://zinjaink--fda-510k-dental-implant-and-orthodontic-sponsor-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--fda-510k-dental-implant-and-orthodontic-sponsor-leads.apify.actor/mcp
+- Price: $0.030 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/231-fda-510k-dental-implant-and-orthodontic-sponsor-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/231-fda-510k-dental-implant-and-orthodontic-sponsor-leads-sample.csv
+- Summary: Extract FDA 510(k) cleared dental implant, titanium abutment, clear aligner, and maxillofacial device sponsors with Cause & Effect CAD/CAM milling and DSO commercialization intent.
+
 ## #273 FDIC Florida Commercial & Private Wealth Bank Lead Scraper
 - Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/fdic-florida-commercial-and-private-wealth-bank-leads.html
 - Store URL: https://apify.com/zinjaink/fdic-florida-commercial-and-private-wealth-bank-leads
@@ -1899,3 +1919,33 @@
 - n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/273-fdic-florida-commercial-and-private-wealth-bank-leads.json
 - Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/273-fdic-florida-commercial-and-private-wealth-bank-leads-sample.csv
 - Summary: Extract FDIC-insured Florida commercial and private wealth banks in Miami, Tampa, Orlando, and Palm Beach with bilingual wealth portal and commercial lending SaaS intent.
+
+## #289 NHTSA Truck & SUV Platform Safety Recall Remediation Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/nhtsa-chevrolet-and-gm-platform-recall-supplier-leads.html
+- Store URL: https://apify.com/zinjaink/nhtsa-chevrolet-and-gm-platform-recall-supplier-leads
+- REST Webhook: https://zinjaink--nhtsa-chevrolet-and-gm-platform-recall-supplier-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--nhtsa-chevrolet-and-gm-platform-recall-supplier-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/289-nhtsa-chevrolet-and-gm-platform-recall-supplier-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/289-nhtsa-chevrolet-and-gm-platform-recall-supplier-leads-sample.csv
+- Summary: Extract full-size truck and SUV safety recall campaigns from USDOT NHTSA with component defect root causes, safety consequences, and Tier-1 supplier containment intent.
+
+## #369 Arbeitnow European Cybersecurity, SecOps & ISO27001 Leads
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/arbeitnow-european-cybersecurity-and-infosec-leads.html
+- Store URL: https://apify.com/zinjaink/arbeitnow-european-cybersecurity-and-infosec-leads
+- REST Webhook: https://zinjaink--arbeitnow-european-cybersecurity-and-infosec-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--arbeitnow-european-cybersecurity-and-infosec-leads.apify.actor/mcp
+- Price: $0.022 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/369-arbeitnow-european-cybersecurity-and-infosec-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/369-arbeitnow-european-cybersecurity-and-infosec-leads-sample.csv
+- Summary: Extract European enterprises actively hiring Application Security, SOC Analysts, Cloud Security, and NIS2/ISO27001 GRC Engineers on Arbeitnow.
+
+## #418 NPM Cloudflare Workers, Edge Runtime & D1 Maintainers
+- Preview & Docs: https://thairumwangi.github.io/zinjaink-b2b-workflows/actors/npms-cloudflare-workers-and-serverless-edge-leads.html
+- Store URL: https://apify.com/zinjaink/npms-cloudflare-workers-and-serverless-edge-leads
+- REST Webhook: https://zinjaink--npms-cloudflare-workers-and-serverless-edge-leads.apify.actor/
+- Streamable HTTP MCP: https://zinjaink--npms-cloudflare-workers-and-serverless-edge-leads.apify.actor/mcp
+- Price: $0.025 per lead
+- n8n Workflow: https://thairumwangi.github.io/zinjaink-b2b-workflows/n8n/418-npms-cloudflare-workers-and-serverless-edge-leads.json
+- Verified Sample CSV: https://thairumwangi.github.io/zinjaink-b2b-workflows/samples/418-npms-cloudflare-workers-and-serverless-edge-leads-sample.csv
+- Summary: Extract Cloudflare Workers, Durable Objects, D1/KV edge storage, and V8 isolate serverless SDK maintainers and direct emails from NPMS.io.
