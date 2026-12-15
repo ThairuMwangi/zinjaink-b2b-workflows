@@ -1,0 +1,22 @@
+# Dependencies & local runtimes
+node_modules/
+storage/
+.apify/
+
+# Secrets, tokens, keys & environment files (NEVER commit)
+.env
+.env.*
+.apify_token*
+*.token
+*.pem
+*.key
+*.pfx
+*.p12
+*secret*
+*credentials*.json
+!mcp-servers/*.server.json
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
