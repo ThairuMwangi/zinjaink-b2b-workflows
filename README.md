@@ -5,6 +5,7 @@
 Open-source catalog of **440 `n8n` automation workflows (`.json`)**, **10 multi-stage Google Sheets enrichment pipelines**, **Model Context Protocol (`MCP`) remote endpoints**, and **440 verified sample lead datasets (`.csv`)** powered by [ZinjaInk on Apify Store](https://apify.com/zinjaink).
 
 - **Searchable Directory & Live CSV Previews:** **https://thairumwangi.github.io/zinjaink-b2b-workflows/**
+- **Same-Day Bulk Enriched Datasets & Done-For-You Clay/n8n Setup (`USDC` / `PayPal`):** **https://thairumwangi.github.io/zinjaink-b2b-workflows/checkout.html**
 - **Official MCP Registry Feed:** https://registry.modelcontextprotocol.io/v0/servers?search=ThairuMwangi
 
 ## Three Native Interfaces on Every Actor

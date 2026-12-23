@@ -3,6 +3,7 @@
 > Collection of 195 live (440 total) Pay-Per-Event Apify Actors, direct-download n8n workflows, sub-second Standby REST webhooks, and remote Streamable HTTP Model Context Protocol (MCP) servers for B2B lead generation.
 
 - Apify Store Profile: https://apify.com/zinjaink
+- Same-Day Custom Bulk Datasets & Clay/n8n Setup (USDC / PayPal): https://thairumwangi.github.io/zinjaink-b2b-workflows/checkout.html
 - Open-Source Workflows & CSV Samples: https://github.com/ThairuMwangi/zinjaink-b2b-workflows
 - Searchable Directory: https://thairumwangi.github.io/zinjaink-b2b-workflows/
 - Full LLM Tool Catalog: https://thairumwangi.github.io/zinjaink-b2b-workflows/llms-full.txt

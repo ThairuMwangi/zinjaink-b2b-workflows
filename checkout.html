@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZinjaInk Instant Checkout — Same-Day Enriched B2B Datasets &amp; Clay/n8n Webhook Setup (USDC / PayPal)</title>
+  <meta name="description" content="Order 1,000+ freshly extracted, email-enriched B2B leads or same-day Clay HTTP API & n8n webhook installation. Instant non-custodial USDC/USDT checkout on Base, Polygon, Arbitrum, or PayPal." />
+  <link rel="canonical" href="https://thairumwangi.github.io/zinjaink-b2b-workflows/checkout.html" />
+  <style>
+    :root { --bg:#0d0d10; --card:#16161b; --card2:#1c1c24; --line:#292932; --fg:#f4f2ec; --muted:#a2a09a; --accent:#e8380d; --ok:#27c987; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--fg); font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.55; padding:28px 18px 80px; }
+    .wrap { max-width:980px; margin:0 auto; }
+    .crumb { font-size:13px; color:var(--muted); margin-bottom:16px; }
+    .crumb a { color:var(--fg); text-decoration:none; }
+    .eyebrow { color:var(--ok); font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:12px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; }
+    h1 { font-size:clamp(23px,3.4vw,34px); letter-spacing:-.02em; margin:6px 0 10px; }
+    .sub { color:var(--muted); font-size:15px; max-width:780px; margin-bottom:24px; }
+    .layout { display:grid; grid-template-columns:1.1fr 0.9fr; gap:20px; align-items:start; }
+    @media (max-width:840px) { .layout { grid-template-columns:1fr; } }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:22px; margin-bottom:18px; }
+    .panel h2 { font-size:16.5px; margin-bottom:14px; display:flex; align-items:center; gap:8px; }
+    .step-num { display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:50%; background:var(--accent); color:#fff; font-size:12px; font-weight:700; }
+    label { display:block; font-size:12.5px; font-weight:600; color:#d4d4d8; margin-bottom:6px; }
+    select, input, textarea { width:100%; background:#09090b; border:1px solid var(--line); border-radius:6px; color:var(--fg); padding:11px 12px; font-size:14px; font-family:inherit; margin-bottom:14px; }
+    select:focus, input:focus, textarea:focus { outline:none; border-color:var(--ok); }
+    textarea { min-height:76px; resize:vertical; }
+    .tiers { display:grid; gap:10px; margin-bottom:6px; }
+    .tier { border:1px solid var(--line); background:#111116; border-radius:8px; padding:13px 15px; cursor:pointer; transition:border-color .15s, background .15s; display:flex; justify-content:space-between; gap:12px; align-items:flex-start; }
+    .tier.active { border-color:var(--ok); background:rgba(39,201,135,0.08); }
+    .tier-title { font-weight:700; font-size:14.5px; color:#fff; margin-bottom:3px; }
+    .tier-desc { font-size:12.5px; color:var(--muted); }
+    .tier-price { font-family:ui-monospace,monospace; font-size:17px; font-weight:800; color:var(--ok); white-space:nowrap; }
+    .tabs { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:16px; }
+    .tab-btn { padding:11px 12px; border:1px solid var(--line); background:#111116; color:var(--muted); border-radius:7px; font-weight:700; font-size:13px; cursor:pointer; text-align:center; }
+    .tab-btn.active { border-color:var(--ok); color:#fff; background:#152820; }
+    .chains { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:12px; }
+    .chain-btn { padding:9px 8px; border:1px solid var(--line); background:#09090b; color:var(--fg); border-radius:6px; font-size:12.5px; font-weight:600; cursor:pointer; text-align:center; }
+    .chain-btn.active { border-color:var(--ok); background:rgba(39,201,135,0.12); color:var(--ok); }
+    .tokens { display:flex; gap:8px; margin-bottom:14px; }
+    .tok-btn { flex:1; padding:8px; border:1px solid var(--line); background:#09090b; color:var(--fg); border-radius:6px; font-size:12.5px; font-weight:700; cursor:pointer; }
+    .tok-btn.active { border-color:var(--ok); color:var(--ok); background:rgba(39,201,135,0.12); }
+    .pay-btn { width:100%; padding:14px 18px; border:none; border-radius:7px; font-size:15px; font-weight:700; cursor:pointer; background:var(--ok); color:#06130d; margin-bottom:10px; }
+    .pay-btn.paypal { background:#ffc439; color:#111; }
+    .pay-btn:disabled { opacity:.55; cursor:not-allowed; }
+    .addr-box { background:#09090b; border:1px solid var(--line); border-radius:7px; padding:12px; margin-top:12px; font-size:12.5px; }
+    .mono { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; word-break:break-all; color:#fff; }
+    .mini-btn { padding:5px 10px; font-size:11.5px; font-weight:600; background:#23232d; color:var(--fg); border:1px solid var(--line); border-radius:4px; cursor:pointer; }
+    .status-box { margin-top:12px; padding:12px 14px; border-radius:7px; font-size:13px; display:none; }
+    .status-box.info { display:block; background:rgba(59,130,246,0.12); border:1px solid rgba(59,130,246,0.35); color:#bfdbfe; }
+    .status-box.ok { display:block; background:rgba(39,201,135,0.12); border:1px solid rgba(39,201,135,0.45); color:#a7f3d0; }
+    .status-box.err { display:block; background:rgba(239,68,68,0.12); border:1px solid rgba(239,68,68,0.4); color:#fecaca; }
+    .receipt-actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+    .summary-row { display:flex; justify-content:space-between; font-size:13.5px; padding:7px 0; border-bottom:1px solid var(--line); }
+    .summary-row:last-child { border-bottom:none; font-weight:700; font-size:15.5px; color:#fff; padding-top:10px; }
+    .guard { font-size:12px; color:var(--muted); margin-top:10px; line-height:1.5; }
+    .warn { color:#fbbf24; font-size:12px; margin-top:6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="crumb"><a href="./index.html">← Back to All 440 ZinjaInk Pipelines</a> · <a id="actorPageLink" href="./index.html">View Actor Docs &amp; Sample Preview</a></nav>
+    <div class="eyebrow">Direct Non-Custodial Settlement · Same-Day Delivery</div>
+    <h1 id="pageHeadline">Instant Enriched B2B Dataset &amp; Clay/n8n Integration Checkout</h1>
+    <p class="sub">Skip API setup and monthly subscriptions. Pay instantly with <strong>USDC / USDT</strong> (Base, Polygon, or Arbitrum — 0% middleman fee, instant on-chain verification) or <strong>PayPal</strong>, and receive your verified dataset or live Clay/CRM webhook installation today.</p>
+
+    <div class="layout">
+      <div>
+        <div class="panel">
+          <h2><span class="step-num">1</span> Select Data Pipeline &amp; Package</h2>
+          <label for="actorSelect">Target ZinjaInk Intelligence Pipeline (All 440 Available)</label>
+          <select id="actorSelect"></select>
+
+          <label>Choose Same-Day Deliverable</label>
+          <div class="tiers" id="tierList">
+            <div class="tier active" data-tier="dataset" data-price="149">
+              <div>
+                <div class="tier-title">1,000 Verified Enriched B2B Leads (CSV + Google Sheet)</div>
+                <div class="tier-desc">Fresh extraction chained through <code>b2b-company-enricher</code> for decoded Cloudflare emails, direct phones, LinkedIn &amp; tech stack signals.</div>
+              </div>
+              <div class="tier-price">$149</div>
+            </div>
+            <div class="tier" data-tier="clay" data-price="199">
+              <div>
+                <div class="tier-title">Done-For-You Clay HTTP API / n8n Webhook Setup (45-Min Turnaround)</div>
+                <div class="tier-desc">We wire this sub-second Standby webhook + JSON parser directly into your Clay table, n8n, or CRM to slash credit burn + include 500 enriched leads.</div>
+              </div>
+              <div class="tier-price">$199</div>
+            </div>
+            <div class="tier" data-tier="enterprise" data-price="299">
+              <div>
+                <div class="tier-title">3,500 Full-Market Enriched Export + Weekly Automated Delta Feed</div>
+                <div class="tier-desc">Deep niche extraction (3,500 verified rows) plus pre-configured weekly scheduled n8n / Claude Duet buying-trigger pipeline.</div>
+              </div>
+              <div class="tier-price">$299</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2><span class="step-num">2</span> Delivery Destination &amp; Target Filters</h2>
+          <label for="buyerEmail">Your Delivery Email (Required — Google Sheet / Loom &amp; Receipt Sent Here)</label>
+          <input id="buyerEmail" type="email" placeholder="you@agency.com" required />
+
+          <label for="buyerHandle">Telegram / Slack / X Handle (Optional — For Instant Ping)</label>
+          <input id="buyerHandle" type="text" placeholder="@yourhandle" />
+
+          <label for="filterNotes">Target Filters / Geography / Keywords (e.g. &ldquo;Unaudited DeFi &gt;$250K TVL&rdquo;, &ldquo;Texas 10-50 trucks&rdquo;, &ldquo;Phase 2/3 Oncology&rdquo;)</label>
+          <textarea id="filterNotes" placeholder="Specify any states, keywords, TVL/revenue thresholds, or Clay/n8n workspace notes..."></textarea>
+        </div>
+      </div>
+
+      <div>
+        <div class="panel">
+          <h2><span class="step-num">3</span> Instant Payment (USDC / USDT or PayPal)</h2>
+
+          <div style="background:#09090b;border:1px solid var(--line);border-radius:7px;padding:12px 14px;margin-bottom:16px">
+            <div class="summary-row"><span>Pipeline</span><span id="sumActor" style="color:#fff;font-weight:600;text-align:right;max-width:62%">B2B Company Enricher</span></div>
+            <div class="summary-row"><span>Package</span><span id="sumPkg">1,000 Enriched Leads</span></div>
+            <div class="summary-row"><span>Order ID</span><span id="sumOrderId" class="mono" style="font-size:12px">ZNK-...</span></div>
+            <div class="summary-row"><span>Total Due Today</span><span id="sumPrice" style="color:var(--ok)">$149.00 USD</span></div>
+          </div>
+
+          <div class="tabs">
+            <button type="button" class="tab-btn active" id="tabCrypto" onclick="setPayTab('crypto')">⚡ Instant Crypto (USDC / USDT)</button>
+            <button type="button" class="tab-btn" id="tabPaypal" onclick="setPayTab('paypal')">PayPal / Card Checkout</button>
+          </div>
+
+          <div id="cryptoPane">
+            <label>1. Select EVM Network (Same Receiving Address Across All 3)</label>
+            <div class="chains">
+              <button type="button" class="chain-btn active" data-chain="base" onclick="setChain('base')">Base (Fastest)</button>
+              <button type="button" class="chain-btn" data-chain="polygon" onclick="setChain('polygon')">Polygon PoS</button>
+              <button type="button" class="chain-btn" data-chain="arbitrum" onclick="setChain('arbitrum')">Arbitrum One</button>
+            </div>
+
+            <label>2. Select Stablecoin</label>
+            <div class="tokens" id="tokenRow">
+              <button type="button" class="tok-btn active" data-token="USDC" onclick="setToken('USDC')">USDC (Native)</button>
+              <button type="button" class="tok-btn" id="usdtBtn" data-token="USDT" onclick="setToken('USDT')" style="display:none">USDT</button>
+            </div>
+
+            <button type="button" class="pay-btn" id="walletPayBtn" onclick="payWithBrowserWallet()">Pay $149.00 USDC with MetaMask / Rabby / Coinbase Wallet</button>
+            <div style="text-align:center;margin-bottom:8px">
+              <a id="mmMobileLink" href="#" style="color:var(--muted);font-size:12px;text-decoration:underline">On phone? Open directly in MetaMask Mobile App ↗</a>
+            </div>
+
+            <div class="addr-box">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+                <strong style="color:#fff">Or Send Manually from Exchange / Any EVM Wallet:</strong>
+                <button type="button" class="mini-btn" onclick="copyAddr(this)">Copy Address</button>
+              </div>
+              <div class="mono" style="font-size:12px;padding:7px;background:#14141b;border-radius:4px;border:1px solid var(--line)">0x768Eebf7d76c7D4C2fc3BAF8b75A23449D89EFDD</div>
+              <div class="warn">⚠ Send ONLY <strong>USDC or USDT on Base, Polygon (PoS), or Arbitrum One</strong>. Do NOT send via Solana or Tron (TRC-20).</div>
+
+              <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--line)">
+                <label for="manualTx" style="margin-bottom:5px">Sent manually? Paste your <code>0x...</code> Transaction Hash to auto-verify on-chain:</label>
+                <div style="display:flex;gap:6px">
+                  <input id="manualTx" type="text" placeholder="0x..." style="margin-bottom:0;font-size:12.5px" />
+                  <button type="button" class="mini-btn" style="white-space:nowrap;padding:0 14px;background:var(--ok);color:#06130d;border-color:var(--ok);font-weight:700" onclick="verifyManualTx()">Verify Tx</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="cryptoStatus" class="status-box"></div>
+          </div>
+
+          <div id="paypalPane" style="display:none">
+            <form id="paypalForm" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" onsubmit="return handlePaypalSubmit(event)">
+              <input type="hidden" name="cmd" value="_xclick" />
+              <input type="hidden" name="business" value="zinjaink@gmail.com" />
+              <input type="hidden" name="item_name" id="ppItemName" value="" />
+              <input type="hidden" name="item_number" id="ppItemNumber" value="" />
+              <input type="hidden" name="amount" id="ppAmount" value="149.00" />
+              <input type="hidden" name="currency_code" value="USD" />
+              <input type="hidden" name="no_shipping" value="1" />
+              <input type="hidden" name="no_note" value="0" />
+              <input type="hidden" name="on0" value="Pipeline_Slug" />
+              <input type="hidden" name="os0" id="ppOs0" value="" />
+              <input type="hidden" name="on1" value="Delivery_And_Filters" />
+              <input type="hidden" name="os1" id="ppOs1" value="" />
+              <button type="submit" class="pay-btn paypal" id="ppBtn">Pay $149.00 USD with PayPal / Debit &amp; Credit Card ↗</button>
+            </form>
+            <p class="guard">Your pipeline slug, delivery email, and target filters are embedded directly into your PayPal service order to <strong>zinjaink@gmail.com</strong> for immediate fulfillment.</p>
+            <div id="paypalStatus" class="status-box"></div>
+          </div>
+
+          <p class="guard">✓ Direct developer fulfillment by ZinjaInk (<a href="mailto:zinjaink@gmail.com" style="color:#fff">zinjaink@gmail.com</a>) · Prefer self-serve Pay-Per-Event API? <a id="selfServeLink" href="https://apify.com/zinjaink" target="_blank" rel="noopener" style="color:var(--ok)">Run on Apify Store ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CATALOG = [{"n":"01","s":"b2b-company-enricher","t":"B2B Company, Contact, Tech Stack & Buying Signal Enricher","p":0.018,"l":1},{"n":"02","s":"shopify-store-intelligence","t":"Shopify Store Intelligence, Catalog & Contact Enricher","p":0.018,"l":1},{"n":"03","s":"fmcsa-carrier-scraper","t":"FMCSA Trucking & Motor Carrier Lead Scraper (USDOT/MC)","p":0.018,"l":1},{"n":"04","s":"us-healthcare-npi-lead-scraper","t":"US Healthcare, Dental & Medical Practice NPI Lead Scraper","p":0.018,"l":1},{"n":"05","s":"ats-job-and-hiring-intent-scraper","t":"Greenhouse, Ashby & Lever Job + B2B Hiring Intent Scraper","p":0.018,"l":1},{"n":"06","s":"us-federal-contract-winner-leads","t":"US Federal Contract & Grant Winner Lead Scraper (USASpending)","p":0.025,"l":1},{"n":"07","s":"fda-510k-medtech-lead-scraper","t":"FDA 510(k) Medical Device Clearance & MedTech Lead Scraper","p":0.022,"l":1},{"n":"08","s":"biotech-clinical-trial-sponsor-leads","t":"Biotech & Pharma Clinical Trial Sponsor Lead Scraper","p":0.025,"l":1},{"n":"09","s":"fdic-bank-and-financial-institution-leads","t":"FDIC Commercial & Community Bank Lead Scraper (BankFind API)","p":0.022,"l":1},{"n":"10","s":"irs-990-nonprofit-and-foundation-leads","t":"IRS 990 Nonprofit, Charity & Foundation Lead Scraper","p":0.018,"l":1},{"n":"11","s":"fda-drug-and-pharma-manufacturer-leads","t":"FDA Drug & Pharma Manufacturer Lead Scraper (OpenFDA)","p":0.022,"l":1},{"n":"12","s":"global-university-and-research-institute-leads","t":"Global University, Hospital & Research Institute Leads","p":0.018,"l":1},{"n":"13","s":"epa-industrial-facility-compliance-leads","t":"US EPA Industrial Facility & Compliance Lead Scraper","p":0.02,"l":1},{"n":"14","s":"ios-app-publisher-and-saas-lead-scraper","t":"iOS App Publisher & Mobile SaaS Lead Scraper (Domains)","p":0.018,"l":1},{"n":"15","s":"b2b-lead-enrichment-master-pipeline","t":"B2B Lead Discovery & Website Enrichment Master Pipeline","p":0.03,"l":1},{"n":"16","s":"fda-medical-device-establishment-leads","t":"FDA Medical Device Manufacturer & Establishment Leads","p":0.022,"l":1},{"n":"17","s":"fdic-bank-branch-and-location-leads","t":"FDIC Bank Branch & Regional Office Location Lead Scraper","p":0.018,"l":1},{"n":"18","s":"fda-recall-and-compliance-urgent-leads","t":"FDA Recall & Urgent Regulatory Compliance Lead Scraper","p":0.025,"l":1},{"n":"19","s":"npm-devtools-and-sdk-publisher-leads","t":"DevTools, AI SDK & Open-Source Publisher Leads (Emails)","p":0.016,"l":1},{"n":"20","s":"corporate-rd-and-innovation-lab-leads","t":"Corporate R&D Lab & Deep-Tech Company Lead Scraper","p":0.022,"l":1},{"n":"21","s":"wordpress-plugin-and-agency-publisher-leads","t":"WordPress Plugin & B2B Agency Publisher Lead Scraper","p":0.015,"l":1},{"n":"22","s":"wordpress-theme-and-design-studio-leads","t":"WordPress Theme & Web Design Studio Lead Scraper","p":0.015,"l":1},{"n":"23","s":"browser-extension-and-saas-addon-publisher-leads","t":"Browser Extension & SaaS Add-on Publisher Lead Scraper","p":0.018,"l":1},{"n":"24","s":"rubygems-and-rails-saas-publisher-leads","t":"RubyGems & Rails B2B SaaS Publisher Lead Scraper","p":0.015,"l":1},{"n":"25","s":"rust-crates-and-systems-software-publisher-leads","t":"Rust Crates & Systems Infrastructure Publisher Lead Scraper","p":0.018,"l":1},{"n":"26","s":"packagist-php-and-laravel-agency-publisher-leads","t":"Packagist PHP, Laravel & E-Commerce Agency Lead Scraper","p":0.015,"l":1},{"n":"27","s":"nuget-dotnet-enterprise-software-publisher-leads","t":"NuGet .NET & C# Enterprise Software Publisher Lead Scraper","p":0.018,"l":1},{"n":"28","s":"docker-hub-container-and-devops-publisher-leads","t":"Docker Hub Container & Cloud-Native DevOps Publisher Leads","p":0.018,"l":1},{"n":"29","s":"huggingface-ai-model-and-lab-publisher-leads","t":"Hugging Face AI Lab & Model Publisher Lead Scraper","p":0.02,"l":1},{"n":"30","s":"huggingface-ai-space-and-app-builder-leads","t":"Hugging Face AI Space & GenAI App Builder Lead Scraper","p":0.02,"l":1},{"n":"31","s":"web3-defi-protocol-and-tvl-founder-leads","t":"Web3, DeFi & Crypto Protocol Founder & Treasury Lead Scraper","p":0.025,"l":1},{"n":"32","s":"us-credit-union-and-member-bank-leads","t":"US Credit Union & Member Financial Institution Lead Scraper","p":0.02,"l":1},{"n":"33","s":"us-trade-association-and-chamber-of-commerce-leads","t":"US Trade Association & Chamber of Commerce B2B Lead Scraper","p":0.018,"l":1},{"n":"34","s":"us-country-club-and-private-recreation-club-leads","t":"US Country Club, Golf & Yacht Club B2B Lead Scraper","p":0.018,"l":1},{"n":"35","s":"global-science-and-philanthropy-funder-leads","t":"Global Science, Biotech & Philanthropy Funder Lead Scraper","p":0.022,"l":1},{"n":"36","s":"fda-pma-class-iii-medical-device-sponsor-leads","t":"FDA PMA Class III Medical Device Sponsor Lead Scraper","p":0.025,"l":1},{"n":"37","s":"fda-drug-shortage-and-cdmo-supply-chain-leads","t":"FDA Drug Shortage & Pharma Supply-Chain Lead Scraper","p":0.025,"l":1},{"n":"38","s":"fda-adverse-event-and-pharmacovigilance-leads","t":"FDA MedTech MDR Adverse Event & QA Compliance Lead Scraper","p":0.02,"l":1},{"n":"39","s":"fda-animal-health-and-veterinary-pharma-leads","t":"FDA Animal Health & Veterinary Pharma Manufacturer Leads","p":0.02,"l":1},{"n":"40","s":"fda-food-dietary-supplement-and-cosmetic-leads","t":"FDA Food, Dietary Supplement & Cosmetic Safety Lead Scraper","p":0.018,"l":1},{"n":"41","s":"nih-biomedical-grant-and-sbir-winner-leads","t":"NIH SBIR/STTR & Biomedical Grant Winner Lead Scraper","p":0.025,"l":1},{"n":"42","s":"nsf-deep-tech-and-sbir-grant-winner-leads","t":"NSF SBIR & Deep-Tech Grant Winner Leads (PI Emails)","p":0.025,"l":1},{"n":"43","s":"clinical-trial-recruiting-site-and-investigator-leads","t":"Clinical Trial Recruiting Site & Investigator Contact Leads","p":0.025,"l":1},{"n":"44","s":"europe-pmc-biotech-and-pharma-author-leads","t":"Biotech & Pharma Research Author Affiliation Lead Scraper","p":0.018,"l":1},{"n":"45","s":"openalex-ai-and-biotech-research-leader-leads","t":"AI, Robotics & Biotech Principal Researcher Lead Scraper","p":0.018,"l":1},{"n":"46","s":"nhtsa-automotive-and-ev-manufacturer-leads","t":"NHTSA Automotive, EV & Equipment Manufacturer Leads (Emails)","p":0.02,"l":1},{"n":"47","s":"epa-toxics-release-inventory-chemical-plant-leads","t":"EPA Toxics Release Inventory (TRI) Chemical Plant Leads","p":0.02,"l":1},{"n":"48","s":"epa-environmental-remediation-and-hazmat-leads","t":"EPA Environmental Remediation & Hazmat Waste Facility Leads","p":0.018,"l":1},{"n":"49","s":"epa-water-utility-and-treatment-system-leads","t":"US Water Utility & Municipal Treatment System Leads (Emails)","p":0.02,"l":1},{"n":"50","s":"federal-register-regulatory-compliance-leads","t":"US Federal Register Regulatory & Compliance Lead Scraper","p":0.016,"l":1},{"n":"51","s":"crossref-academic-and-media-publisher-leads","t":"Global Academic, STM & Media Publisher Lead Scraper","p":0.016,"l":1},{"n":"52","s":"global-scientific-and-medical-journal-leads","t":"Global Scientific, Medical & Technical Journal Lead Scraper","p":0.016,"l":1},{"n":"53","s":"remote-first-tech-company-and-hiring-leads","t":"Remote-First Tech & SaaS Company Hiring Lead Scraper","p":0.018,"l":1},{"n":"54","s":"hackernews-yc-startup-and-founder-leads","t":"Y Combinator & Hacker News Show HN Startup Founder Leads","p":0.016,"l":1},{"n":"55","s":"cisa-cybersecurity-vulnerability-and-vendor-leads","t":"CISA Known Exploited Vulnerability (KEV) Vendor Lead Scraper","p":0.02,"l":1},{"n":"56","s":"global-enterprise-corporate-research-leads","t":"Global Corporate R&D & Enterprise Innovation Lead Scraper","p":0.022,"l":1},{"n":"57","s":"world-bank-global-infrastructure-project-leads","t":"World Bank Infrastructure & Procurement Project Lead Scraper","p":0.025,"l":1},{"n":"58","s":"coingecko-crypto-and-web3-token-issuer-leads","t":"CoinGecko Crypto, L1/L2 & Web3 Token Treasury Lead Scraper","p":0.025,"l":1},{"n":"59","s":"fdic-bank-financial-performance-and-tech-leads","t":"FDIC Bank Financial Performance & FinTech Buyer Lead Scraper","p":0.025,"l":1},{"n":"60","s":"gleif-global-lei-institutional-entity-leads","t":"GLEIF Global LEI Institutional Fund & Legal Entity Lead Scraper","p":0.025,"l":1},{"n":"61","s":"peeringdb-telecom-isp-and-datacenter-network-leads","t":"PeeringDB Telecom ISP & Data Center Network Lead Scraper","p":0.02,"l":1},{"n":"62","s":"global-national-lab-and-research-facility-leads","t":"Global National Lab & Scientific Facility Lead Scraper","p":0.02,"l":1},{"n":"63","s":"nhtsa-vehicle-safety-recall-and-oem-compliance-leads","t":"NHTSA Automotive Safety Recall & OEM Compliance Lead Scraper","p":0.02,"l":1},{"n":"64","s":"usgs-seismic-and-geotechnical-hazard-event-leads","t":"USGS Seismic Hazard & Structural Risk Lead Scraper","p":0.018,"l":1},{"n":"65","s":"noaa-severe-weather-and-property-restoration-leads","t":"NOAA Severe Weather & Property Restoration Lead Scraper","p":0.02,"l":1},{"n":"66","s":"npms-javascript-ai-and-cloud-package-maintainer-leads","t":"NPMS JavaScript AI & Cloud Package Maintainer Lead Scraper","p":0.016,"l":1},{"n":"67","s":"github-open-source-ai-and-devtools-org-leads","t":"GitHub Open-Source AI & DevTools Organization Lead Scraper","p":0.018,"l":1},{"n":"68","s":"artifacthub-kubernetes-and-helm-publisher-leads","t":"ArtifactHub Kubernetes & Helm Publisher Lead Scraper","p":0.018,"l":1},{"n":"69","s":"homebrew-macos-desktop-app-and-saas-publisher-leads","t":"Homebrew macOS Desktop App & SaaS Publisher Lead Scraper","p":0.018,"l":1},{"n":"70","s":"openvsx-ide-extension-and-devtools-publisher-leads","t":"OpenVSX IDE Extension & AI Coding Tool Publisher Lead Scraper","p":0.016,"l":1},{"n":"71","s":"fda-food-enforcement-and-supply-chain-recall-leads","t":"FDA Food Enforcement & Supply-Chain Recall Urgent Lead Scraper","p":0.025,"l":1},{"n":"72","s":"fda-medical-device-recall-and-field-action-leads","t":"FDA Medical Device Recall & QA Compliance Lead Scraper","p":0.025,"l":1},{"n":"73","s":"fda-drug-label-and-boxed-warning-regulatory-leads","t":"FDA Drug Label, SPL & Boxed Warning Regulatory Lead Scraper","p":0.022,"l":1},{"n":"74","s":"europe-pmc-clinical-trial-and-preprint-investigator-leads","t":"Europe PMC Clinical Trial Investigator Lead Scraper","p":0.02,"l":1},{"n":"75","s":"openalex-global-hospital-and-medical-center-leads","t":"Global Hospital & Academic Medical Center Lead Scraper","p":0.022,"l":1},{"n":"76","s":"openlibrary-book-and-media-publisher-leads","t":"OpenLibrary Book, Technical & Media Publisher Lead Scraper","p":0.015,"l":1},{"n":"77","s":"openalex-nonprofit-think-tank-and-institute-leads","t":"Global Think Tank & Nonprofit Research Institute Lead Scraper","p":0.018,"l":1},{"n":"78","s":"crossref-conference-and-symposium-organizer-leads","t":"Technical Conference & Symposium Organizer Lead Scraper","p":0.016,"l":1},{"n":"79","s":"doaj-open-access-journal-and-publisher-leads","t":"DOAJ Open-Access Journal & Publisher Lead Scraper","p":0.016,"l":1},{"n":"80","s":"ror-government-agency-and-national-lab-leads","t":"ROR Government Agency & Public Sector Lead Scraper","p":0.02,"l":1},{"n":"81","s":"openbrewerydb-craft-brewery-and-beverage-producer-leads","t":"Craft Brewery, Taproom & Beverage Producer Lead Scraper","p":0.015,"l":1},{"n":"82","s":"openbeautyfacts-cosmetics-and-personal-care-brand-leads","t":"Cosmetics, Skincare & Personal Care Brand Lead Scraper","p":0.015,"l":1},{"n":"83","s":"nhtsa-wmi-vehicle-and-equipment-manufacturer-leads","t":"NHTSA WMI Vehicle & Trailer Manufacturer Lead Scraper","p":0.02,"l":1},{"n":"84","s":"fda-tobacco-and-vape-compliance-report-leads","t":"FDA Tobacco & Vape Product Compliance Lead Scraper","p":0.02,"l":1},{"n":"85","s":"fda-nsde-ndc-spl-pharmaceutical-package-leads","t":"FDA NSDE Comprehensive NDC & SPL Drug Package Lead Scraper","p":0.018,"l":1},{"n":"86","s":"nvd-nist-cve-cybersecurity-vulnerability-leads","t":"NIST NVD CVE Cybersecurity Vulnerability Lead Scraper","p":0.02,"l":1},{"n":"87","s":"github-security-advisory-and-appsec-vendor-leads","t":"GitHub Security Advisory (GHSA) & AppSec Lead Scraper","p":0.02,"l":1},{"n":"88","s":"remoteok-distributed-startup-and-tech-hiring-leads","t":"RemoteOK Distributed Startup & Tech Hiring Intent Lead Scraper","p":0.018,"l":1},{"n":"89","s":"arbeitnow-european-and-global-tech-job-intent-leads","t":"European & Global Tech Employer Hiring Intent Lead Scraper","p":0.016,"l":1},{"n":"90","s":"hn-who-is-hiring-yc-engineering-employer-leads","t":"Hacker News Who Is Hiring YC Employer Lead Scraper","p":0.02,"l":1},{"n":"91","s":"fda-orange-book-drug-patent-cliff-and-generic-leads","t":"FDA Drugs@FDA NDA/ANDA Pharma Sponsor & Patent Lead Scraper","p":0.03,"l":1},{"n":"92","s":"fda-global-medtech-us-agent-and-executive-email-leads","t":"FDA MedTech Establishment & Direct US Agent Email Scraper","p":0.03,"l":1},{"n":"93","s":"clinicaltrials-phase3-biotech-commercialization-leads","t":"Phase 2 & 3 Biotech Clinical Trial Commercialization Scraper","p":0.03,"l":1},{"n":"94","s":"fda-510k-ai-and-radiology-medtech-clearance-leads","t":"FDA 510(k) Radiology, AI & Surgical Device Clearance Scraper","p":0.028,"l":1},{"n":"95","s":"fda-enforcement-class1-urgent-crisis-response-leads","t":"FDA Class I & II Pharmaceutical Enforcement Crisis Scraper","p":0.03,"l":1},{"n":"96","s":"defillama-institutional-yield-pool-and-dex-treasury-leads","t":"DefiLlama Institutional DeFi Treasury, RWA & Protocol Scraper","p":0.03,"l":1},{"n":"97","s":"gleif-us-and-uk-parent-fund-and-holding-company-leads","t":"GLEIF Institutional Asset Manager, SPV & Holding Fund Scraper","p":0.028,"l":1},{"n":"98","s":"fdic-high-net-interest-margin-commercial-bank-leads","t":"FDIC Commercial Bank Asset Growth & Treasury Lead Scraper","p":0.028,"l":1},{"n":"99","s":"coingecko-crypto-exchange-and-institutional-liquidity-leads","t":"CoinGecko Global Crypto Exchange & OTC Liquidity Lead Scraper","p":0.025,"l":1},{"n":"100","s":"world-bank-sovereign-procurement-and-energy-grid-leads","t":"World Bank Sovereign Energy, Digital & Infrastructure Scraper","p":0.03,"l":1},{"n":"101","s":"crates-io-rust-ai-and-blockchain-infrastructure-leads","t":"Crates.io Rust AI, Zero-Knowledge & Systems Publisher Scraper","p":0.022,"l":1},{"n":"102","s":"packagist-enterprise-php-and-ecommerce-plugin-leads","t":"Packagist Enterprise Laravel, Symfony & E-Commerce Lead Scraper","p":0.02,"l":1},{"n":"103","s":"nuget-enterprise-cloud-and-azure-sdk-publisher-leads","t":"NuGet Enterprise .NET, Azure Cloud & FinTech SDK Lead Scraper","p":0.022,"l":1},{"n":"104","s":"rubygems-fintech-and-b2b-saas-library-publisher-leads","t":"RubyGems FinTech, Billing & B2B Rails SaaS Publisher Scraper","p":0.02,"l":1},{"n":"105","s":"wordpress-woocommerce-and-ecommerce-agency-plugin-leads","t":"WooCommerce & WordPress Commercial Plugin Agency Lead Scraper","p":0.022,"l":1},{"n":"106","s":"openalex-semiconductor-and-quantum-computing-lab-leads","t":"Global Semiconductor, Photonics & Quantum R&D Lab Lead Scraper","p":0.025,"l":1},{"n":"107","s":"arxiv-enterprise-ai-and-llm-research-author-leads","t":"Enterprise AI, LLM & Foundation Model Research Author Scraper","p":0.022,"l":1},{"n":"108","s":"crossref-ieee-and-acm-engineering-publisher-leads","t":"Crossref Funded Engineering, Defense & Aerospace Grant Scraper","p":0.02,"l":1},{"n":"109","s":"europe-pmc-oncology-and-immunotherapy-grant-winner-leads","t":"Europe PMC Oncology, CAR-T & Genomics Grant Winner Scraper","p":0.025,"l":1},{"n":"110","s":"ror-global-biotech-and-clean-energy-research-park-leads","t":"ROR Global Biotech Cluster & Clean-Energy Research Org Scraper","p":0.022,"l":1},{"n":"111","s":"epa-safe-drinking-water-violator-and-utility-leads","t":"EPA Municipal & Private Water Utility Infrastructure Scraper","p":0.025,"l":1},{"n":"112","s":"epa-rcra-hazardous-waste-generator-facility-leads","t":"EPA RCRA Hazardous Waste & Industrial Plant Lead Scraper","p":0.025,"l":1},{"n":"113","s":"nhtsa-commercial-truck-and-bus-equipment-oem-leads","t":"NHTSA Commercial Truck, Trailer & Heavy Equipment OEM Scraper","p":0.022,"l":1},{"n":"114","s":"nhtsa-consumer-safety-complaint-and-auto-defect-leads","t":"NHTSA Automotive Defect Investigation & Warranty Lead Scraper","p":0.022,"l":1},{"n":"115","s":"usgs-critical-mineral-and-mining-seismic-zone-leads","t":"USGS Industrial Quarry Blast, Mining & Geotechnical Scraper","p":0.02,"l":1},{"n":"116","s":"propublica-billion-dollar-endowment-foundation-leads","t":"IRS 990 Billion-Dollar Endowment & Private Foundation Scraper","p":0.025,"l":1},{"n":"117","s":"propublica-healthcare-and-hospital-system-990-leads","t":"IRS 990 Nonprofit Hospital System & Medical Center Scraper","p":0.025,"l":1},{"n":"118","s":"openfoodfacts-global-cpg-food-beverage-brand-leads","t":"Global CPG Food, Beverage & Retail Brand SKU Lead Scraper","p":0.02,"l":1},{"n":"119","s":"openbrewerydb-regional-microbrewery-and-taproom-leads","t":"US Craft Microbrewery, Taproom & Beverage Producer Scraper","p":0.02,"l":1},{"n":"120","s":"fda-veterinary-adverse-event-pet-health-brand-leads","t":"FDA Veterinary Pharma & Pet Health Manufacturer Lead Scraper","p":0.022,"l":1},{"n":"121","s":"cisa-ransomware-exploited-cve-and-vendor-patch-leads","t":"CISA Ransomware-Exploited CVE & Enterprise Vendor Lead Scraper","p":0.025,"l":1},{"n":"122","s":"osv-open-source-supply-chain-security-advisory-leads","t":"GitHub & OSV Open-Source Supply-Chain Security Lead Scraper","p":0.022,"l":1},{"n":"123","s":"hackernews-show-hn-ai-and-b2b-saas-founder-leads","t":"Hacker News \"Show HN\" AI & B2B SaaS Founder Launch Scraper","p":0.022,"l":1},{"n":"124","s":"remotive-global-remote-saas-eng-employer-leads","t":"Remotive Global Remote SaaS & AI Engineering Employer Scraper","p":0.022,"l":1},{"n":"125","s":"peeringdb-cloud-ixp-and-hyperscale-colocation-leads","t":"PeeringDB Hyperscale Data Center & Colocation Facility Scraper","p":0.025,"l":1},{"n":"126","s":"fda-udi-gudid-medical-device-identifier-and-oem-leads","t":"FDA GUDID UDI Medical Device OEM & Direct Contact Lead Scraper","p":0.03,"l":1},{"n":"127","s":"fda-denovo-breakthrough-medical-device-sponsor-leads","t":"FDA Class II/III & De Novo Medical Device Classification Leads","p":0.03,"l":1},{"n":"128","s":"fda-maude-surgical-robotics-and-implant-adverse-leads","t":"FDA MAUDE Surgical & Implant Adverse Event OEM Lead Scraper","p":0.03,"l":1},{"n":"129","s":"clinicaltrials-cell-and-gene-therapy-biotech-leads","t":"ClinicalTrials.gov CAR-T, Cell & Gene Therapy Biotech Leads","p":0.03,"l":1},{"n":"130","s":"fda-ndc-biologics-and-biosimilar-manufacturer-leads","t":"FDA NDC Biologics (BLA) & Biosimilar Manufacturer Lead Scraper","p":0.028,"l":1},{"n":"131","s":"defillama-stablecoin-issuer-cross-chain-bridge-leads","t":"DeFiLlama Stablecoin Issuer & RWA Treasury Lead Scraper","p":0.03,"l":1},{"n":"132","s":"gleif-cayman-luxembourg-and-delaware-spv-fund-leads","t":"GLEIF Cayman, Luxembourg & Ireland SPV & Hedge Fund Leads","p":0.028,"l":1},{"n":"133","s":"fdic-wealth-management-and-trust-powers-bank-leads","t":"FDIC Wealth Management, Trust & High-ROE Bank Lead Scraper","p":0.028,"l":1},{"n":"134","s":"coingecko-layer1-layer2-blockchain-foundation-leads","t":"CoinGecko Layer-1 & Layer-2 Blockchain Foundation Leads","p":0.025,"l":1},{"n":"135","s":"world-bank-water-sanitation-climate-resilience-leads","t":"World Bank Water, Desalination & Climate Project Leads","p":0.03,"l":1},{"n":"136","s":"artifacthub-cloud-native-security-monitoring-leads","t":"ArtifactHub Kubernetes Security & Observability Vendor Leads","p":0.022,"l":1},{"n":"137","s":"openvsx-ai-coding-assistant-and-developer-tool-leads","t":"OpenVSX AI Coding Assistant & Cursor/VSCode Extension Leads","p":0.022,"l":1},{"n":"138","s":"npms-typescript-react-and-nextjs-ui-vendor-leads","t":"NPM TypeScript, React & Next.js UI Library Maintainer Leads","p":0.02,"l":1},{"n":"139","s":"crates-io-webassembly-and-edge-cloud-publisher-leads","t":"Crates.io Rust WebAssembly (Wasm) & Edge Cloud Vendor Leads","p":0.022,"l":1},{"n":"140","s":"wordpress-b2b-crm-booking-and-membership-plugin-leads","t":"WordPress B2B CRM, Booking & Membership Plugin SaaS Leads","p":0.022,"l":1},{"n":"141","s":"openalex-solid-state-battery-energy-storage-leads","t":"OpenAlex Solid-State Battery & Electrochemistry Lab Leads","p":0.025,"l":1},{"n":"142","s":"openalex-humanoid-robotics-autonomous-systems-leads","t":"OpenAlex Humanoid Robotics & Embodied AI Lab Lead Scraper","p":0.025,"l":1},{"n":"143","s":"europe-pmc-longevity-neurology-and-rare-disease-leads","t":"Europe PMC Neurology, CNS & Longevity Research Lab Leads","p":0.025,"l":1},{"n":"144","s":"crossref-semiconductor-clean-tech-patent-grant-leads","t":"Crossref Funded Clean-Tech, Hydrogen & Semiconductor Leads","p":0.022,"l":1},{"n":"145","s":"ror-global-hospital-network-and-clinical-center-leads","t":"ROR Global Hospital Network & Academic Medical Center Leads","p":0.025,"l":1},{"n":"146","s":"epa-clean-air-and-industrial-emissions-facility-leads","t":"EPA TRI Industrial Chemical & Emissions Facility Lead Scraper","p":0.025,"l":1},{"n":"147","s":"epa-superfund-and-brownfield-remediation-site-leads","t":"EPA SEMS Superfund & Brownfield Environmental Site Leads","p":0.025,"l":1},{"n":"148","s":"nhtsa-ev-battery-and-powertrain-equipment-oem-leads","t":"NHTSA vPIC Vehicle, Trailer & Specialty Equipment OEM Leads","p":0.022,"l":1},{"n":"149","s":"nhtsa-heavy-duty-truck-fleet-recall-leads","t":"NHTSA Heavy-Duty Commercial Truck & Fleet Recall Leads","p":0.025,"l":1},{"n":"150","s":"noaa-commercial-roofing-and-storm-restoration-leads","t":"NOAA Severe Storm, Hail & Commercial Roofing Territory Leads","p":0.022,"l":1},{"n":"151","s":"propublica-university-endowment-private-school-leads","t":"IRS 990 University Endowment & Higher-Ed Foundation Leads","p":0.025,"l":1},{"n":"152","s":"propublica-national-trade-association-and-501c6-leads","t":"IRS 990 National Trade Association & 501(c)(6) Chamber Leads","p":0.025,"l":1},{"n":"153","s":"openfoodfacts-organic-and-plant-based-cpg-brand-leads","t":"OpenFoodFacts Organic & Plant-Based CPG Brand SKU Leads","p":0.02,"l":1},{"n":"154","s":"openpetfoodfacts-companion-animal-pet-leads","t":"OpenPetFoodFacts Pet Food & Companion Animal CPG Brand Leads","p":0.022,"l":1},{"n":"155","s":"openbrewerydb-contract-brewer-beverage-leads","t":"OpenBreweryDB Regional & Contract Beverage Co-Packer Leads","p":0.02,"l":1},{"n":"156","s":"nvd-critical-zero-day-and-cloud-cve-vendor-leads","t":"NIST NVD Critical CVSS 9.0+ CVE & Zero-Day Vendor Leads","p":0.025,"l":1},{"n":"157","s":"npms-ai-agent-and-mcp-server-maintainer-email-leads","t":"NPM MCP Server & AI Agent Maintainer Direct Email Leads","p":0.025,"l":1},{"n":"158","s":"hackernews-yc-launch-hn-and-funded-startup-leads","t":"Y Combinator Launch HN Startup Founder & Seed Cohort Leads","p":0.022,"l":1},{"n":"159","s":"arbeitnow-remote-cloud-and-devops-employer-leads","t":"Arbeitnow European & Remote Tech Employer Hiring Leads","p":0.022,"l":1},{"n":"160","s":"peeringdb-global-internet-exchange-ixp-operator-leads","t":"PeeringDB Global Internet Exchange (IXP) & NOC Email Leads","p":0.025,"l":1},{"n":"161","s":"fda-510k-cardiovascular-orthopedic-implant-leads","t":"FDA 510(k) Cardiovascular & Orthopedic Implant Sponsor Leads","p":0.03,"l":1},{"n":"162","s":"fda-udi-gudid-in-vitro-diagnostic-pathology-leads","t":"FDA GUDID In-Vitro Diagnostic (IVD) & Pathology OEM Leads","p":0.03,"l":1},{"n":"163","s":"fda-drug-ndc-injectable-sterile-parenteral-leads","t":"FDA NDC Injectable & Sterile Parenteral Pharma Leads","p":0.03,"l":1},{"n":"164","s":"clinicaltrials-phase2-phase3-medtech-device-leads","t":"ClinicalTrials.gov MedTech Device & Diagnostic Trial Leads","p":0.03,"l":1},{"n":"165","s":"fda-recall-sterile-compounding-biopharma-leads","t":"FDA Sterile Compounding & Biopharma Recall Remediation Leads","p":0.03,"l":1},{"n":"166","s":"defillama-real-world-asset-rwa-tokenized-leads","t":"DeFiLlama RWA & Tokenized Treasury Protocol Founder Leads","p":0.025,"l":1},{"n":"167","s":"gleif-singapore-dubai-swiss-inst-wealth-fund-leads","t":"GLEIF Singapore, Swiss & Global Wealth Fund LEI Leads","p":0.025,"l":1},{"n":"168","s":"fdic-comm-real-estate-construction-lender-bank-leads","t":"FDIC Commercial Real Estate & Construction Lender Bank Leads","p":0.025,"l":1},{"n":"169","s":"coingecko-institutional-defi-and-perpetual-dex-leads","t":"CoinGecko Institutional Crypto Exchange & Liquidity Leads","p":0.025,"l":1},{"n":"170","s":"world-bank-sovereign-healthcare-pharma-supply-leads","t":"World Bank Sovereign Healthcare & Hospital Procurement Leads","p":0.025,"l":1},{"n":"171","s":"artifacthub-kubernetes-ai-inference-gpu-leads","t":"ArtifactHub Kubernetes AI, Vector DB & GPU Operator Leads","p":0.02,"l":1},{"n":"172","s":"openvsx-cloud-devops-terraform-kubernetes-leads","t":"OpenVSX Cloud DevOps, Terraform & Kubernetes Extension Leads","p":0.02,"l":1},{"n":"173","s":"npms-graphql-prisma-database-orm-maintainer-leads","t":"NPM GraphQL, ORM & Database SDK Maintainer Email Leads","p":0.02,"l":1},{"n":"174","s":"crates-io-cryptography-zero-knowledge-security-leads","t":"Crates.io Rust Cryptography, ZK & Security Publisher Leads","p":0.02,"l":1},{"n":"175","s":"wordpress-fintech-payment-gateway-checkout-leads","t":"WordPress FinTech Payment Gateway & Checkout Plugin Leads","p":0.02,"l":1},{"n":"176","s":"openalex-silicon-photonics-optical-leads","t":"OpenAlex Silicon Photonics & AI Optical Interconnect Leads","p":0.025,"l":1},{"n":"177","s":"openalex-crispr-gene-editing-synthetic-biology-leads","t":"OpenAlex CRISPR Gene Editing & Synthetic Biology Lab Leads","p":0.025,"l":1},{"n":"178","s":"europe-pmc-cardiology-metabolic-clinical-leads","t":"Europe PMC GLP-1 Metabolic & Cardiology Investigator Leads","p":0.025,"l":1},{"n":"179","s":"crossref-aerospace-hypersonics-satellite-eng-leads","t":"Crossref Funded Aerospace, Satellite & Propulsion Leads","p":0.025,"l":1},{"n":"180","s":"ror-global-university-tech-transfer-innovation-leads","t":"ROR Global Technical University & Tech Transfer Leads","p":0.022,"l":1},{"n":"181","s":"epa-greenhouse-gas-industrial-decarbonization-leads","t":"EPA GHGRP Industrial Emissions & Decarbonization Plant Leads","p":0.025,"l":1},{"n":"182","s":"epa-wastewater-npdes-ind-discharge-permit-leads","t":"EPA NPDES Industrial Wastewater & Discharge Permit Leads","p":0.025,"l":1},{"n":"183","s":"nhtsa-agricultural-construction-off-highway-leads","t":"NHTSA Specialty Trailer, Tanker & Heavy Equipment OEM Leads","p":0.025,"l":1},{"n":"184","s":"nhtsa-autonomous-adas-ev-software-recall-leads","t":"NHTSA EV, ADAS & Automotive Software Safety Recall Leads","p":0.025,"l":1},{"n":"185","s":"noaa-grid-utility-wildfire-extreme-heat-leads","t":"NOAA Electric Grid, Wildfire & Utility Hazard Alert Leads","p":0.022,"l":0},{"n":"186","s":"propublica-private-family-fdn-philanthropy-990-leads","t":"IRS 990 Private Family Foundation & Wealth Trust Leads","p":0.025,"l":0},{"n":"187","s":"propublica-medical-research-charity-patient-leads","t":"IRS 990 Medical Research & Patient Advocacy Foundation Leads","p":0.022,"l":0},{"n":"188","s":"openfoodfacts-functional-beverage-sports-leads","t":"OpenFoodFacts Functional Beverage & Sports Nutrition Leads","p":0.022,"l":0},{"n":"189","s":"openbrewerydb-distillery-cidery-craft-beverage-leads","t":"OpenBreweryDB Brewpub & Hospitality Beverage Group Leads","p":0.02,"l":0},{"n":"190","s":"fda-animal-drug-ndc-livestock-equine-pharma-leads","t":"FDA CVM Livestock & Veterinary Pharma Manufacturer Leads","p":0.025,"l":0},{"n":"191","s":"nvd-kubernetes-docker-container-security-cve-leads","t":"NIST NVD Container, Kubernetes & Cloud Infrastructure CVE Leads","p":0.025,"l":0},{"n":"192","s":"npms-llm-rag-vector-search-ai-sdk-maintainer-leads","t":"NPM LLM, RAG & Vector Search SDK Maintainer Email Leads","p":0.025,"l":0},{"n":"193","s":"hackernews-ask-hn-b2b-enterprise-buyer-intent-leads","t":"Hacker News Ask HN B2B Buyer-Intent & CTO Leads","p":0.022,"l":0},{"n":"194","s":"arbeitnow-european-fintech-ai-cyber-hiring-leads","t":"Arbeitnow European AI, Data & Cybersecurity Hiring Lead Scraper","p":0.022,"l":0},{"n":"195","s":"peeringdb-subsea-cable-carrier-neutral-leads","t":"PeeringDB Colocation Facility & Datacenter Sales Email Leads","p":0.028,"l":0},{"n":"196","s":"fda-510k-surgical-robotics-endoscopy-sponsor-leads","t":"FDA 510(k) Surgical Robotics & Endoscopy Sponsor Lead Scraper","p":0.03,"l":1},{"n":"197","s":"fda-pma-neurology-neuromodulation-device-leads","t":"FDA PMA Neurology & Neuromodulation Class III Sponsor Scraper","p":0.03,"l":1},{"n":"198","s":"fda-drug-ndc-topical-dermatology-ophthalmic-leads","t":"FDA Drug NDC Topical Dermatology & Ophthalmic Pharma Scraper","p":0.028,"l":0},{"n":"199","s":"clinicaltrials-immunology-autoimmune-biotech-leads","t":"ClinicalTrials Immunology & Autoimmune Biotech Sponsor Scraper","p":0.03,"l":1},{"n":"200","s":"fda-device-recall-sterilization-packaging-leads","t":"FDA Device Sterilization & Packaging Enforcement Recall Scraper","p":0.03,"l":1},{"n":"201","s":"defillama-liquid-staking-restaking-validator-leads","t":"DeFiLlama Liquid Staking, Restaking & Validator Protocol Leads","p":0.03,"l":1},{"n":"202","s":"gleif-frankfurt-zurich-paris-inst-fund-leads","t":"GLEIF Frankfurt, Zurich & Paris Institutional Fund Lead Scraper","p":0.028,"l":0},{"n":"203","s":"fdic-agricultural-ind-equipment-lender-bank-leads","t":"FDIC Agricultural & Industrial Equipment Lender Bank Scraper","p":0.028,"l":0},{"n":"204","s":"coingecko-depin-decentralized-ai-compute-leads","t":"CoinGecko DePIN & Decentralized AI Compute Protocol Scraper","p":0.025,"l":0},{"n":"205","s":"world-bank-digital-government-telecom-cloud-leads","t":"World Bank Digital Government, Telecom & Cloud Tender Scraper","p":0.03,"l":1},{"n":"206","s":"artifacthub-opentelemetry-prometheus-leads","t":"ArtifactHub OpenTelemetry, Prometheus & Observability Leads","p":0.025,"l":0},{"n":"207","s":"openvsx-cybersecurity-sast-secret-scanner-leads","t":"OpenVSX Cybersecurity, SAST & Secret Scanner Extension Leads","p":0.022,"l":0},{"n":"208","s":"npms-authentication-oauth-passkey-iam-leads","t":"NPM Authentication, OAuth, Passkey & IAM Maintainer Scraper","p":0.025,"l":0},{"n":"209","s":"crates-io-embedded-robotics-rtos-iot-firmware-leads","t":"Crates.io Embedded Rust, Robotics, RTOS & IoT Firmware Leads","p":0.022,"l":0},{"n":"210","s":"wordpress-lms-edtech-online-course-plugin-leads","t":"WordPress LMS, EdTech & Online Course Plugin Publisher Leads","p":0.022,"l":0},{"n":"211","s":"openalex-mrna-lipid-nanoparticle-drug-delivery-leads","t":"OpenAlex mRNA, Lipid Nanoparticle & Drug Delivery Lab Scraper","p":0.025,"l":0},{"n":"212","s":"openalex-quantum-sensing-atomic-clock-leads","t":"OpenAlex Quantum Sensing, Atomic Clock & PNT Navigation Leads","p":0.025,"l":0},{"n":"213","s":"europe-pmc-infectious-disease-vaccine-virology-leads","t":"Europe PMC Infectious Disease, Vaccine & Virology Grant Leads","p":0.025,"l":0},{"n":"214","s":"crossref-nuclear-fission-smr-fusion-energy-leads","t":"Crossref Nuclear Fission SMR & Fusion Energy Research Scraper","p":0.022,"l":0},{"n":"215","s":"ror-global-academic-medical-center-teaching-leads","t":"ROR Global Academic Medical Center & Teaching Hospital Leads","p":0.025,"l":0},{"n":"216","s":"epa-title-v-air-permit-industrial-scrubber-leads","t":"EPA Title V Air Permit & Industrial Scrubber Facility Scraper","p":0.025,"l":0},{"n":"217","s":"epa-hazardous-chemical-tier2-bulk-storage-leads","t":"EPA Hazardous Chemical Tier II & Bulk Storage Facility Leads","p":0.025,"l":0},{"n":"218","s":"nhtsa-comm-semi-trailer-tanker-upfitter-oem-leads","t":"NHTSA Commercial Semi-Trailer, Tanker & Upfitter OEM Scraper","p":0.022,"l":0},{"n":"219","s":"nhtsa-powertrain-brake-suspension-recall-leads","t":"NHTSA Powertrain, Brake & Suspension Recall Supplier Scraper","p":0.025,"l":0},{"n":"220","s":"noaa-coastal-marine-port-flood-surge-leads","t":"NOAA Coastal Marine, Port & Flood Surge Mitigation Lead Scraper","p":0.022,"l":0},{"n":"221","s":"propublica-museum-cultural-institution-arts-leads","t":"ProPublica Museum, Cultural Institution & Arts Endowment Leads","p":0.025,"l":0},{"n":"222","s":"propublica-scientific-biomedical-institute-990-leads","t":"ProPublica Scientific & Biomedical Research Institute 990 Leads","p":0.025,"l":0},{"n":"223","s":"openfoodfacts-high-protein-keto-clean-label-leads","t":"OpenFoodFacts High-Protein, Keto & Functional Snack Leads","p":0.02,"l":0},{"n":"224","s":"openbrewerydb-brewpub-hospitality-multi-leads","t":"OpenBreweryDB Brewpub Hospitality & Multi-Taproom Group Leads","p":0.02,"l":0},{"n":"225","s":"fda-veterinary-companion-animal-parasiticide-leads","t":"FDA Veterinary Companion Animal & Parasiticide Pharma Leads","p":0.025,"l":0},{"n":"226","s":"nvd-ai-framework-mlops-gpu-driver-cve-security-leads","t":"NIST NVD AI Framework, MLOps & GPU Driver CVE Security Leads","p":0.025,"l":0},{"n":"227","s":"npms-headless-cms-composable-commerce-leads","t":"NPM Headless CMS, Shopify & Composable Commerce Leads","p":0.025,"l":0},{"n":"228","s":"hackernews-who-wants-to-be-hired-fractional-leads","t":"HackerNews AI Infrastructure, DevTools & Founder Intent Leads","p":0.022,"l":0},{"n":"229","s":"arbeitnow-european-data-eng-mlops-analytics-leads","t":"Arbeitnow European Data Engineering, MLOps & Analytics Leads","p":0.022,"l":0},{"n":"230","s":"peeringdb-autonomous-system-enterprise-bgp-leads","t":"PeeringDB ASN & Enterprise BGP Network Operator Leads","p":0.028,"l":0},{"n":"231","s":"fda-510k-dental-implant-and-orthodontic-sponsor-leads","t":"FDA 510(k) Dental Implant & Orthodontic Sponsor Lead Scraper","p":0.03,"l":1},{"n":"232","s":"fda-pma-ophthalmic-intraocular-vision-sponsor-leads","t":"FDA PMA Ophthalmic Intraocular & Vision Class III Leads","p":0.03,"l":0},{"n":"233","s":"fda-drug-ndc-cns-neurology-psychiatric-pharma-leads","t":"FDA Drug NDC Oral Capsule & Extended-Release Pharma Leads","p":0.028,"l":0},{"n":"234","s":"clinicaltrials-metabolic-obesity-glp1-sponsor-leads","t":"ClinicalTrials Metabolic, Obesity & GLP-1 Biotech Leads","p":0.03,"l":0},{"n":"235","s":"fda-device-recall-ivd-diagnostic-reagent-leads","t":"FDA IVD Diagnostic Assay & Reagent Recall CAPA Lead Scraper","p":0.03,"l":0},{"n":"236","s":"defillama-options-derivatives-structured-vault-leads","t":"DeFiLlama Options, Derivatives & Structured Vault Leads","p":0.03,"l":0},{"n":"237","s":"gleif-tokyo-hong-kong-seoul-institutional-fund-leads","t":"GLEIF Tokyo, Hong Kong & Seoul Institutional Fund Scraper","p":0.028,"l":0},{"n":"238","s":"fdic-corporate-treasury-cash-management-bank-leads","t":"FDIC Corporate Treasury & Cash Management Bank Lead Scraper","p":0.028,"l":0},{"n":"239","s":"coingecko-solana-high-throughput-svm-ecosystem-leads","t":"CoinGecko Solana & High-Throughput SVM Ecosystem Leads","p":0.025,"l":0},{"n":"240","s":"world-bank-railway-port-sustainable-transport-leads","t":"World Bank Railway, Port & Sustainable Transport Leads","p":0.03,"l":0},{"n":"241","s":"artifacthub-service-mesh-ingress-api-gateway-leads","t":"ArtifactHub Service Mesh, Ingress & API Gateway Leads","p":0.025,"l":0},{"n":"242","s":"openvsx-python-jupyter-data-science-extension-leads","t":"OpenVSX Python, Jupyter & Data Science Extension Leads","p":0.022,"l":0},{"n":"243","s":"npms-fintech-stripe-billing-payment-maintainer-leads","t":"NPM Fintech, Stripe Billing & Payment SDK Maintainer Leads","p":0.025,"l":0},{"n":"244","s":"crates-io-game-engine-wgpu-3d-graphics-crate-leads","t":"Crates.io Game Engine, WebGPU (wgpu) & 3D Graphics Leads","p":0.022,"l":0},{"n":"245","s":"wordpress-seo-analytics-and-conversion-plugin-leads","t":"WordPress SEO, Web Analytics & CRO Plugin Publisher Leads","p":0.022,"l":0},{"n":"246","s":"openalex-longevity-senolytics-epigenetic-lab-leads","t":"OpenAlex Longevity, Senolytics & Epigenetic Clock Lab Leads","p":0.025,"l":0},{"n":"247","s":"openalex-direct-air-capture-green-hydrogen-lab-leads","t":"OpenAlex Direct Air Capture (DAC) & Green Hydrogen Lab Leads","p":0.025,"l":0},{"n":"248","s":"europe-pmc-stem-cell-and-regenerative-medicine-leads","t":"Europe PMC Stem Cell, Organoid & Regenerative Medicine Leads","p":0.025,"l":0},{"n":"249","s":"crossref-post-quantum-cryptography-zero-trust-leads","t":"Crossref Post-Quantum Cryptography (PQC) & HSM Research Leads","p":0.022,"l":0},{"n":"250","s":"ror-global-scientific-medical-charity-funder-leads","t":"ROR Global Scientific Foundation & Medical Charity Funders","p":0.025,"l":0},{"n":"251","s":"epa-superfund-national-priority-and-remediation-leads","t":"EPA Superfund National Priority & Remediation Site Leads","p":0.025,"l":0},{"n":"252","s":"epa-metal-finishing-electroplating-and-foundry-leads","t":"EPA Metal Finishing, Electroplating & Foundry Facility Leads","p":0.025,"l":0},{"n":"253","s":"nhtsa-ambulance-fire-apparatus-emergency-oem-leads","t":"NHTSA Ambulance, Fire Apparatus & Emergency Vehicle OEMs","p":0.022,"l":0},{"n":"254","s":"nhtsa-electrical-system-and-lighting-recall-oem-leads","t":"NHTSA Electrical System, Battery & Lighting Recall Leads","p":0.025,"l":0},{"n":"255","s":"noaa-winter-freeze-ice-storm-and-hvac-emergency-leads","t":"NOAA Winter Freeze, Ice Storm & Commercial HVAC Alert Leads","p":0.022,"l":0},{"n":"256","s":"propublica-private-prep-school-and-academy-990-leads","t":"ProPublica Private K-12 Prep School & Academy 990 Leads","p":0.025,"l":0},{"n":"257","s":"propublica-environmental-conservation-land-leads","t":"ProPublica Environmental Conservation & Land Trust 990 Leads","p":0.025,"l":0},{"n":"258","s":"openfoodfacts-gluten-free-allergen-friendly-leads","t":"OpenFoodFacts Gluten-Free & Allergen-Friendly CPG Leads","p":0.02,"l":0},{"n":"259","s":"openbrewerydb-regional-production-canning-breweries","t":"OpenBreweryDB Regional Production & Canning Brewery Leads","p":0.02,"l":0},{"n":"260","s":"fda-veterinary-equine-and-orthopedic-pharma-leads","t":"FDA Veterinary Equine & Sport-Horse Orthopedic Pharma Leads","p":0.025,"l":0},{"n":"261","s":"nvd-linux-kernel-hypervisor-cloud-os-cve-leads","t":"NIST NVD Linux Kernel, Hypervisor & Cloud OS CVE Leads","p":0.025,"l":0},{"n":"262","s":"npms-webhook-api-gateway-rate-limiter-leads","t":"NPM Webhook, API Gateway & Rate-Limiter Maintainer Leads","p":0.025,"l":0},{"n":"263","s":"hackernews-open-source-database-and-cloud-infra-leads","t":"HackerNews Open-Source Database & Cloud Infra Founder Leads","p":0.022,"l":0},{"n":"264","s":"arbeitnow-european-cloud-architect-sre-hiring-leads","t":"Arbeitnow European Cloud Architect, Platform & SRE Leads","p":0.022,"l":0},{"n":"265","s":"peeringdb-european-apac-ixp-peering-lan-leads","t":"PeeringDB European & APAC IXP Peering LAN Operator Leads","p":0.028,"l":0},{"n":"266","s":"fda-510k-gastroenterology-urology-device-leads","t":"FDA 510(k) Gastroenterology & Urology Device Sponsor Leads","p":0.03,"l":0},{"n":"267","s":"fda-pma-orthopedic-spine-joint-implant-sponsor-leads","t":"FDA PMA Orthopedic Spine & Joint Class III Sponsor Leads","p":0.03,"l":0},{"n":"268","s":"fda-drug-ndc-oral-tablet-and-solid-dose-pharma-leads","t":"FDA Drug NDC Oral Tablet & Solid-Dose Pharma Labeler Leads","p":0.028,"l":0},{"n":"269","s":"clinicaltrials-dermatology-psoriasis-and-eczema-leads","t":"ClinicalTrials Dermatology, Psoriasis & Eczema Biotech Leads","p":0.03,"l":0},{"n":"270","s":"fda-device-enforcement-cardiac-catheter-stent-leads","t":"FDA Cardiac Catheter, Stent & Vascular Recall CAPA Leads","p":0.03,"l":0},{"n":"271","s":"defillama-lending-money-market-credit-protocol-leads","t":"DeFiLlama Lending, Money Market & On-Chain Credit Leads","p":0.03,"l":0},{"n":"272","s":"gleif-amsterdam-rotterdam-dutch-institutional-leads","t":"GLEIF Amsterdam, Rotterdam & Dutch Institutional Fund Leads","p":0.028,"l":0},{"n":"273","s":"fdic-florida-commercial-and-private-wealth-bank-leads","t":"FDIC Florida Commercial & Private Wealth Bank Lead Scraper","p":0.028,"l":1},{"n":"274","s":"coingecko-layer2-rollup-zk-scaling-ecosystem-leads","t":"CoinGecko Layer-2 Rollup & ZK Scaling Ecosystem Leads","p":0.025,"l":0},{"n":"275","s":"world-bank-water-utility-desalination-leads","t":"World Bank Water Utility, Desalination & Irrigation Leads","p":0.03,"l":0},{"n":"276","s":"artifacthub-gitops-argocd-flux-and-cd-pipeline-leads","t":"ArtifactHub GitOps, ArgoCD, Flux & Continuous Delivery Leads","p":0.025,"l":0},{"n":"277","s":"openvsx-rust-cargo-systems-programming-leads","t":"OpenVSX Rust, Cargo & Systems Programming Extension Leads","p":0.022,"l":0},{"n":"278","s":"npms-drizzle-typeorm-and-sql-orm-maintainer-leads","t":"NPM Drizzle, TypeORM & SQL Query Builder Maintainer Leads","p":0.025,"l":0},{"n":"279","s":"crates-io-tokio-axum-async-microservice-crate-leads","t":"Crates.io Tokio, Axum & Async Rust Microservice Crate Leads","p":0.022,"l":0},{"n":"280","s":"wordpress-cybersecurity-waf-and-malware-scanner-leads","t":"WordPress Cybersecurity, WAF & Malware Scanner Plugin Leads","p":0.022,"l":0},{"n":"281","s":"openalex-perovskite-solar-photovoltaic-cell-leads","t":"OpenAlex Perovskite Solar & Tandem Photovoltaic Lab Leads","p":0.025,"l":0},{"n":"282","s":"openalex-spatial-transcriptomics-single-cell-leads","t":"OpenAlex Spatial Transcriptomics & Single-Cell Omics Leads","p":0.025,"l":0},{"n":"283","s":"europe-pmc-alzheimer-parkinson-leads","t":"Europe PMC Alzheimer, Parkinson & Neurodegeneration Leads","p":0.025,"l":0},{"n":"284","s":"crossref-6g-terahertz-mimo-rf-wireless-leads","t":"Crossref 6G Terahertz, Massive MIMO & RF Wireless Leads","p":0.022,"l":0},{"n":"285","s":"ror-european-national-science-tech-center-leads","t":"ROR Global Technology Center & Applied Engineering Leads","p":0.025,"l":0},{"n":"286","s":"epa-california-regulated-industrial-plant-leads","t":"EPA California Regulated Industrial & Air/Water Plant Leads","p":0.025,"l":0},{"n":"287","s":"epa-ohio-chemical-polymer-and-industrial-plant-leads","t":"EPA Ohio Chemical, Polymer & Heavy Manufacturing Leads","p":0.025,"l":0},{"n":"288","s":"nhtsa-trailer-chassis-and-cargo-body-oem-leads","t":"NHTSA Commercial Trailer, Chassis & Cargo Body OEM Leads","p":0.022,"l":0},{"n":"289","s":"nhtsa-chevrolet-and-gm-platform-recall-supplier-leads","t":"NHTSA Truck & SUV Platform Safety Recall Remediation Leads","p":0.025,"l":1},{"n":"290","s":"noaa-flood-hydrology-stormwater-pump-emergency-leads","t":"NOAA Flood, Flash Flood & Stormwater Pump Emergency Leads","p":0.022,"l":0},{"n":"291","s":"propublica-community-health-clinic-and-fqhc-990-leads","t":"ProPublica Community Health Center & FQHC Clinic 990 Leads","p":0.025,"l":0},{"n":"292","s":"propublica-affordable-housing-and-cdc-990-leads","t":"ProPublica Affordable Housing & Community Development Leads","p":0.025,"l":0},{"n":"293","s":"openfoodfacts-dairy-free-oat-plant-milk-leads","t":"OpenFoodFacts Dairy-Free, Oat & Plant-Milk Beverage Leads","p":0.02,"l":0},{"n":"294","s":"openbrewerydb-california-craft-taproom-brewery-leads","t":"OpenBreweryDB California Craft & Production Brewery Leads","p":0.02,"l":0},{"n":"295","s":"fda-food-recall-undeclared-allergen-and-label-leads","t":"FDA Food Recall Undeclared Allergen & Labeling CAPA Leads","p":0.025,"l":0},{"n":"296","s":"nvd-database-postgresql-redis-storage-cve-leads","t":"NIST NVD Database, PostgreSQL, Redis & Storage CVE Leads","p":0.025,"l":0},{"n":"297","s":"npms-bullmq-redis-queue-and-worker-maintainer-leads","t":"NPM BullMQ, Redis Queue & Workflow Engine Maintainer Leads","p":0.025,"l":0},{"n":"298","s":"hackernews-developer-tools-cli-and-sdk-founder-leads","t":"HackerNews Developer Tools, CLI & SDK Founder Launch Leads","p":0.022,"l":0},{"n":"299","s":"arbeitnow-european-golang-rust-backend-hiring-leads","t":"Arbeitnow European Golang, Rust & Backend Employer Leads","p":0.022,"l":0},{"n":"300","s":"peeringdb-frankfurt-german-carrier-datacenter-leads","t":"PeeringDB Frankfurt & German Carrier-Neutral Data Centers","p":0.028,"l":0},{"n":"301","s":"fda-510k-anesthesiology-and-respiratory-sponsor-leads","t":"FDA 510(k) Anesthesiology & Respiratory Device Leads","p":0.03,"l":0},{"n":"302","s":"fda-pma-plastic-reconstructive-and-surgical-leads","t":"FDA PMA General & Plastic Surgery Class III Sponsor Leads","p":0.03,"l":0},{"n":"303","s":"fda-drug-ndc-topical-cream-and-ointment-pharma-leads","t":"FDA Drug NDC Topical Cream, Gel & Ointment Pharma Leads","p":0.028,"l":0},{"n":"304","s":"clinicaltrials-ophthalmology-retinal-macular-leads","t":"ClinicalTrials Ophthalmology, Retinal & Macular Leads","p":0.03,"l":0},{"n":"305","s":"fda-device-recall-infusion-pump-and-iv-delivery-leads","t":"FDA Infusion Pump, Syringe Pump & IV Set Recall Leads","p":0.03,"l":0},{"n":"306","s":"defillama-cross-chain-bridge-interoperability-leads","t":"DeFiLlama Cross-Chain Bridge & Interoperability Leads","p":0.03,"l":0},{"n":"307","s":"gleif-london-and-uk-institutional-capital-fund-leads","t":"GLEIF London & UK Institutional Asset Manager Leads","p":0.028,"l":0},{"n":"308","s":"fdic-illinois-chicago-commercial-lender-bank-leads","t":"FDIC Illinois & Chicago Commercial Lender Bank Leads","p":0.028,"l":0},{"n":"309","s":"coingecko-arbitrum-and-optimism-l2-ecosystem-leads","t":"CoinGecko Arbitrum & Optimism Superchain Ecosystem Leads","p":0.025,"l":0},{"n":"310","s":"world-bank-agritech-irrigation-food-security-leads","t":"World Bank Agriculture, Cold-Chain & Food Security Leads","p":0.03,"l":0},{"n":"311","s":"artifacthub-postgres-kafka-database-operator-leads","t":"ArtifactHub Postgres, Kafka & Stateful K8s Operator Leads","p":0.025,"l":0},{"n":"312","s":"openvsx-golang-microservice-debugger-extension-leads","t":"OpenVSX Golang, gRPC & Cloud Microservice Extension Leads","p":0.022,"l":0},{"n":"313","s":"npms-playwright-vitest-e2e-testing-maintainer-leads","t":"NPM Playwright, Vitest & E2E Testing Maintainer Leads","p":0.025,"l":0},{"n":"314","s":"crates-io-apache-arrow-polars-and-parquet-crate-leads","t":"Crates.io Apache Arrow, Polars, Parquet & Data Crate Leads","p":0.022,"l":0},{"n":"315","s":"wordpress-membership-subscription-and-paywall-leads","t":"WordPress Membership, Subscription & Paywall Plugin Leads","p":0.022,"l":0},{"n":"316","s":"openalex-neuromorphic-chip-spiking-neural-lab-leads","t":"OpenAlex Neuromorphic Chip & Edge AI Hardware Lab Leads","p":0.025,"l":0},{"n":"317","s":"openalex-de-novo-protein-design-and-folding-lab-leads","t":"OpenAlex De Novo Protein Design & Generative Bio Leads","p":0.025,"l":0},{"n":"318","s":"europe-pmc-pancreatic-and-gi-oncology-grant-leads","t":"Europe PMC Pancreatic, Colorectal & GI Oncology Leads","p":0.025,"l":0},{"n":"319","s":"crossref-gan-and-sic-power-electronics-research-leads","t":"Crossref GaN & SiC Wide-Bandgap Power Electronics Leads","p":0.022,"l":0},{"n":"320","s":"ror-german-applied-research-and-max-planck-lab-leads","t":"ROR German Max Planck, Fraunhofer & Helmholtz Lab Leads","p":0.025,"l":0},{"n":"321","s":"epa-pennsylvania-industrial-and-refining-plant-leads","t":"EPA Pennsylvania Industrial, Energy & Steel Plant Leads","p":0.025,"l":0},{"n":"322","s":"epa-michigan-automotive-and-chemical-facility-leads","t":"EPA Michigan Automotive, Coating & Chemical Plant Leads","p":0.025,"l":0},{"n":"323","s":"nhtsa-motorcycle-powersports-atv-manufacturer-leads","t":"NHTSA Motorcycle, Powersports & Electric Two-Wheeler OEMs","p":0.022,"l":0},{"n":"324","s":"nhtsa-toyota-hybrid-platform-recall-supplier-leads","t":"NHTSA Passenger & Hybrid Platform Safety Recall Leads","p":0.025,"l":0},{"n":"325","s":"noaa-high-wind-hail-commercial-glazing-alert-leads","t":"NOAA High Wind, Severe Storm & Commercial Exterior Leads","p":0.022,"l":0},{"n":"326","s":"propublica-mental-health-and-behavioral-clinic-leads","t":"ProPublica Mental Health & Behavioral Clinic 990 Leads","p":0.025,"l":0},{"n":"327","s":"propublica-youth-sports-and-athletic-foundation-leads","t":"ProPublica Youth Sports, Club & Athletic Foundation Leads","p":0.025,"l":0},{"n":"328","s":"openfoodfacts-probiotic-fermented-yogurt-cpg-leads","t":"OpenFoodFacts Probiotic, Yogurt & Gut-Health CPG Leads","p":0.02,"l":0},{"n":"329","s":"openbrewerydb-colorado-craft-and-packaging-breweries","t":"OpenBreweryDB Colorado Craft & Production Brewery Leads","p":0.02,"l":0},{"n":"330","s":"fda-food-recall-listeria-salmonella-sanitation-leads","t":"FDA Food Recall Listeria & Salmonella Sanitation Leads","p":0.025,"l":0},{"n":"331","s":"nvd-ecommerce-cms-and-web-plugin-cve-security-leads","t":"NIST NVD E-Commerce, CMS & Web Application CVE Leads","p":0.025,"l":0},{"n":"332","s":"npms-fastify-hono-and-edge-framework-maintainer-leads","t":"NPM Fastify, Hono & Edge API Framework Maintainer Leads","p":0.025,"l":0},{"n":"333","s":"hackernews-ai-agent-and-workflow-automation-founders","t":"HackerNews AI Agent & Workflow Automation Founder Leads","p":0.022,"l":0},{"n":"334","s":"arbeitnow-european-react-typescript-frontend-leads","t":"Arbeitnow European React, TypeScript & Frontend Leads","p":0.022,"l":0},{"n":"335","s":"peeringdb-london-uk-carrier-datacenter-leads","t":"PeeringDB London & UK Carrier-Neutral Data Center Leads","p":0.028,"l":0},{"n":"336","s":"fda-510k-ent-otolaryngology-and-hearing-sponsor-leads","t":"FDA 510(k) ENT, Otolaryngology & Hearing Device Leads","p":0.03,"l":0},{"n":"337","s":"fda-pma-clinical-chemistry-and-companion-dx-leads","t":"FDA PMA Clinical Chemistry & Companion Diagnostic Leads","p":0.03,"l":0},{"n":"338","s":"fda-drug-ndc-oral-solution-and-liquid-pharma-leads","t":"FDA Drug NDC Oral Solution, Liquid & Syrup Pharma Leads","p":0.028,"l":0},{"n":"339","s":"clinicaltrials-rheumatology-arthritis-and-lupus-leads","t":"ClinicalTrials Rheumatology, Arthritis & Lupus Leads","p":0.03,"l":0},{"n":"340","s":"fda-device-recall-surgical-laser-and-optical-leads","t":"FDA Surgical Laser, Aesthetic & Optical Recall Leads","p":0.03,"l":0},{"n":"341","s":"defillama-yield-aggregator-and-automated-vault-leads","t":"DeFiLlama Yield Aggregator & Automated Strategy Vaults","p":0.03,"l":0},{"n":"342","s":"gleif-dublin-and-irish-ucits-fund-and-spv-lei-leads","t":"GLEIF Dublin & Irish UCITS Fund, ETF & SPV LEI Leads","p":0.028,"l":0},{"n":"343","s":"fdic-georgia-and-atlanta-commercial-lender-bank-leads","t":"FDIC Georgia & Atlanta Commercial & Fintech Bank Leads","p":0.028,"l":0},{"n":"344","s":"coingecko-base-ecosystem-and-consumer-onchain-leads","t":"CoinGecko Base Ecosystem & Consumer On-Chain App Leads","p":0.025,"l":0},{"n":"345","s":"world-bank-smart-city-urban-transit-and-housing-leads","t":"World Bank Smart City, Urban Transit & Municipal Leads","p":0.03,"l":0},{"n":"346","s":"artifacthub-cilium-ebpf-and-cni-network-package-leads","t":"ArtifactHub Cilium, eBPF & Kubernetes CNI Network Leads","p":0.025,"l":0},{"n":"347","s":"openvsx-tailwind-css-and-ui-design-extension-leads","t":"OpenVSX Tailwind CSS, Shadcn & UI Design Extension Leads","p":0.022,"l":0},{"n":"348","s":"npms-graphql-apollo-and-federation-maintainer-leads","t":"NPM GraphQL, Apollo Federation & Pothos Maintainer Leads","p":0.025,"l":0},{"n":"349","s":"crates-io-esp32-arm-cortex-and-embedded-hal-leads","t":"Crates.io ESP32, ARM Cortex-M & Embedded-HAL Crate Leads","p":0.022,"l":0},{"n":"350","s":"wordpress-appointment-booking-and-hospitality-leads","t":"WordPress Appointment Booking, Hotel & Salon Plugin Leads","p":0.022,"l":0},{"n":"351","s":"openalex-brain-computer-interface-neural-lab-leads","t":"OpenAlex Brain-Computer Interface (BCI) & Neural Leads","p":0.025,"l":0},{"n":"352","s":"openalex-small-modular-reactor-and-nuclear-lab-leads","t":"OpenAlex Small Modular Reactor (SMR) & Nuclear Lab Leads","p":0.025,"l":0},{"n":"353","s":"europe-pmc-breast-gynecologic-oncology-grant-leads","t":"Europe PMC Triple-Negative Breast & Gyn Oncology Leads","p":0.025,"l":0},{"n":"354","s":"crossref-additive-manufacturing-and-metal-3d-leads","t":"Crossref Metal Additive Manufacturing & DMLS 3D Leads","p":0.022,"l":0},{"n":"355","s":"ror-canadian-university-and-medical-research-leads","t":"ROR Canadian University, Hospital & AI Institute Leads","p":0.025,"l":0},{"n":"356","s":"epa-new-jersey-chemical-pharma-and-refining-leads","t":"EPA New Jersey Chemical, Pharma & Port Facility Leads","p":0.025,"l":0},{"n":"357","s":"epa-illinois-industrial-chemical-and-food-plant-leads","t":"EPA Illinois Industrial, Ag-Processing & Chemical Leads","p":0.025,"l":0},{"n":"358","s":"nhtsa-transit-bus-motorcoach-and-shuttle-oem-leads","t":"NHTSA Transit Bus, School Bus & Electric Shuttle OEMs","p":0.022,"l":0},{"n":"359","s":"nhtsa-honda-and-acura-platform-recall-supplier-leads","t":"NHTSA Steering, Fuel Pump & Airbag Safety Recall Leads","p":0.025,"l":0},{"n":"360","s":"noaa-marine-gale-port-and-coastal-logistics-leads","t":"NOAA Marine Gale, Port Surge & Maritime Logistics Leads","p":0.022,"l":0},{"n":"361","s":"propublica-performing-arts-theater-and-symphony-leads","t":"ProPublica Performing Arts, Symphony & Theater 990 Leads","p":0.025,"l":0},{"n":"362","s":"propublica-food-bank-and-cold-chain-relief-990-leads","t":"ProPublica Regional Food Bank & Cold-Chain Distribution","p":0.025,"l":0},{"n":"363","s":"openfoodfacts-specialty-coffee-cold-brew-cpg-leads","t":"OpenFoodFacts Specialty Coffee, Espresso & Cold Brew CPG","p":0.02,"l":0},{"n":"364","s":"openbrewerydb-texas-craft-and-production-breweries","t":"OpenBreweryDB Texas Craft & Regional Production Breweries","p":0.02,"l":0},{"n":"365","s":"fda-food-recall-foreign-object-and-xray-vision-leads","t":"FDA Food Recall Foreign Object & X-Ray Inspection Leads","p":0.025,"l":0},{"n":"366","s":"nvd-firewall-vpn-and-network-appliance-cve-leads","t":"NIST NVD Firewall, VPN & Edge Network Appliance CVE Leads","p":0.025,"l":0},{"n":"367","s":"npms-zod-schema-validation-openapi-maintainer-leads","t":"NPM TypeScript Schema Validation, Zod & OpenAPI Leads","p":0.025,"l":0},{"n":"368","s":"hackernews-local-first-sqlite-sync-engine-founders","t":"HackerNews Local-First, SQLite & Sync-Engine Founders","p":0.022,"l":0},{"n":"369","s":"arbeitnow-european-cybersecurity-and-infosec-leads","t":"Arbeitnow European Cybersecurity, SecOps & ISO27001 Leads","p":0.022,"l":1},{"n":"370","s":"peeringdb-amsterdam-dutch-datacenter-facility-leads","t":"PeeringDB Amsterdam & Dutch Carrier Data Center Leads","p":0.028,"l":0},{"n":"371","s":"fda-510k-physical-medicine-and-rehab-device-leads","t":"FDA 510(k) Physical Medicine, Prosthetic & Rehab Leads","p":0.03,"l":0},{"n":"372","s":"fda-pma-hematology-and-coagulation-diagnostic-leads","t":"FDA PMA Hematology, Blood Typing & Coagulation Leads","p":0.03,"l":0},{"n":"373","s":"fda-drug-ndc-transdermal-patch-and-film-pharma-leads","t":"FDA Drug NDC Transdermal Patch & Dissolving Film Leads","p":0.028,"l":0},{"n":"374","s":"clinicaltrials-nephrology-renal-and-kidney-leads","t":"ClinicalTrials Nephrology, CKD & Renal Dialysis Leads","p":0.03,"l":0},{"n":"375","s":"fda-device-recall-orthopedic-implant-and-screw-leads","t":"FDA Orthopedic Implant, Pedicle Screw & Plate Recalls","p":0.03,"l":0},{"n":"376","s":"defillama-dex-amm-and-concentrated-liquidity-leads","t":"DeFiLlama DEX, AMM & Concentrated Liquidity Leads","p":0.03,"l":0},{"n":"377","s":"gleif-paris-and-french-institutional-fund-lei-leads","t":"GLEIF Paris & French Institutional Fund & Asset Leads","p":0.028,"l":0},{"n":"378","s":"fdic-massachusetts-and-boston-commercial-bank-leads","t":"FDIC Massachusetts & Boston Commercial & Biotech Banks","p":0.028,"l":0},{"n":"379","s":"coingecko-polygon-avalanche-subnet-ecosystem-leads","t":"CoinGecko Polygon CDK & AppChain Ecosystem Leads","p":0.025,"l":0},{"n":"380","s":"world-bank-education-vocational-and-edtech-leads","t":"World Bank Education, University & EdTech Tender Leads","p":0.03,"l":0},{"n":"381","s":"artifacthub-opa-falco-and-policy-as-code-k8s-leads","t":"ArtifactHub OPA, Kyverno, Falco & K8s Policy Leads","p":0.025,"l":0},{"n":"382","s":"openvsx-docker-container-and-devcontainer-leads","t":"OpenVSX Docker, Container & DevContainer Extension Leads","p":0.022,"l":0},{"n":"383","s":"npms-langchain-agent-and-ai-workflow-maintainer-leads","t":"NPM LangChain, AI Agent & Tool-Calling Maintainer Leads","p":0.025,"l":0},{"n":"384","s":"crates-io-ebpf-packet-filter-and-linux-network-leads","t":"Crates.io eBPF, Aya, XDP & Linux Packet-Filter Leads","p":0.022,"l":0},{"n":"385","s":"wordpress-form-builder-lead-capture-and-quiz-leads","t":"WordPress Form Builder, Lead Capture & Quiz Studio Leads","p":0.022,"l":0},{"n":"386","s":"openalex-autonomous-uav-drone-and-evtol-lab-leads","t":"OpenAlex Autonomous UAV Drone, Swarm & eVTOL Lab Leads","p":0.025,"l":0},{"n":"387","s":"openalex-car-t-and-adoptive-cell-therapy-lab-leads","t":"OpenAlex CAR-T, CAR-NK & Adoptive Cell Therapy Leads","p":0.025,"l":0},{"n":"388","s":"europe-pmc-antimicrobial-resistance-and-sepsis-leads","t":"Europe PMC Antimicrobial Resistance (AMR) & Sepsis Leads","p":0.025,"l":0},{"n":"389","s":"crossref-digital-twin-and-smart-factory-plc-leads","t":"Crossref Digital Twin, Industry 4.0 & Smart Factory Leads","p":0.022,"l":0},{"n":"390","s":"ror-japanese-university-and-riken-research-lab-leads","t":"ROR Japanese National Institute, RIKEN & University Leads","p":0.025,"l":0},{"n":"391","s":"epa-north-carolina-biotech-and-industrial-plant-leads","t":"EPA North Carolina Biotech, Pharma & Manufacturing Leads","p":0.025,"l":0},{"n":"392","s":"epa-indiana-steel-automotive-and-manufacturing-leads","t":"EPA Indiana Steel, RV, Orthopedic & Manufacturing Leads","p":0.025,"l":0},{"n":"393","s":"nhtsa-low-speed-vehicle-and-utility-cart-oem-leads","t":"NHTSA Low-Speed Vehicle (LSV), Golf & Campus Cart OEMs","p":0.022,"l":0},{"n":"394","s":"nhtsa-nissan-and-crossover-recall-supplier-leads","t":"NHTSA Crossover SUV, Seatbelt & Camera Recall Leads","p":0.025,"l":0},{"n":"395","s":"noaa-aviation-fog-and-interstate-freight-alert-leads","t":"NOAA Weather Advisory, Freight Corridor & Fleet Leads","p":0.022,"l":0},{"n":"396","s":"propublica-senior-living-and-eldercare-990-leads","t":"ProPublica Senior Living, CCRC & Eldercare 990 Leads","p":0.025,"l":0},{"n":"397","s":"propublica-humane-society-and-animal-shelter-leads","t":"ProPublica Humane Society & Veterinary Shelter 990 Leads","p":0.025,"l":0},{"n":"398","s":"openfoodfacts-artisan-chocolate-and-cocoa-cpg-leads","t":"OpenFoodFacts Chocolate, Confectionery & Cocoa CPG Leads","p":0.02,"l":0},{"n":"399","s":"openbrewerydb-new-york-craft-and-taproom-breweries","t":"OpenBreweryDB New York Craft & Regional Brewery Leads","p":0.02,"l":0},{"n":"400","s":"fda-food-recall-botulism-acidity-and-retort-leads","t":"FDA Food Recall Low-Acid Canning, pH & Microbiological","p":0.025,"l":0},{"n":"401","s":"nvd-active-directory-windows-and-endpoint-cve-leads","t":"NIST NVD Windows, Active Directory & Endpoint CVE Leads","p":0.025,"l":0},{"n":"402","s":"npms-astro-sveltekit-and-meta-framework-maintainers","t":"NPM Astro, SvelteKit & Jamstack Framework Maintainers","p":0.025,"l":0},{"n":"403","s":"hackernews-observability-logging-and-apm-founders","t":"HackerNews Observability, OpenTelemetry & APM Founders","p":0.022,"l":0},{"n":"404","s":"arbeitnow-european-product-manager-and-saas-leads","t":"Arbeitnow European Product Management & B2B SaaS Leads","p":0.022,"l":0},{"n":"405","s":"peeringdb-paris-and-marseille-subsea-datacenter-leads","t":"PeeringDB Paris & Marseille Subsea Data Center Leads","p":0.028,"l":0},{"n":"406","s":"fda-510k-obstetrics-gynecology-and-ivf-device-leads","t":"FDA 510(k) Obstetrics, Gynecology & IVF Device Leads","p":0.03,"l":0},{"n":"407","s":"fda-pma-microbiology-and-molecular-infectious-leads","t":"FDA PMA Microbiology & Molecular Infectious Assay Leads","p":0.03,"l":0},{"n":"408","s":"fda-drug-ndc-nasal-spray-and-inhalation-pharma-leads","t":"FDA Drug NDC Nasal Spray, Metered-Dose & Inhalation Leads","p":0.028,"l":0},{"n":"409","s":"clinicaltrials-gastroenterology-ibd-and-crohn-leads","t":"ClinicalTrials Gastroenterology, IBD & Crohn Disease Leads","p":0.03,"l":0},{"n":"410","s":"fda-device-recall-patient-monitor-and-ecg-capa-leads","t":"FDA Patient Monitor, ECG & Telemetry Recall CAPA Leads","p":0.03,"l":0},{"n":"411","s":"defillama-cdp-collateralized-debt-and-stable-leads","t":"DeFiLlama CDP, Overcollateralized Stablecoin & Mint Leads","p":0.03,"l":0},{"n":"412","s":"gleif-toronto-and-canadian-institutional-fund-leads","t":"GLEIF Toronto, Montreal & Canadian Pension Fund Leads","p":0.028,"l":0},{"n":"413","s":"fdic-north-carolina-and-charlotte-commercial-banks","t":"FDIC North Carolina & Charlotte Commercial Bank Leads","p":0.028,"l":0},{"n":"414","s":"coingecko-cosmos-ibc-and-sovereign-appchain-leads","t":"CoinGecko Cosmos IBC & Sovereign AppChain Leads","p":0.025,"l":0},{"n":"415","s":"world-bank-solar-microgrid-and-clean-energy-leads","t":"World Bank Solar PV, Microgrid & Battery Storage Leads","p":0.03,"l":0},{"n":"416","s":"artifacthub-backstage-and-developer-portal-k8s-leads","t":"ArtifactHub Backstage, IDP & Platform Engineering Leads","p":0.025,"l":0},{"n":"417","s":"openvsx-sql-postgres-and-database-client-ide-leads","t":"OpenVSX SQL, Postgres & Database Client Extension Leads","p":0.022,"l":0},{"n":"418","s":"npms-cloudflare-workers-and-serverless-edge-leads","t":"NPM Cloudflare Workers, Edge Runtime & D1 Maintainers","p":0.025,"l":1},{"n":"419","s":"crates-io-parser-compiler-and-ast-toolchain-leads","t":"Crates.io Compiler, AST Parser & Linter Toolchain Leads","p":0.022,"l":0},{"n":"420","s":"wordpress-multilingual-translation-and-i18n-leads","t":"WordPress Multilingual, AI Translation & i18n Studios","p":0.022,"l":0},{"n":"421","s":"openalex-metamaterials-and-photonic-crystal-leads","t":"OpenAlex Metamaterials, Metasurface & Flat Optics Leads","p":0.025,"l":0},{"n":"422","s":"openalex-aav-gene-therapy-and-viral-capsid-leads","t":"OpenAlex AAV Gene Therapy, Capsid & Viral Vector Leads","p":0.025,"l":0},{"n":"423","s":"europe-pmc-glioblastoma-and-neuro-oncology-leads","t":"Europe PMC Glioblastoma, Brain Tumor & Neuro-Oncology","p":0.025,"l":0},{"n":"424","s":"crossref-desalination-membrane-and-ro-water-leads","t":"Crossref Desalination Membrane, RO & Water Tech Leads","p":0.022,"l":0},{"n":"425","s":"ror-australian-university-and-csiro-research-leads","t":"ROR Australian University, CSIRO & Medical Institute Leads","p":0.025,"l":0},{"n":"426","s":"epa-wisconsin-pulp-paper-and-industrial-plant-leads","t":"EPA Wisconsin Pulp, Paper, Food & Foundry Plant Leads","p":0.025,"l":0},{"n":"427","s":"epa-louisiana-petrochemical-lng-and-refinery-leads","t":"EPA Louisiana Petrochemical, LNG & Refinery Plant Leads","p":0.025,"l":0},{"n":"428","s":"nhtsa-incomplete-cab-chassis-and-upfitter-oem-leads","t":"NHTSA Incomplete Vehicle, Cab-Chassis & Upfitter OEMs","p":0.022,"l":0},{"n":"429","s":"nhtsa-hyundai-and-ev-iccu-platform-recall-leads","t":"NHTSA EV Integrated Charging (ICCU) & Inverter Recalls","p":0.025,"l":0},{"n":"430","s":"noaa-special-weather-and-utility-staging-alert-leads","t":"NOAA Severe Warning & Electric Utility Staging Leads","p":0.022,"l":0},{"n":"431","s":"propublica-botanical-garden-zoo-and-aquarium-leads","t":"ProPublica Botanical Garden, Zoo & Aquarium 990 Leads","p":0.025,"l":0},{"n":"432","s":"propublica-public-media-broadcasting-and-news-leads","t":"ProPublica Public Media, NPR/PBS & Nonprofit News Leads","p":0.025,"l":0},{"n":"433","s":"openfoodfacts-olive-oil-avocado-and-culinary-leads","t":"OpenFoodFacts Olive Oil, Avocado Oil & Culinary CPG","p":0.02,"l":0},{"n":"434","s":"openbrewerydb-washington-and-pnw-craft-breweries","t":"OpenBreweryDB Washington & Pacific NW Brewery Leads","p":0.02,"l":0},{"n":"435","s":"fda-food-recall-heavy-metal-lead-and-spice-qa-leads","t":"FDA Food Recall Heavy Metal, Lead & Spice Testing Leads","p":0.025,"l":0},{"n":"436","s":"nvd-mobile-android-ios-and-embedded-sdk-cve-leads","t":"NIST NVD Android, iOS & Mobile Application SDK CVEs","p":0.025,"l":0},{"n":"437","s":"npms-supabase-postgres-and-baas-sdk-maintainer-leads","t":"NPM Supabase, Postgres RLS & Realtime BaaS Maintainers","p":0.025,"l":0},{"n":"438","s":"hackernews-open-source-fintech-and-billing-founders","t":"HackerNews Open-Source FinTech, Ledger & Billing Founders","p":0.022,"l":0},{"n":"439","s":"arbeitnow-european-machine-learning-and-ai-leads","t":"Arbeitnow European AI, LLM & Machine Learning Employers","p":0.022,"l":0},{"n":"440","s":"peeringdb-singapore-and-apac-subsea-datacenter-leads","t":"PeeringDB Singapore & APAC Subsea Data Center Leads","p":0.028,"l":0}];
+    const RECEIVER = '0x768Eebf7d76c7D4C2fc3BAF8b75A23449D89EFDD';
+    const RECEIVER_PAD = RECEIVER.slice(2).toLowerCase().padStart(64, '0');
+    const SUPPORT_EMAIL = 'zinjaink@gmail.com';
+    const TRANSFER_TOPIC = '0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef';
+
+    const CHAINS = {
+      base: {
+        name: 'Base',
+        chainIdHex: '0x2105',
+        chainIdDec: 8453,
+        rpc: 'https://mainnet.base.org',
+        explorer: 'https://basescan.org',
+        nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+        tokens: {
+          USDC: '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913'
+        }
+      },
+      polygon: {
+        name: 'Polygon PoS',
+        chainIdHex: '0x89',
+        chainIdDec: 137,
+        rpc: 'https://polygon-rpc.com',
+        explorer: 'https://polygonscan.com',
+        nativeCurrency: { name: 'POL', symbol: 'POL', decimals: 18 },
+        tokens: {
+          USDC: '0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359',
+          USDT: '0xc2132D05D31c914a87C6611C10748AEb04B58e8F'
+        }
+      },
+      arbitrum: {
+        name: 'Arbitrum One',
+        chainIdHex: '0xa4b1',
+        chainIdDec: 42161,
+        rpc: 'https://arb1.arbitrum.io/rpc',
+        explorer: 'https://arbiscan.io',
+        nativeCurrency: { name: 'Ether', symbol: 'ETH', decimals: 18 },
+        tokens: {
+          USDC: '0xaf88d065e77c8cC2239327C5EDb3A432268e5831',
+          USDT: '0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9'
+        }
+      }
+    };
+
+    const TIER_LABELS = {
+      dataset: '1,000 Enriched B2B Leads (CSV/Sheet)',
+      clay: 'Done-For-You Clay/n8n Setup + 500 Leads',
+      enterprise: '3,500 Enriched Leads + Weekly Delta Feed',
+      custom: 'Custom B2B Intelligence Package'
+    };
+
+    const state = {
+      actorSlug: CATALOG[0]?.s || 'b2b-company-enricher',
+      tier: 'dataset',
+      price: 149,
+      chain: 'base',
+      token: 'USDC',
+      orderId: 'ZNK-' + Date.now().toString(36).toUpperCase().slice(-6)
+    };
+
+    function init() {
+      const sel = document.getElementById('actorSelect');
+      CATALOG.forEach((a) => {
+        const opt = document.createElement('option');
+        opt.value = a.s;
+        opt.textContent = '#' + a.n + ' — ' + a.t;
+        sel.appendChild(opt);
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const qActor = params.get('actor');
+      if (qActor && CATALOG.some((a) => a.s === qActor)) {
+        state.actorSlug = qActor;
+      }
+      sel.value = state.actorSlug;
+
+      const qTier = params.get('tier');
+      if (qTier && ['dataset', 'clay', 'enterprise'].includes(qTier)) {
+        selectTierEl(document.querySelector('.tier[data-tier="' + qTier + '"]'));
+      }
+
+      const qPrice = parseFloat(params.get('price') || '');
+      const qNote = params.get('note');
+      if (qNote) document.getElementById('filterNotes').value = qNote;
+
+      if (!Number.isNaN(qPrice) && qPrice >= 10 && qPrice <= 25000) {
+        const rounded = Math.round(qPrice * 100) / 100;
+        const matchingPreset = !qTier && document.querySelector('.tier[data-price="' + rounded + '"]');
+        if (matchingPreset) {
+          selectTierEl(matchingPreset);
+        } else {
+          const customCard = document.createElement('div');
+          customCard.className = 'tier';
+          customCard.dataset.tier = qTier || 'custom';
+          customCard.dataset.price = String(rounded);
+          const customTitle = document.createElement('div');
+          customTitle.className = 'tier-title';
+          customTitle.textContent = qNote ? ('Custom Package: ' + qNote.slice(0, 70)) : 'Custom Quoted Data & Integration Package';
+          const customDesc = document.createElement('div');
+          customDesc.className = 'tier-desc';
+          customDesc.textContent = 'Direct same-day fulfillment scoped for your pipeline.';
+          const leftWrap = document.createElement('div');
+          leftWrap.appendChild(customTitle);
+          leftWrap.appendChild(customDesc);
+          const rightPrice = document.createElement('div');
+          rightPrice.className = 'tier-price';
+          rightPrice.textContent = '$' + rounded;
+          customCard.appendChild(leftWrap);
+          customCard.appendChild(rightPrice);
+          const tierList = document.getElementById('tierList');
+          tierList.prepend(customCard);
+          selectTierEl(customCard);
+        }
+      }
+
+      sel.addEventListener('change', () => {
+        state.actorSlug = sel.value;
+        refreshSummary();
+      });
+
+      document.querySelectorAll('.tier').forEach((el) => {
+        el.addEventListener('click', () => selectTierEl(el));
+      });
+
+      refreshSummary();
+    }
+
+    function selectTierEl(el) {
+      if (!el) return;
+      document.querySelectorAll('.tier').forEach((t) => t.classList.remove('active'));
+      el.classList.add('active');
+      state.tier = el.dataset.tier;
+      state.price = parseFloat(el.dataset.price);
+      refreshSummary();
+    }
+
+    function getSelectedActor() {
+      return CATALOG.find((a) => a.s === state.actorSlug) || CATALOG[0];
+    }
+
+    function refreshSummary() {
+      const a = getSelectedActor();
+      const priceFixed = state.price.toFixed(2);
+      document.getElementById('pageHeadline').textContent = a.t + ' — Same-Day Order & Setup';
+      document.getElementById('sumActor').textContent = '#' + a.n + ' ' + a.t;
+      document.getElementById('sumPkg').textContent = TIER_LABELS[state.tier] || TIER_LABELS.dataset;
+      document.getElementById('sumOrderId').textContent = state.orderId;
+      document.getElementById('sumPrice').textContent = '$' + priceFixed + ' USD';
+      document.getElementById('walletPayBtn').textContent =
+        'Pay $' + priceFixed + ' ' + state.token + ' on ' + CHAINS[state.chain].name + ' (1-Click Wallet)';
+      document.getElementById('ppBtn').textContent =
+        'Pay $' + priceFixed + ' USD with PayPal / Debit & Credit Card ↗';
+      document.getElementById('actorPageLink').href = a.l ? ('./actors/' + a.s + '.html') : './index.html';
+      document.getElementById('selfServeLink').href = a.l
+        ? ('https://apify.com/zinjaink/' + a.s + '?utm_source=zinjaink_checkout')
+        : 'https://apify.com/zinjaink?utm_source=zinjaink_checkout';
+      const dappPath = window.location.host + window.location.pathname + '?actor=' + encodeURIComponent(a.s) + '&tier=' + encodeURIComponent(state.tier) + '&price=' + encodeURIComponent(state.price);
+      document.getElementById('mmMobileLink').href = 'https://metamask.app.link/dapp/' + dappPath;
+    }
+
+    function setPayTab(tab) {
+      document.getElementById('tabCrypto').classList.toggle('active', tab === 'crypto');
+      document.getElementById('tabPaypal').classList.toggle('active', tab === 'paypal');
+      document.getElementById('cryptoPane').style.display = tab === 'crypto' ? '' : 'none';
+      document.getElementById('paypalPane').style.display = tab === 'paypal' ? '' : 'none';
+    }
+
+    function setChain(chainKey) {
+      state.chain = chainKey;
+      document.querySelectorAll('.chain-btn').forEach((b) => b.classList.toggle('active', b.dataset.chain === chainKey));
+      const hasUsdt = Boolean(CHAINS[chainKey].tokens.USDT);
+      document.getElementById('usdtBtn').style.display = hasUsdt ? '' : 'none';
+      if (!hasUsdt && state.token === 'USDT') state.token = 'USDC';
+      document.querySelectorAll('.tok-btn').forEach((b) => b.classList.toggle('active', b.dataset.token === state.token));
+      refreshSummary();
+    }
+
+    function setToken(tok) {
+      if (!CHAINS[state.chain].tokens[tok]) return;
+      state.token = tok;
+      document.querySelectorAll('.tok-btn').forEach((b) => b.classList.toggle('active', b.dataset.token === tok));
+      refreshSummary();
+    }
+
+    function copyAddr(btn) {
+      navigator.clipboard.writeText(RECEIVER);
+      btn.textContent = 'Copied!';
+      setTimeout(() => (btn.textContent = 'Copy Address'), 1800);
+    }
+
+    function validateBuyerEmail() {
+      const emailEl = document.getElementById('buyerEmail');
+      const email = emailEl.value.trim();
+      if (!email || !email.includes('@')) {
+        emailEl.focus();
+        alert('Please enter your Delivery Email in Step 2 first so we know where to send your dataset / setup link.');
+        return null;
+      }
+      return email;
+    }
+
+    function buildOrderSummaryText(txHash, explorerUrl, railLabel) {
+      const a = getSelectedActor();
+      const email = document.getElementById('buyerEmail').value.trim();
+      const handle = document.getElementById('buyerHandle').value.trim() || 'N/A';
+      const notes = document.getElementById('filterNotes').value.trim() || 'Standard niche extraction';
+      return [
+        'ZinjaInk Priority Order: ' + state.orderId,
+        'Pipeline: #' + a.n + ' ' + a.t + ' (' + a.s + ')',
+        'Package: ' + (TIER_LABELS[state.tier] || state.tier) + ' ($' + state.price.toFixed(2) + ' USD)',
+        'Payment Rail: ' + railLabel,
+        txHash ? 'Verified Tx: ' + explorerUrl : '',
+        'Delivery Email: ' + email,
+        'Telegram/Slack/X: ' + handle,
+        'Target Filters: ' + notes
+      ].filter(Boolean).join('\n');
+    }
+
+    async function notifyBackendSilent(payload) {
+      try {
+        await fetch('https://formsubmit.co/ajax/' + SUPPORT_EMAIL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({ _subject: 'ZinjaInk Paid Order ' + state.orderId + ' ($' + state.price + ')', ...payload })
+        });
+      } catch (_) {}
+    }
+
+    function renderSuccessBox(elId, txHash, chainCfg, verifiedAmountStr) {
+      const box = document.getElementById(elId);
+      const explorerUrl = chainCfg.explorer + '/tx/' + txHash;
+      const summary = buildOrderSummaryText(txHash, explorerUrl, state.token + ' on ' + chainCfg.name);
+      const subject = encodeURIComponent('ZinjaInk Paid Order ' + state.orderId + ' — ' + state.actorSlug);
+      const body = encodeURIComponent(summary);
+      const gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(SUPPORT_EMAIL) + '&su=' + subject + '&body=' + body;
+      const mailtoUrl = 'mailto:' + SUPPORT_EMAIL + '?subject=' + subject + '&body=' + body;
+
+      notifyBackendSilent({
+        order_id: state.orderId,
+        actor: state.actorSlug,
+        package: TIER_LABELS[state.tier],
+        amount_verified: verifiedAmountStr,
+        network: chainCfg.name,
+        tx_url: explorerUrl,
+        buyer_email: document.getElementById('buyerEmail').value.trim(),
+        buyer_handle: document.getElementById('buyerHandle').value.trim(),
+        filters: document.getElementById('filterNotes').value.trim()
+      });
+
+      box.className = 'status-box ok';
+      box.innerHTML =
+        '<strong>✓ Verified On-Chain (' + verifiedAmountStr + ' on ' + chainCfg.name + ')!</strong><br/>' +
+        'Tx: <a href="' + explorerUrl + '" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">' + txHash.slice(0, 14) + '...' + txHash.slice(-8) + ' ↗</a><br/>' +
+        '<span style="font-size:12px">Click below to lock in your filter specs directly to our fulfillment inbox for immediate turnaround:</span>' +
+        '<div class="receipt-actions">' +
+          '<a class="mini-btn" style="background:var(--ok);color:#06130d;border-color:var(--ok);text-decoration:none;font-weight:700" href="' + mailtoUrl + '">1-Click Send Order Receipt ✉</a>' +
+          '<a class="mini-btn" style="text-decoration:none" href="' + gmailUrl + '" target="_blank" rel="noopener">Send via Gmail Web ↗</a>' +
+          '<button type="button" class="mini-btn" id="copyReceiptBtn">Copy Receipt</button>' +
+        '</div>';
+      const copyBtn = document.getElementById('copyReceiptBtn');
+      if (copyBtn) {
+        copyBtn.onclick = () => {
+          navigator.clipboard.writeText(summary);
+          copyBtn.textContent = 'Copied Receipt!';
+        };
+      }
+    }
+
+    async function rpcCall(rpcUrl, method, params) {
+      const res = await fetch(rpcUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params })
+      });
+      const json = await res.json();
+      if (json.error) throw new Error(json.error.message || 'RPC error');
+      return json.result;
+    }
+
+    async function waitForAndVerifyTx(txHash, chainKey) {
+      const box = document.getElementById('cryptoStatus');
+      const chainCfg = CHAINS[chainKey];
+      box.className = 'status-box info';
+      box.innerHTML = 'Verifying transaction <code>' + txHash.slice(0, 12) + '...</code> on ' + chainCfg.name + ' (usually 2–5 seconds)...';
+
+      const validTokenContracts = Object.entries(chainCfg.tokens).map(([sym, addr]) => [sym, addr.toLowerCase()]);
+      for (let i = 0; i < 24; i++) {
+        try {
+          const receipt = await rpcCall(chainCfg.rpc, 'eth_getTransactionReceipt', [txHash]);
+          if (receipt) {
+            if (receipt.status !== '0x1') {
+              box.className = 'status-box err';
+              box.textContent = 'Transaction reverted on-chain. Please check your token balance and try again.';
+              return;
+            }
+            let matchedAmount = 0n;
+            let matchedSym = state.token;
+            for (const log of receipt.logs || []) {
+              const logAddr = (log.address || '').toLowerCase();
+              const tokMatch = validTokenContracts.find(([, addr]) => addr === logAddr);
+              if (
+                tokMatch &&
+                log.topics &&
+                log.topics[0] &&
+                log.topics[0].toLowerCase() === TRANSFER_TOPIC &&
+                log.topics[2] &&
+                log.topics[2].toLowerCase().endsWith(RECEIVER.slice(2).toLowerCase())
+              ) {
+                matchedSym = tokMatch[0];
+                matchedAmount += BigInt(log.data);
+              }
+            }
+            if (matchedAmount > 0n) {
+              const whole = Number(matchedAmount) / 1e6;
+              const expectedUnits = BigInt(Math.round(state.price * 1e6));
+              if (matchedAmount * 100n < expectedUnits * 99n) {
+                box.className = 'status-box err';
+                box.textContent = 'Partial transfer detected: received $' + whole.toFixed(2) + ' ' + matchedSym + ', expected $' + state.price.toFixed(2) + ' ' + state.token + '.';
+                return;
+              }
+              renderSuccessBox('cryptoStatus', txHash, chainCfg, '$' + whole.toFixed(2) + ' ' + matchedSym);
+              return;
+            } else {
+              box.className = 'status-box err';
+              box.textContent = 'Transaction confirmed, but no USDC/USDT transfer to ' + RECEIVER + ' was found on ' + chainCfg.name + '. Verify the selected network.';
+              return;
+            }
+          }
+        } catch (_) {}
+        await new Promise((r) => setTimeout(r, 2500));
+      }
+      box.className = 'status-box info';
+      box.innerHTML = 'Transaction broadcasted (<code>' + txHash + '</code>). Click <strong>Verify Tx</strong> above in a few seconds once confirmed.';
+    }
+
+    async function verifyManualTx() {
+      if (!validateBuyerEmail()) return;
+      const tx = document.getElementById('manualTx').value.trim();
+      if (!/^0x[a-fA-F0-9]{64}$/.test(tx)) {
+        const box = document.getElementById('cryptoStatus');
+        box.className = 'status-box err';
+        box.textContent = 'Please paste a valid 66-character 0x... EVM transaction hash.';
+        return;
+      }
+      await waitForAndVerifyTx(tx, state.chain);
+    }
+
+    async function payWithBrowserWallet() {
+      if (!validateBuyerEmail()) return;
+      const box = document.getElementById('cryptoStatus');
+      if (!window.ethereum) {
+        box.className = 'status-box info';
+        box.innerHTML = 'No browser wallet extension detected. Copy <code>' + RECEIVER + '</code> below to send from any wallet/exchange, or click <strong>Open in MetaMask Mobile App</strong> above.';
+        return;
+      }
+
+      const btn = document.getElementById('walletPayBtn');
+      const chainCfg = CHAINS[state.chain];
+      const tokenContract = chainCfg.tokens[state.token];
+      const rawUnits = BigInt(Math.round(state.price * 1e6));
+
+      try {
+        btn.disabled = true;
+        const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
+        const sender = accounts[0];
+
+        try {
+          await window.ethereum.request({
+            method: 'wallet_switchEthereumChain',
+            params: [{ chainId: chainCfg.chainIdHex }]
+          });
+        } catch (switchErr) {
+          if (switchErr.code === 4902) {
+            await window.ethereum.request({
+              method: 'wallet_addEthereumChain',
+              params: [{
+                chainId: chainCfg.chainIdHex,
+                chainName: chainCfg.name,
+                nativeCurrency: chainCfg.nativeCurrency,
+                rpcUrls: [chainCfg.rpc],
+                blockExplorerUrls: [chainCfg.explorer]
+              }]
+            });
+          } else {
+            throw switchErr;
+          }
+        }
+
+        // Pre-flight ERC-20 balance check so user gets a friendly hint if their USDC sits on another chain
+        try {
+          const balCall = '0x70a08231' + sender.slice(2).toLowerCase().padStart(64, '0');
+          const balHex = await rpcCall(chainCfg.rpc, 'eth_call', [{ to: tokenContract, data: balCall }, 'latest']);
+          if (balHex && BigInt(balHex) < rawUnits) {
+            const have = (Number(BigInt(balHex)) / 1e6).toFixed(2);
+            box.className = 'status-box err';
+            box.textContent = 'Your connected wallet holds ' + have + ' ' + state.token + ' on ' + chainCfg.name + ' (need ' + state.price.toFixed(2) + '). Switch network above (Base / Polygon / Arbitrum) or send manually below.';
+            btn.disabled = false;
+            return;
+          }
+        } catch (_) {}
+
+        const data = '0xa9059cbb' + RECEIVER_PAD + rawUnits.toString(16).padStart(64, '0');
+        box.className = 'status-box info';
+        box.textContent = 'Confirm the $' + state.price.toFixed(2) + ' ' + state.token + ' transfer in your wallet popup...';
+
+        const txHash = await window.ethereum.request({
+          method: 'eth_sendTransaction',
+          params: [{
+            from: sender,
+            to: tokenContract,
+            value: '0x0',
+            data
+          }]
+        });
+
+        document.getElementById('manualTx').value = txHash;
+        await waitForAndVerifyTx(txHash, state.chain);
+      } catch (err) {
+        box.className = 'status-box err';
+        box.textContent = (err && err.message) ? err.message : 'Wallet transaction cancelled.';
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function handlePaypalSubmit(e) {
+      const email = validateBuyerEmail();
+      if (!email) {
+        e.preventDefault();
+        return false;
+      }
+      const a = getSelectedActor();
+      const handle = document.getElementById('buyerHandle').value.trim();
+      const notes = document.getElementById('filterNotes').value.trim();
+      const pkg = TIER_LABELS[state.tier] || TIER_LABELS.dataset;
+
+      document.getElementById('ppItemName').value =
+        'Custom B2B Data Pipeline & Enrichment Configuration Service — ' + pkg + ' [' + state.orderId + ']';
+      document.getElementById('ppItemNumber').value = state.orderId;
+      document.getElementById('ppAmount').value = state.price.toFixed(2);
+      document.getElementById('ppOs0').value = ('#' + a.n + ' ' + a.s).slice(0, 190);
+      document.getElementById('ppOs1').value = (email + (handle ? ' (' + handle + ')' : '') + (notes ? ' | ' + notes : '')).slice(0, 190);
+
+      notifyBackendSilent({
+        order_id: state.orderId,
+        rail: 'PayPal Checkout Initiated',
+        actor: state.actorSlug,
+        package: pkg,
+        amount_usd: state.price.toFixed(2),
+        buyer_email: email,
+        buyer_handle: handle,
+        filters: notes
+      });
+
+      const pBox = document.getElementById('paypalStatus');
+      pBox.className = 'status-box info';
+      pBox.innerHTML = 'PayPal checkout opened in a new tab for Order <strong>' + state.orderId + '</strong>. As soon as PayPal completes, your order specs are delivered automatically to <strong>' + SUPPORT_EMAIL + '</strong>.';
+      return true;
+    }
+
+    init();
+  </script>
+</body>
+</html>
