@@ -6,6 +6,7 @@ Open-source catalog of **440 `n8n` automation workflows (`.json`)**, **10 multi-
 
 - **Searchable Directory & Live CSV Previews:** **https://thairumwangi.github.io/zinjaink-b2b-workflows/**
 - **Same-Day Bulk Enriched Datasets & Done-For-You Clay/n8n Setup (`USDC` / `PayPal`):** **https://thairumwangi.github.io/zinjaink-b2b-workflows/checkout.html**
+- **x402 Base-USDC Autonomous Agent Gateway (`HTTP 402` Discovery):** **https://zinjaink-x402-gateway.zinjaink-x402-gateway.workers.dev/.well-known/x402**
 - **Official MCP Registry Feed:** https://registry.modelcontextprotocol.io/v0/servers?search=ThairuMwangi
 
 ## Three Native Interfaces on Every Actor

@@ -6,6 +6,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, '..');
 const SITE_URL = 'https://thairumwangi.github.io/zinjaink-b2b-workflows';
 const REPO_URL = 'https://github.com/ThairuMwangi/zinjaink-b2b-workflows';
+const X402_GATEWAY = 'https://zinjaink-x402-gateway.zinjaink-x402-gateway.workers.dev';
 const EVM_RECEIVER = '0x768Eebf7d76c7D4C2fc3BAF8b75A23449D89EFDD';
 const PAYPAL_EMAIL = 'zinjaink@gmail.com';
 
@@ -329,7 +330,7 @@ function renderActorSeoPage(a, today) {
     </section>
 
     <section>
-      <h2>3. Direct Streamable HTTP MCP (Cursor, Windsurf, Claude Code, LangChain)</h2>
+      <h2>3. Direct Streamable HTTP MCP (Cursor, Windsurf, Claude Code, LangChain &amp; x402 USDC Agents)</h2>
       <pre>{
   "mcpServers": {
     "${escapeHtml(a.slug)}": {
@@ -338,6 +339,7 @@ function renderActorSeoPage(a, today) {
     }
   }
 }</pre>
+      <p class="muted" style="margin-top:10px">No API key? Autonomous AI agents (Coinbase <code>awal</code>, OpenClaw, x402 clients) can call directly via Base USDC micropayments:<br/>REST: <code>${X402_GATEWAY}/v1/${escapeHtml(a.slug)}</code> &middot; MCP: <code>${X402_GATEWAY}/v1/${escapeHtml(a.slug)}/mcp</code></p>
     </section>
 
     <section>
@@ -1064,6 +1066,7 @@ Open-source catalog of **${MANIFEST.length} \`n8n\` automation workflows (\`.jso
 
 - **Searchable Directory & Live CSV Previews:** **${SITE_URL}/**
 - **Same-Day Bulk Enriched Datasets & Done-For-You Clay/n8n Setup (\`USDC\` / \`PayPal\`):** **${SITE_URL}/checkout.html**
+- **x402 Base-USDC Autonomous Agent Gateway (\`HTTP 402\` Discovery):** **${X402_GATEWAY}/.well-known/x402**
 - **Official MCP Registry Feed:** https://registry.modelcontextprotocol.io/v0/servers?search=ThairuMwangi
 
 ## Three Native Interfaces on Every Actor
@@ -1118,6 +1121,7 @@ ${queuedTableRows.join('\n')}
         ``,
         `- Apify Store Profile: https://apify.com/zinjaink`,
         `- Same-Day Custom Bulk Datasets & Clay/n8n Setup (USDC / PayPal): ${SITE_URL}/checkout.html`,
+        `- x402 Base-USDC Agent Pay-Per-Call Discovery Index: ${X402_GATEWAY}/.well-known/x402`,
         `- Open-Source Workflows & CSV Samples: ${REPO_URL}`,
         `- Searchable Directory: ${SITE_URL}/`,
         `- Full LLM Tool Catalog: ${SITE_URL}/llms-full.txt`,
@@ -1125,7 +1129,7 @@ ${queuedTableRows.join('\n')}
         `## Flagship Live Actors, Sample Previews & Remote MCP Endpoints`,
         ...liveActors.slice(0, 40).map(
             (a) =>
-                `- [${a.title}](${SITE_URL}/actors/${a.slug}.html): ${a.description} | Store: https://apify.com/zinjaink/${a.slug} | MCP: \`${a.standbyBase}/mcp\``
+                `- [${a.title}](${SITE_URL}/actors/${a.slug}.html): ${a.description} | Store: https://apify.com/zinjaink/${a.slug} | MCP: \`${a.standbyBase}/mcp\` | x402 Base-USDC: \`${X402_GATEWAY}/v1/${a.slug}\``
         ),
     ].join('\n');
     fs.writeFileSync(path.join(REPO_ROOT, 'llms.txt'), llmsTxt, 'utf8');
@@ -1135,7 +1139,7 @@ ${queuedTableRows.join('\n')}
         ``,
         ...liveActors.map(
             (a) =>
-                `## #${a.num} ${a.title}\n- Preview & Docs: ${SITE_URL}/actors/${a.slug}.html\n- Store URL: https://apify.com/zinjaink/${a.slug}\n- REST Webhook: ${a.standbyBase}/\n- Streamable HTTP MCP: ${a.standbyBase}/mcp\n- Price: $${a.price.toFixed(3)} per lead\n- n8n Workflow: ${SITE_URL}/${a.n8n}\n- Verified Sample CSV: ${SITE_URL}/${a.csv}\n- Summary: ${a.description}\n`
+                `## #${a.num} ${a.title}\n- Preview & Docs: ${SITE_URL}/actors/${a.slug}.html\n- Store URL: https://apify.com/zinjaink/${a.slug}\n- REST Webhook: ${a.standbyBase}/\n- Streamable HTTP MCP: ${a.standbyBase}/mcp\n- x402 Base-USDC REST: ${X402_GATEWAY}/v1/${a.slug}\n- x402 Base-USDC MCP: ${X402_GATEWAY}/v1/${a.slug}/mcp\n- Same-Day Bulk Checkout: ${SITE_URL}/checkout.html?actor=${a.slug}\n- Price: $${a.price.toFixed(3)} per lead\n- n8n Workflow: ${SITE_URL}/${a.n8n}\n- Verified Sample CSV: ${SITE_URL}/${a.csv}\n- Summary: ${a.description}\n`
         ),
     ].join('\n');
     fs.writeFileSync(path.join(REPO_ROOT, 'llms-full.txt'), llmsFullTxt, 'utf8');
@@ -1227,6 +1231,7 @@ ${queuedTableRows.join('\n')}
         <a class="btn instant" href="./checkout.html">\u26a1 Instant 1,000-Lead Export &amp; Clay Setup ($149 \u00b7 USDC / PayPal)</a>
         <a class="btn" href="${REPO_URL}/tree/main/creator-hub-submissions" target="_blank" rel="noopener">10 Multi-Stage Google Sheets Pipelines</a>
         <a class="btn" href="./llms.txt">llms.txt (AI Index)</a>
+        <a class="btn" href="${X402_GATEWAY}/.well-known/x402" target="_blank" rel="noopener">x402 Base-USDC API</a>
         <a class="btn" href="./sitemap.xml">Sitemap (${sitemapUrls.length} Pages)</a>
       </div>
     </header>
