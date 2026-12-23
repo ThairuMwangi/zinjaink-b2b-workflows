@@ -151,9 +151,26 @@ function renderActorSeoPage(a, today) {
     const csvFullPath = path.join(REPO_ROOT, a.csv);
     const preview = parseCsvPreview(csvFullPath, 5, 6);
     const pageUrl = `${SITE_URL}/actors/${a.slug}.html`;
-    const storeUrl = `https://apify.com/zinjaink/${a.slug}`;
+    const storeUrl = `https://apify.com/zinjaink/${a.slug}?utm_source=zinjaink_hub&utm_medium=seo_page&utm_campaign=${a.slug}`;
+    const oauthMcpUrl = `https://mcp.apify.com?actors=zinjaink/${a.slug}`;
+    const duetPrompt = `Every Monday at 8:00 AM, run zinjaink/${a.slug} to extract the newest verified B2B buying-trigger leads, highlight top decision-maker contacts, and draft a prioritized outbound target table.`;
     const mcpUrl = `${a.standbyBase}/mcp`;
     const restUrl = `${a.standbyBase}/`;
+
+    const faqItems = [
+        {
+            q: `Can I test ${a.title} for free without a monthly subscription?`,
+            a: `Yes. Every Apify account includes $5.00/month in free platform credit (covering roughly ${Math.floor(5 / a.price)} leads/month at $${a.price.toFixed(3)}/lead) with zero monthly subscription fees.`,
+        },
+        {
+            q: `How do I schedule automated weekly reports in Claude or Claude Duet?`,
+            a: `Add ${oauthMcpUrl} under Claude Settings -> Connectors, sign in with 1-click Apify OAuth (no manual API key needed), and ask Claude Duet to run your weekly B2B buying-trigger report every Monday.`,
+        },
+        {
+            q: `Does ${a.title} work with Clay, n8n, HubSpot, and Make webhooks?`,
+            a: `Yes. In addition to bulk dataset runs, this Actor runs a warm 256MB Standby HTTP Server (${restUrl}) for sub-second single-lead CRM webhooks and a free downloadable n8n JSON workflow.`,
+        },
+    ];
 
     const jsonLd = {
         '@context': 'https://schema.org',
@@ -183,14 +200,22 @@ function renderActorSeoPage(a, today) {
                 '@type': 'SoftwareApplication',
                 name: a.title,
                 applicationCategory: 'BusinessApplication',
-                operatingSystem: 'Cloud, REST API, Model Context Protocol (MCP), n8n',
-                url: storeUrl,
+                operatingSystem: 'Cloud, REST API, Model Context Protocol (MCP), Claude Duet, n8n, Clay',
+                url: `https://apify.com/zinjaink/${a.slug}`,
                 offers: {
                     '@type': 'Offer',
                     price: a.price.toFixed(3),
                     priceCurrency: 'USD',
-                    description: `Pay-per-event: $${a.price.toFixed(3)} per extracted B2B lead record`,
+                    description: `Free $5.00/mo tier included (~${Math.floor(5 / a.price)} free leads/mo), then Pay-Per-Event $${a.price.toFixed(3)} per verified B2B lead. Zero monthly subscription.`,
                 },
+            },
+            {
+                '@type': 'FAQPage',
+                mainEntity: faqItems.map((f) => ({
+                    '@type': 'Question',
+                    name: f.q,
+                    acceptedAnswer: { '@type': 'Answer', text: f.a },
+                })),
             },
         ],
     };
@@ -225,9 +250,13 @@ function renderActorSeoPage(a, today) {
     .crumb a { color:var(--fg); text-decoration:none; }
     h1 { font-size:clamp(24px,3.6vw,36px); letter-spacing:-.02em; margin-bottom:12px; }
     .desc { color:var(--muted); font-size:16px; max-width:820px; margin-bottom:22px; }
-    .cta-row { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:32px; }
-    .btn { display:inline-block; padding:10px 16px; border:1px solid var(--line); border-radius:5px; color:var(--fg); text-decoration:none; font-size:13.5px; font-weight:600; background:#1e1e26; }
-    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .cta-row { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+    .trust-strip { display:flex; gap:16px; flex-wrap:wrap; font-size:13px; color:#27c987; font-weight:600; margin-bottom:28px; padding:10px 14px; background:rgba(39,201,135,0.08); border:1px solid rgba(39,201,135,0.25); border-radius:6px; }
+    .btn { display:inline-block; padding:11px 18px; border:1px solid var(--line); border-radius:5px; color:var(--fg); text-decoration:none; font-size:13.5px; font-weight:600; background:#1e1e26; cursor:pointer; }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; font-size:14.5px; }
+    .copy-btn { float:right; padding:4px 10px; font-size:11.5px; background:#23232d; color:#f4f2ec; border:1px solid var(--line); border-radius:4px; cursor:pointer; }
+    .faq-item { margin-bottom:14px; }
+    .faq-item h3 { font-size:15px; margin-bottom:4px; color:#fff; }
     section { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:22px; margin-bottom:20px; }
     h2 { font-size:18px; margin-bottom:12px; }
     pre { background:#09090b; border:1px solid var(--line); border-radius:5px; padding:12px; overflow-x:auto; font-size:12.5px; color:#e2e8f0; }
@@ -245,9 +274,14 @@ function renderActorSeoPage(a, today) {
     <h1>${escapeHtml(a.title)}</h1>
     <p class="desc">${escapeHtml(a.description)}</p>
     <div class="cta-row">
-      <a class="btn primary" href="${storeUrl}" target="_blank" rel="noopener">Run Live on Apify Store ($${a.price.toFixed(3)}/lead) \u2197</a>
-      <a class="btn" href="../${a.n8n}" download>Download n8n Workflow (.JSON)</a>
+      <a class="btn primary" href="${storeUrl}" target="_blank" rel="noopener">Try Free on Apify Store (~${Math.floor(5 / a.price)} Free Leads/Mo, Then $${a.price.toFixed(3)}/lead) \u2197</a>
+      <a class="btn" href="../${a.n8n}" download>Download Free n8n Workflow (.JSON)</a>
       <a class="btn" href="../${a.csv}" download>Download Verified Sample (.CSV)</a>
+    </div>
+    <div class="trust-strip">
+      <span>\u2713 $0 Monthly Subscription (Pay-Per-Event)</span>
+      <span>\u2713 $5.00/mo Free Apify Tier Included</span>
+      <span>\u2713 Sub-Second Clay/CRM Webhook + Claude Duet OAuth MCP</span>
     </div>
 
     <section>
@@ -256,12 +290,20 @@ function renderActorSeoPage(a, today) {
     </section>
 
     <section>
-      <h2>1. Real-Time Webhook (Clay, HubSpot, Make, Zapier, cURL)</h2>
+      <h2>1. 1-Click Claude.ai &amp; Claude Duet Weekly Report Connector (No API Key Needed)</h2>
+      <p class="muted" style="margin-bottom:10px">In <strong>Claude / Claude Duet \u2192 Settings \u2192 Connectors \u2192 Add Custom Connector</strong>, paste this dedicated OAuth URL and sign in with Apify:</p>
+      <pre><button class="copy-btn" onclick="navigator.clipboard.writeText('${escapeHtml(oauthMcpUrl)}');this.textContent='Copied!'">Copy URL</button>${escapeHtml(oauthMcpUrl)}</pre>
+      <p class="muted" style="margin:12px 0 8px">Then paste this recurring weekly report prompt into <strong>Claude Duet</strong>:</p>
+      <pre><button class="copy-btn" onclick="navigator.clipboard.writeText('${escapeHtml(duetPrompt)}');this.textContent='Copied!'">Copy Prompt</button>${escapeHtml(duetPrompt)}</pre>
+    </section>
+
+    <section>
+      <h2>2. Real-Time Webhook (Clay, HubSpot, Make, Zapier, cURL)</h2>
       <pre>curl "${escapeHtml(restUrl)}?token=YOUR_APIFY_TOKEN&amp;maxResults=5"</pre>
     </section>
 
     <section>
-      <h2>2. Model Context Protocol (Claude Desktop, Cursor, Windsurf, AI Agents)</h2>
+      <h2>3. Direct Streamable HTTP MCP (Cursor, Windsurf, Claude Code, LangChain)</h2>
       <pre>{
   "mcpServers": {
     "${escapeHtml(a.slug)}": {
@@ -273,8 +315,13 @@ function renderActorSeoPage(a, today) {
     </section>
 
     <section>
-      <h2>3. Automated n8n Pipeline Setup</h2>
-      <p class="muted">1. Download <a href="../${a.n8n}" style="color:#fff" download>${escapeHtml(path.basename(a.n8n))}</a> and import it into n8n.<br/>2. Create an <strong>HTTP Header Auth</strong> credential with Name <code>Authorization</code> and Value <code>Bearer YOUR_APIFY_TOKEN</code>.<br/>3. Chain directly into <a href="https://apify.com/zinjaink/b2b-company-enricher" style="color:#fff" target="_blank" rel="noopener">zinjaink/b2b-company-enricher</a> for corporate website emails, phone lines, and LinkedIn company pages.</p>
+      <h2>4. Automated n8n + Email Enrichment Pipeline Setup</h2>
+      <p class="muted">1. Download <a href="../${a.n8n}" style="color:#fff" download>${escapeHtml(path.basename(a.n8n))}</a> and import it into n8n.<br/>2. Create an <strong>HTTP Header Auth</strong> credential with Name <code>Authorization</code> and Value <code>Bearer YOUR_APIFY_TOKEN</code>.<br/>3. Chain directly into <a href="https://apify.com/zinjaink/b2b-company-enricher?utm_source=zinjaink_hub&amp;utm_medium=n8n_chain" style="color:#fff" target="_blank" rel="noopener">zinjaink/b2b-company-enricher</a> for corporate website emails, phone lines, and LinkedIn company pages.</p>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+      ${faqItems.map((f) => `<div class="faq-item"><h3>${escapeHtml(f.q)}</h3><p class="muted">${escapeHtml(f.a)}</p></div>`).join('\n      ')}
     </section>
   </div>
 </body>
@@ -419,10 +466,10 @@ ${queuedTableRows.join('\n')}
   </div>
   <h2><a href="./actors/${a.slug}.html">${escapeHtml(a.title)}</a></h2>
   <p>${escapeHtml(a.description)}</p>
-  <div class="mcp-box"><code>${escapeHtml(a.standbyBase)}/mcp</code></div>
+  <div class="mcp-box"><code>https://mcp.apify.com?actors=zinjaink/${escapeHtml(a.slug)}</code></div>
   <div class="actions">
-    <a class="btn primary" href="https://apify.com/zinjaink/${a.slug}" target="_blank" rel="noopener">Apify Store \u2197</a>
-    <a class="btn" href="./actors/${a.slug}.html">Preview Data</a>
+    <a class="btn primary" href="https://apify.com/zinjaink/${a.slug}?utm_source=zinjaink_hub&amp;utm_medium=catalog_card&amp;utm_campaign=${escapeHtml(a.slug)}" target="_blank" rel="noopener">Try Free (~${Math.floor(5 / a.price)} Leads) \u2197</a>
+    <a class="btn" href="./actors/${a.slug}.html">Live Preview + Duet</a>
     <a class="btn" href="./${a.n8n}" download>n8n JSON</a>
     <a class="btn" href="./${a.csv}" download>CSV</a>
   </div>
