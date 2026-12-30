@@ -1,6 +1,6 @@
 # ZinjaInk B2B Buying-Trigger & Regulatory Intelligence Suite (Apify + n8n + MCP)
 
-> Collection of 195 live (440 total) Pay-Per-Event Apify Actors, direct-download n8n workflows, sub-second Standby REST webhooks, and remote Streamable HTTP Model Context Protocol (MCP) servers for B2B lead generation.
+> Collection of 195 live (500 total) Pay-Per-Event Apify Actors, direct-download n8n workflows, sub-second Standby REST webhooks, and remote Streamable HTTP Model Context Protocol (MCP) servers for B2B lead generation.
 
 - Apify Store Profile: https://apify.com/zinjaink
 - Same-Day Custom Bulk Datasets & Clay/n8n Setup (USDC / PayPal): https://thairumwangi.github.io/zinjaink-b2b-workflows/checkout.html

@@ -1,0 +1,121 @@
+{
+  "name": "471 // Weekly Zanzibar & Arusha Luxury Resort & Safari Leads + Website Enricher (zinjaink/east-africa-safari-serengeti-zanzibar-resort-leads)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 471 // Weekly Zanzibar & Arusha Luxury Resort & Safari Leads + Website Enricher (zinjaink/east-africa-safari-serengeti-zanzibar-resort-leads)\n### How it works\nRuns [east-africa-safari-serengeti-zanzibar-resort-leads](https://apify.com/zinjaink/east-africa-safari-serengeti-zanzibar-resort-leads) via Apify API to extract structured B2B intelligence records.\n\n### Setup\n1. Create an **HTTP Header Auth** credential in n8n.\n2. Set **Name** to `Authorization` and **Value** to `Bearer YOUR_APIFY_TOKEN`.\n3. Select that credential in the HTTP Request node(s).",
+        "height": 240,
+        "width": 420,
+        "color": 4
+      },
+      "id": "sticky-overview-471",
+      "name": "Sticky Note - Setup & Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "name": "Monday 8AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~east-africa-safari-serengeti-zanzibar-resort-leads/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "format",
+              "value": "json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"boundingBox\":\"-6.48,39.15,-5.72,39.58\",\"keywordFilter\":\"\",\"maxResults\":25}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "name": "1. Run Zanzibar & Arusha Luxury Resort & Safari Leads",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/zinjaink~b2b-company-enricher/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "format",
+              "value": "json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"companies\": [\n    {\n      \"name\": \"{{ $json.organizationName || 'Target Account' }}\"\n    }\n  ],\n  \"findEmails\": true\n}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "name": "2. Chain to B2B Company Enricher",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        760,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Monday 8AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "1. Run Zanzibar & Arusha Luxury Resort & Safari Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "1. Run Zanzibar & Arusha Luxury Resort & Safari Leads": {
+      "main": [
+        [
+          {
+            "node": "2. Chain to B2B Company Enricher",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

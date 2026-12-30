@@ -4398,5 +4398,605 @@
     "description": "Extract Singapore (SGIX/Equinix SG hub) and Southeast Asian carrier-neutral colocation facilities from PeeringDB with direct NOC/sales emails and tropical cooling intent.",
     "n8n": "n8n/440-peeringdb-singapore-and-apac-subsea-datacenter-leads.json",
     "csv": "samples/440-peeringdb-singapore-and-apac-subsea-datacenter-leads-sample.csv"
+  },
+  {
+    "num": "441",
+    "slug": "kikuyu-kiambu-nairobi-real-estate-construction-leads",
+    "id": "xORIUPmDRZGz46pAZ",
+    "price": 0.028,
+    "title": "Kikuyu, Kiambu & Nairobi Real Estate & Construction Leads",
+    "description": "Extract verified commercial developments, hardware/steel/timber yards, property offices, and estate hubs across Kikuyu, Gitaru, Sigona, Thogoto, Ruaka, and Nairobi West.",
+    "n8n": "n8n/441-kikuyu-kiambu-nairobi-real-estate-construction-leads.json",
+    "csv": "samples/441-kikuyu-kiambu-nairobi-real-estate-construction-leads-sample.csv"
+  },
+  {
+    "num": "442",
+    "slug": "nairobi-corporate-hq-and-business-park-tenant-leads",
+    "id": "uh66uTwsb2v7QLpgr",
+    "price": 0.028,
+    "title": "Nairobi Corporate HQ & Business Park Tenant Lead Scraper",
+    "description": "Extract corporate headquarters, commercial towers, and business park enterprises across Westlands, Upper Hill, Kilimani, CBD, and Mombasa Road in Nairobi, Kenya.",
+    "n8n": "n8n/442-nairobi-corporate-hq-and-business-park-tenant-leads.json",
+    "csv": "samples/442-nairobi-corporate-hq-and-business-park-tenant-leads-sample.csv"
+  },
+  {
+    "num": "443",
+    "slug": "kikuyu-nairobi-private-hospital-clinic-pharma-leads",
+    "id": "2JqhDUKVzJvZAOE0C",
+    "price": 0.028,
+    "title": "Kikuyu, Kiambu & Nairobi Private Hospital & Clinic Leads",
+    "description": "Extract verified hospitals, specialist dental/optical/imaging clinics, diagnostic labs, and pharmacies across Kikuyu, Kiambu, and Nairobi for MedTech & pharma sales.",
+    "n8n": "n8n/443-kikuyu-nairobi-private-hospital-clinic-pharma-leads.json",
+    "csv": "samples/443-kikuyu-nairobi-private-hospital-clinic-pharma-leads-sample.csv"
+  },
+  {
+    "num": "444",
+    "slug": "kikuyu-nairobi-private-school-academy-campus-leads",
+    "id": "URXYhwgGiaNEQ3vtz",
+    "price": 0.025,
+    "title": "Kikuyu, Kiambu & Nairobi Private School & Campus Leads",
+    "description": "Extract private schools, international academies, colleges, and university campuses across Kikuyu, Karen, Kiambu, and Nairobi procuring EdTech, solar, and transport.",
+    "n8n": "n8n/444-kikuyu-nairobi-private-school-academy-campus-leads.json",
+    "csv": "samples/444-kikuyu-nairobi-private-school-academy-campus-leads-sample.csv"
+  },
+  {
+    "num": "445",
+    "slug": "nairobi-kiambu-industrial-park-and-warehousing-leads",
+    "id": "tehnGZYtyL9vz3Gm3",
+    "price": 0.028,
+    "title": "Nairobi & Kiambu Industrial Park & Warehousing Leads",
+    "description": "Extract manufacturing plants, logistics warehouses, and industrial yards across Nairobi Industrial Area, Baba Dogo, Ruiru, Tilisi, and Limuru-Kikuyu.",
+    "n8n": "n8n/445-nairobi-kiambu-industrial-park-and-warehousing-leads.json",
+    "csv": "samples/445-nairobi-kiambu-industrial-park-and-warehousing-leads-sample.csv"
+  },
+  {
+    "num": "446",
+    "slug": "nairobi-kikuyu-hospitality-conference-hotel-leads",
+    "id": "geQGM2BbOiqHwyczB",
+    "price": 0.025,
+    "title": "Nairobi & Kikuyu Hotels, Resorts & Conference Venue Leads",
+    "description": "Extract hotels, conference resorts, country clubs, and serviced apartments across Nairobi, Westlands, Karen, Kikuyu, and Kiambu for F&B and hospitality B2B suppliers.",
+    "n8n": "n8n/446-nairobi-kikuyu-hospitality-conference-hotel-leads.json",
+    "csv": "samples/446-nairobi-kikuyu-hospitality-conference-hotel-leads-sample.csv"
+  },
+  {
+    "num": "447",
+    "slug": "kenya-world-bank-infrastructure-and-agency-leads",
+    "id": "SgCdPg59l4razJuLT",
+    "price": 0.03,
+    "title": "Kenya World Bank Infrastructure & Implementing Agency Leads",
+    "description": "Extract active World Bank-financed infrastructure, water, roads, energy, health, and digital-government projects and implementing ministries in Kenya ($540M+ active).",
+    "n8n": "n8n/447-kenya-world-bank-infrastructure-and-agency-leads.json",
+    "csv": "samples/447-kenya-world-bank-infrastructure-and-agency-leads-sample.csv"
+  },
+  {
+    "num": "448",
+    "slug": "kenya-major-contract-winner-and-epc-supplier-leads",
+    "id": "VR2kVHw6lRhzOZvWw",
+    "price": 0.03,
+    "title": "Kenya Development Contract Notices & EPC Supplier Leads",
+    "description": "Extract published World Bank procurement notices, invitations for bids, and contract awards in Kenya across civil works, water, solar, ICT, and medical supply.",
+    "n8n": "n8n/448-kenya-major-contract-winner-and-epc-supplier-leads.json",
+    "csv": "samples/448-kenya-major-contract-winner-and-epc-supplier-leads-sample.csv"
+  },
+  {
+    "num": "449",
+    "slug": "kenya-public-procurement-ocds-entity-buyer-leads",
+    "id": "c4tcaUdGDIeaL9OpH",
+    "price": 0.03,
+    "title": "Kenya Public Sector & Sovereign Tender Notice Lead Scraper",
+    "description": "Extract Kenyan public-sector infrastructure, water, county, health, and digital procurement notices and institutional contracting entities from multilateral feeds.",
+    "n8n": "n8n/449-kenya-public-procurement-ocds-entity-buyer-leads.json",
+    "csv": "samples/449-kenya-public-procurement-ocds-entity-buyer-leads-sample.csv"
+  },
+  {
+    "num": "450",
+    "slug": "nairobi-silicon-savannah-fintech-and-tech-org-leads",
+    "id": "RJ1iRJ2ghCsdClVaf",
+    "price": 0.028,
+    "title": "Nairobi Silicon Savannah FinTech, AI & Tech Company Leads",
+    "description": "Extract 800+ verified software, FinTech, mobile-money, AI, and cloud engineering organizations headquartered in Nairobi, Kenya from public GitHub org registries.",
+    "n8n": "n8n/450-nairobi-silicon-savannah-fintech-and-tech-org-leads.json",
+    "csv": "samples/450-nairobi-silicon-savannah-fintech-and-tech-org-leads-sample.csv"
+  },
+  {
+    "num": "451",
+    "slug": "kenya-telecom-fiber-isp-and-datacenter-ixp-leads",
+    "id": "2kEPjHG58zFuXgVsU",
+    "price": 0.028,
+    "title": "Kenya Telecom, Fiber ISP & Nairobi Data Center IXP Leads",
+    "description": "Extract colocation data centers, KIXP internet exchange peers, Mombasa subsea cable landing facilities, and Kenyan fiber ISPs from the official PeeringDB KE API.",
+    "n8n": "n8n/451-kenya-telecom-fiber-isp-and-datacenter-ixp-leads.json",
+    "csv": "samples/451-kenya-telecom-fiber-isp-and-datacenter-ixp-leads-sample.csv"
+  },
+  {
+    "num": "452",
+    "slug": "kenya-clinical-trial-and-medical-research-site-leads",
+    "id": "5sznKVNEyCs9YgFOf",
+    "price": 0.03,
+    "title": "Kenya Clinical Trials, Biotech & Hospital Research Leads",
+    "description": "Extract active clinical trials, biopharma sponsors, KEMRI/university hospital sites, and Principal Investigator contacts in Kenya from ClinicalTrials.gov v2.",
+    "n8n": "n8n/452-kenya-clinical-trial-and-medical-research-site-leads.json",
+    "csv": "samples/452-kenya-clinical-trial-and-medical-research-site-leads-sample.csv"
+  },
+  {
+    "num": "453",
+    "slug": "kenya-agribusiness-coffee-tea-and-agritech-lab-leads",
+    "id": "2HRGie9xuIRlLaDru",
+    "price": 0.025,
+    "title": "Kenya Agribusiness, Coffee, Tea & AgriTech Institution Leads",
+    "description": "Extract Kenyan agricultural research institutes, coffee/tea/horticulture export science centers, and AgriTech organizations from the official ROR & research registries.",
+    "n8n": "n8n/453-kenya-agribusiness-coffee-tea-and-agritech-lab-leads.json",
+    "csv": "samples/453-kenya-agribusiness-coffee-tea-and-agritech-lab-leads-sample.csv"
+  },
+  {
+    "num": "454",
+    "slug": "kenya-commercial-bank-sacco-and-insurance-hq-leads",
+    "id": "eKmWFjQkDb7MBJCj5",
+    "price": 0.028,
+    "title": "Kenya Regulated Banks, Insurers & Corporate LEI HQ Leads",
+    "description": "Extract 300+ GLEIF LEI-registered Kenyan commercial banks, insurance underwriters, pension funds, and capital-market corporations headquartered in Nairobi and Kenya.",
+    "n8n": "n8n/454-kenya-commercial-bank-sacco-and-insurance-hq-leads.json",
+    "csv": "samples/454-kenya-commercial-bank-sacco-and-insurance-hq-leads-sample.csv"
+  },
+  {
+    "num": "455",
+    "slug": "kenya-solar-geothermal-clean-energy-project-leads",
+    "id": "KktdLTJ8cggATBWqU",
+    "price": 0.03,
+    "title": "Kenya Solar, Geothermal & Clean-Energy Project Sponsor Leads",
+    "description": "Extract financed solar mini-grid, geothermal, transmission, and clean-energy projects and implementing agencies across Kenya from official World Bank energy feeds.",
+    "n8n": "n8n/455-kenya-solar-geothermal-clean-energy-project-leads.json",
+    "csv": "samples/455-kenya-solar-geothermal-clean-energy-project-leads-sample.csv"
+  },
+  {
+    "num": "456",
+    "slug": "kenya-mombasa-nairobi-corridor-freight-leads",
+    "id": "XzsDN19bhQDh8qjtD",
+    "price": 0.028,
+    "title": "Kenya Mombasa-Nairobi Corridor Port & Freight Logistics Leads",
+    "description": "Extract maritime port terminals, ICD depots, logistics offices, and freight transport hubs along the Mombasa Port to Nairobi Northern Corridor in Kenya.",
+    "n8n": "n8n/456-kenya-mombasa-nairobi-corridor-freight-leads.json",
+    "csv": "samples/456-kenya-mombasa-nairobi-corridor-freight-leads-sample.csv"
+  },
+  {
+    "num": "457",
+    "slug": "kenya-university-research-and-innovation-grant-leads",
+    "id": "IZRRPRuXhzeMlsq8K",
+    "price": 0.025,
+    "title": "Kenya Universities, Research Institutes & Hospital HQ Leads",
+    "description": "Extract verified Kenyan universities, national research institutes, teaching hospitals, and innovation centers in Nairobi, Kikuyu, Juja, and Eldoret from ROR v2.",
+    "n8n": "n8n/457-kenya-university-research-and-innovation-grant-leads.json",
+    "csv": "samples/457-kenya-university-research-and-innovation-grant-leads-sample.csv"
+  },
+  {
+    "num": "458",
+    "slug": "nairobi-un-ngo-and-humanitarian-procurement-hq-leads",
+    "id": "nUgtQEKLTaw0Bdktk",
+    "price": 0.028,
+    "title": "Nairobi UN, International NGO & Development HQ Lead Scraper",
+    "description": "Extract international NGO headquarters, diplomatic/development foundations, and institutional offices in Gigiri, Westlands, and Nairobi from ROR & Overpass.",
+    "n8n": "n8n/458-nairobi-un-ngo-and-humanitarian-procurement-hq-leads.json",
+    "csv": "samples/458-nairobi-un-ngo-and-humanitarian-procurement-hq-leads-sample.csv"
+  },
+  {
+    "num": "459",
+    "slug": "kenya-cpg-food-beverage-retail-manufacturer-leads",
+    "id": "8EwgSahArM7adEfKe",
+    "price": 0.025,
+    "title": "Kenya Food, Beverage, Retail & Commercial Brand Leads",
+    "description": "Extract supermarkets, wholesale food/beverage processors, and commercial retail chains across Nairobi, Thika Road, Kiambu, and Kikuyu from Overpass commercial nodes.",
+    "n8n": "n8n/459-kenya-cpg-food-beverage-retail-manufacturer-leads.json",
+    "csv": "samples/459-kenya-cpg-food-beverage-retail-manufacturer-leads-sample.csv"
+  },
+  {
+    "num": "460",
+    "slug": "kenya-safari-aviation-and-coastal-luxury-lodge-leads",
+    "id": "uyceSyONQ0EJiS6FQ",
+    "price": 0.025,
+    "title": "Kenya Coastal & Safari Luxury Resort & Lodge Lead Scraper",
+    "description": "Extract coastal resorts, boutique hotels, and safari lodges across Diani, Mombasa, Malindi, Watamu, and Naivasha in Kenya procuring solar, F&B, and booking tech.",
+    "n8n": "n8n/460-kenya-safari-aviation-and-coastal-luxury-lodge-leads.json",
+    "csv": "samples/460-kenya-safari-aviation-and-coastal-luxury-lodge-leads-sample.csv"
+  },
+  {
+    "num": "461",
+    "slug": "east-africa-world-bank-infrastructure-project-leads",
+    "id": "NG55JSBETz5avB1Zj",
+    "price": 0.03,
+    "title": "East Africa World Bank Infrastructure & Sovereign Leads",
+    "description": "Extract active World Bank-financed transport, water, energy, and digital infrastructure projects across East Africa (Kenya, Tanzania, Uganda, Rwanda, Ethiopia).",
+    "n8n": "n8n/461-east-africa-world-bank-infrastructure-project-leads.json",
+    "csv": "samples/461-east-africa-world-bank-infrastructure-project-leads-sample.csv"
+  },
+  {
+    "num": "462",
+    "slug": "tanzania-dar-arusha-port-mining-and-enterprise-leads",
+    "id": "daBrLMX5IVLIObvMb",
+    "price": 0.028,
+    "title": "Tanzania (Dar es Salaam & Arusha) Corporate & Bank Leads",
+    "description": "Extract GLEIF LEI-registered Tanzanian commercial banks, mining exporters, insurers, and corporate headquarters in Dar es Salaam, Arusha, and Dodoma.",
+    "n8n": "n8n/462-tanzania-dar-arusha-port-mining-and-enterprise-leads.json",
+    "csv": "samples/462-tanzania-dar-arusha-port-mining-and-enterprise-leads-sample.csv"
+  },
+  {
+    "num": "463",
+    "slug": "uganda-kampala-agribusiness-energy-enterprise-leads",
+    "id": "7f46n3gXUR8bzJjee",
+    "price": 0.028,
+    "title": "Uganda (Kampala & Entebbe) Regulated Corporate & Bank Leads",
+    "description": "Extract GLEIF LEI-registered Ugandan commercial banks, energy/oil supply-chain corporations, agribusinesses, and insurers headquartered in Kampala, Uganda.",
+    "n8n": "n8n/463-uganda-kampala-agribusiness-energy-enterprise-leads.json",
+    "csv": "samples/463-uganda-kampala-agribusiness-energy-enterprise-leads-sample.csv"
+  },
+  {
+    "num": "464",
+    "slug": "rwanda-kigali-fintech-smart-city-and-tech-org-leads",
+    "id": "fsDc2hUNqrwLXPsfo",
+    "price": 0.028,
+    "title": "Rwanda (Kigali) FinTech, Smart-City & Tech Company Leads",
+    "description": "Extract verified software engineering, FinTech, GovTech, and AI organizations operating in Kigali, Rwanda from public GitHub organization registries.",
+    "n8n": "n8n/464-rwanda-kigali-fintech-smart-city-and-tech-org-leads.json",
+    "csv": "samples/464-rwanda-kigali-fintech-smart-city-and-tech-org-leads-sample.csv"
+  },
+  {
+    "num": "465",
+    "slug": "ethiopia-addis-aviation-manufacturing-project-leads",
+    "id": "aWV27gSkuX6AFFQcj",
+    "price": 0.028,
+    "title": "Ethiopia World Bank Infrastructure, Telecom & Energy Leads",
+    "description": "Extract World Bank-financed infrastructure, telecom liberalization, agro-industrial park, and grid electrification projects and agencies in Ethiopia.",
+    "n8n": "n8n/465-ethiopia-addis-aviation-manufacturing-project-leads.json",
+    "csv": "samples/465-ethiopia-addis-aviation-manufacturing-project-leads-sample.csv"
+  },
+  {
+    "num": "466",
+    "slug": "east-africa-datacenter-fiber-isp-and-telecom-leads",
+    "id": "BV3bGqlxDM440LxdL",
+    "price": 0.028,
+    "title": "East Africa Data Centers, IXPs & Subsea Fiber ISP Leads",
+    "description": "Extract colocation data centers, internet exchanges, and subsea cable landing stations across Kenya, Tanzania, Uganda, Rwanda, Ethiopia, and Djibouti from PeeringDB.",
+    "n8n": "n8n/466-east-africa-datacenter-fiber-isp-and-telecom-leads.json",
+    "csv": "samples/466-east-africa-datacenter-fiber-isp-and-telecom-leads-sample.csv"
+  },
+  {
+    "num": "467",
+    "slug": "east-africa-clinical-trial-hospital-sponsor-leads",
+    "id": "JTbB531bRUHf4jD12",
+    "price": 0.03,
+    "title": "East Africa Clinical Trials & Teaching Hospital Leads",
+    "description": "Extract active clinical trials, vaccine/infectious-disease sponsors, and teaching hospital investigators across Tanzania, Uganda, Rwanda, and Kenya.",
+    "n8n": "n8n/467-east-africa-clinical-trial-hospital-sponsor-leads.json",
+    "csv": "samples/467-east-africa-clinical-trial-hospital-sponsor-leads-sample.csv"
+  },
+  {
+    "num": "468",
+    "slug": "east-africa-multilateral-contract-winner-epc-leads",
+    "id": "8fLNg8nH0lwzePFPW",
+    "price": 0.03,
+    "title": "East Africa Multilateral Tenders & Contract Award Leads",
+    "description": "Extract published World Bank procurement notices, invitations for bids, and contract awards across Tanzania, Uganda, Rwanda, and East African regional programs.",
+    "n8n": "n8n/468-east-africa-multilateral-contract-winner-epc-leads.json",
+    "csv": "samples/468-east-africa-multilateral-contract-winner-epc-leads-sample.csv"
+  },
+  {
+    "num": "469",
+    "slug": "east-africa-university-and-climate-research-leads",
+    "id": "gNn2WI0ZK6PbGnFT8",
+    "price": 0.025,
+    "title": "East Africa Universities & Climate/Agri Research Leads",
+    "description": "Extract verified universities, agricultural institutes, and medical research centers across Tanzania, Uganda, Rwanda, and Ethiopia from the official ROR v2 API.",
+    "n8n": "n8n/469-east-africa-university-and-climate-research-leads.json",
+    "csv": "samples/469-east-africa-university-and-climate-research-leads-sample.csv"
+  },
+  {
+    "num": "470",
+    "slug": "east-africa-mombasa-dar-djibouti-freight-port-leads",
+    "id": "z8tBXhexeUoe1fSFF",
+    "price": 0.028,
+    "title": "Dar es Salaam & Central Corridor Port & Logistics Leads",
+    "description": "Extract maritime shipping offices, port warehouses, and logistics operators in Dar es Salaam, Tanzania serving the Central Corridor to Rwanda, Burundi, and DRC.",
+    "n8n": "n8n/470-east-africa-mombasa-dar-djibouti-freight-port-leads.json",
+    "csv": "samples/470-east-africa-mombasa-dar-djibouti-freight-port-leads-sample.csv"
+  },
+  {
+    "num": "471",
+    "slug": "east-africa-safari-serengeti-zanzibar-resort-leads",
+    "id": "Dracz3KGVy9Lc9JXb",
+    "price": 0.025,
+    "title": "Zanzibar & Arusha Luxury Resorts, Hotels & Safari Leads",
+    "description": "Extract beach resorts, boutique hotels, and safari hospitality operators across Zanzibar and Arusha, Tanzania procuring solar, desalination, F&B, and booking SaaS.",
+    "n8n": "n8n/471-east-africa-safari-serengeti-zanzibar-resort-leads.json",
+    "csv": "samples/471-east-africa-safari-serengeti-zanzibar-resort-leads-sample.csv"
+  },
+  {
+    "num": "472",
+    "slug": "east-africa-solar-hydro-and-water-utility-leads",
+    "id": "WrCV3FC5nHf3ZaDuB",
+    "price": 0.03,
+    "title": "East Africa Solar, Grid Power & Water Utility Project Leads",
+    "description": "Extract World Bank-financed solar, hydro, power transmission, and municipal water/sanitation projects across Tanzania, Uganda, Rwanda, and Kenya.",
+    "n8n": "n8n/472-east-africa-solar-hydro-and-water-utility-leads.json",
+    "csv": "samples/472-east-africa-solar-hydro-and-water-utility-leads-sample.csv"
+  },
+  {
+    "num": "473",
+    "slug": "drc-great-lakes-critical-minerals-and-infra-leads",
+    "id": "cZqtU8GnjdPUcL44e",
+    "price": 0.03,
+    "title": "DRC & Great Lakes Infrastructure, Energy & Mining Leads",
+    "description": "Extract World Bank-financed transport corridor, hydro/solar mini-grid, health, and governance infrastructure projects in the Democratic Republic of Congo (DRC).",
+    "n8n": "n8n/473-drc-great-lakes-critical-minerals-and-infra-leads.json",
+    "csv": "samples/473-drc-great-lakes-critical-minerals-and-infra-leads-sample.csv"
+  },
+  {
+    "num": "474",
+    "slug": "east-africa-commercial-bank-fintech-insurance-leads",
+    "id": "bIhN2fOWcrpjyn6CC",
+    "price": 0.028,
+    "title": "Rwanda & East Africa Regulated Financial & Corporate Leads",
+    "description": "Extract GLEIF LEI-registered commercial banks, capital-market funds, insurers, and cross-border corporations across Rwanda and East Africa.",
+    "n8n": "n8n/474-east-africa-commercial-bank-fintech-insurance-leads.json",
+    "csv": "samples/474-east-africa-commercial-bank-fintech-insurance-leads-sample.csv"
+  },
+  {
+    "num": "475",
+    "slug": "pan-africa-sovereign-megaproject-and-infra-leads",
+    "id": "QYJRuMVAhfT2XNBdG",
+    "price": 0.03,
+    "title": "Pan-Africa Sovereign Megaproject & Infrastructure Leads",
+    "description": "Extract major World Bank-financed continental energy, rail, port, water, and digital-transformation megaprojects and implementing ministries across Africa.",
+    "n8n": "n8n/475-pan-africa-sovereign-megaproject-and-infra-leads.json",
+    "csv": "samples/475-pan-africa-sovereign-megaproject-and-infra-leads-sample.csv"
+  },
+  {
+    "num": "476",
+    "slug": "south-africa-joburg-capetown-saas-fintech-org-leads",
+    "id": "ollLjH2l4iB8cu5TE",
+    "price": 0.028,
+    "title": "South Africa (Johannesburg & Cape Town) Tech & SaaS Leads",
+    "description": "Extract verified enterprise SaaS, FinTech, cloud, and AI engineering organizations in Johannesburg and Cape Town, South Africa from public GitHub registries.",
+    "n8n": "n8n/476-south-africa-joburg-capetown-saas-fintech-org-leads.json",
+    "csv": "samples/476-south-africa-joburg-capetown-saas-fintech-org-leads-sample.csv"
+  },
+  {
+    "num": "477",
+    "slug": "nigeria-lagos-fintech-cloud-enterprise-tech-leads",
+    "id": "Ze1HTdKT0wpfgQqQ6",
+    "price": 0.028,
+    "title": "Nigeria (Lagos) FinTech, Payments & Cloud Tech Org Leads",
+    "description": "Extract verified FinTech, payment-gateway, banking-API, and software engineering organizations headquartered in Lagos, Nigeria from public GitHub registries.",
+    "n8n": "n8n/477-nigeria-lagos-fintech-cloud-enterprise-tech-leads.json",
+    "csv": "samples/477-nigeria-lagos-fintech-cloud-enterprise-tech-leads-sample.csv"
+  },
+  {
+    "num": "478",
+    "slug": "egypt-morocco-north-africa-manufacturing-tech-leads",
+    "id": "Bdm9OzoEAMiBASSsI",
+    "price": 0.028,
+    "title": "Egypt & Morocco Regulated Banks, Funds & Corporate Leads",
+    "description": "Extract GLEIF LEI-registered commercial banks, Suez/Mediterranean trade corporations, manufacturers, and financial institutions in Cairo and Egypt.",
+    "n8n": "n8n/478-egypt-morocco-north-africa-manufacturing-tech-leads.json",
+    "csv": "samples/478-egypt-morocco-north-africa-manufacturing-tech-leads-sample.csv"
+  },
+  {
+    "num": "479",
+    "slug": "west-africa-ghana-ivory-coast-port-and-infra-leads",
+    "id": "WOi8c8N28ExjIfqIq",
+    "price": 0.028,
+    "title": "West Africa (Ghana & Ivory Coast) Regulated Corporate Leads",
+    "description": "Extract GLEIF LEI-registered commercial banks, gold/cocoa exporters, energy firms, and institutional corporations headquartered in Accra and Ghana.",
+    "n8n": "n8n/479-west-africa-ghana-ivory-coast-port-and-infra-leads.json",
+    "csv": "samples/479-west-africa-ghana-ivory-coast-port-and-infra-leads-sample.csv"
+  },
+  {
+    "num": "480",
+    "slug": "southern-africa-zambia-namibia-mining-energy-leads",
+    "id": "saQugaU3vZCobidC3",
+    "price": 0.03,
+    "title": "Zambia & Southern Africa Copperbelt Mining & Energy Leads",
+    "description": "Extract World Bank-financed Lobito/Dar Copperbelt transport, critical-minerals energy, solar, and water infrastructure projects across Zambia and Southern Africa.",
+    "n8n": "n8n/480-southern-africa-zambia-namibia-mining-energy-leads.json",
+    "csv": "samples/480-southern-africa-zambia-namibia-mining-energy-leads-sample.csv"
+  },
+  {
+    "num": "481",
+    "slug": "pan-africa-peeringdb-datacenter-subsea-cable-leads",
+    "id": "Zl7B3poRhtgi1Tqda",
+    "price": 0.028,
+    "title": "Pan-Africa Data Centers, Subsea Landings & Cloud ISP Leads",
+    "description": "Extract colocation data centers, IXPs, and subsea cable landing stations across South Africa, Nigeria, Kenya, Egypt, Morocco, and Ghana from PeeringDB.",
+    "n8n": "n8n/481-pan-africa-peeringdb-datacenter-subsea-cable-leads.json",
+    "csv": "samples/481-pan-africa-peeringdb-datacenter-subsea-cable-leads-sample.csv"
+  },
+  {
+    "num": "482",
+    "slug": "pan-africa-clinical-trial-and-vaccine-biotech-leads",
+    "id": "bWiPpd65zqh1ERNTH",
+    "price": 0.03,
+    "title": "Pan-Africa Clinical Trials, Vaccine & Biopharma Leads",
+    "description": "Extract active clinical trials, vaccine manufacturing studies, and hospital research sponsors across South Africa, Nigeria, Egypt, and Kenya from ClinicalTrials.gov.",
+    "n8n": "n8n/482-pan-africa-clinical-trial-and-vaccine-biotech-leads.json",
+    "csv": "samples/482-pan-africa-clinical-trial-and-vaccine-biotech-leads-sample.csv"
+  },
+  {
+    "num": "483",
+    "slug": "pan-africa-multilateral-contract-award-vendor-leads",
+    "id": "YOVF5hNaFnvSr5aio",
+    "price": 0.03,
+    "title": "Pan-Africa Multilateral Procurement & Contract Award Leads",
+    "description": "Extract published World Bank procurement notices, invitations for bids, and contract awards across Nigeria, South Africa, Ghana, Egypt, and continental Africa.",
+    "n8n": "n8n/483-pan-africa-multilateral-contract-award-vendor-leads.json",
+    "csv": "samples/483-pan-africa-multilateral-contract-award-vendor-leads-sample.csv"
+  },
+  {
+    "num": "484",
+    "slug": "pan-africa-university-and-scientific-grant-leads",
+    "id": "WgonNNXVbUezf8WG1",
+    "price": 0.025,
+    "title": "Pan-Africa Top Universities & Research Institute Leads",
+    "description": "Extract verified African universities, medical faculties, and scientific research institutes across South Africa, Nigeria, Egypt, Kenya, and Ghana from ROR v2.",
+    "n8n": "n8n/484-pan-africa-university-and-scientific-grant-leads.json",
+    "csv": "samples/484-pan-africa-university-and-scientific-grant-leads-sample.csv"
+  },
+  {
+    "num": "485",
+    "slug": "afcfta-free-zone-industrial-park-and-port-leads",
+    "id": "3fjAxpqvuYGp4YOVO",
+    "price": 0.028,
+    "title": "South Africa & AfCFTA Regulated Trade & Industrial Leads",
+    "description": "Extract GLEIF LEI-registered South African industrial manufacturers, JSE-listed exporters, banks, and logistics corporations trading across AfCFTA corridors.",
+    "n8n": "n8n/485-afcfta-free-zone-industrial-park-and-port-leads.json",
+    "csv": "samples/485-afcfta-free-zone-industrial-park-and-port-leads-sample.csv"
+  },
+  {
+    "num": "486",
+    "slug": "pan-africa-green-hydrogen-solar-climate-leads",
+    "id": "eOtjTTodzm6nyhCKF",
+    "price": 0.03,
+    "title": "Pan-Africa Solar, Clean Energy & Climate Resilience Leads",
+    "description": "Extract World Bank-financed utility solar, battery storage, green-hydrogen readiness, and climate-resilience projects across Africa.",
+    "n8n": "n8n/486-pan-africa-green-hydrogen-solar-climate-leads.json",
+    "csv": "samples/486-pan-africa-green-hydrogen-solar-climate-leads-sample.csv"
+  },
+  {
+    "num": "487",
+    "slug": "dubai-uae-difc-jafza-trade-fintech-and-tech-leads",
+    "id": "Nea0lde3TUeP0Zjz3",
+    "price": 0.03,
+    "title": "Dubai & UAE (DIFC / DMCC) Regulated FinTech & Trade Leads",
+    "description": "Extract GLEIF LEI-registered Dubai (DIFC/DMCC/JAFZA) and Abu Dhabi (ADGM) investment funds, commodity trading houses, banks, and corporations in the UAE.",
+    "n8n": "n8n/487-dubai-uae-difc-jafza-trade-fintech-and-tech-leads.json",
+    "csv": "samples/487-dubai-uae-difc-jafza-trade-fintech-and-tech-leads-sample.csv"
+  },
+  {
+    "num": "488",
+    "slug": "saudi-riyadh-jeddah-vision2030-enterprise-tech-leads",
+    "id": "z8Txnus9anymtkx9W",
+    "price": 0.03,
+    "title": "Saudi Arabia (Riyadh & Jeddah) Vision 2030 Corporate Leads",
+    "description": "Extract GLEIF LEI-registered Saudi Arabian banks, giga-project contractors, sovereign-backed enterprises, and institutional funds in Riyadh and Jeddah.",
+    "n8n": "n8n/488-saudi-riyadh-jeddah-vision2030-enterprise-tech-leads.json",
+    "csv": "samples/488-saudi-riyadh-jeddah-vision2030-enterprise-tech-leads-sample.csv"
+  },
+  {
+    "num": "489",
+    "slug": "qatar-oman-bahrain-energy-aviation-and-finance-leads",
+    "id": "PN4Vb2vKc8FvkmFrR",
+    "price": 0.028,
+    "title": "Qatar, Oman & Bahrain Regulated Energy & Finance Leads",
+    "description": "Extract GLEIF LEI-registered Qatari, Omani, and Bahraini banks, LNG/energy corporations, aviation/logistics groups, and investment vehicles in Doha, Muscat & Manama.",
+    "n8n": "n8n/489-qatar-oman-bahrain-energy-aviation-and-finance-leads.json",
+    "csv": "samples/489-qatar-oman-bahrain-energy-aviation-and-finance-leads-sample.csv"
+  },
+  {
+    "num": "490",
+    "slug": "gcc-middle-east-datacenter-cloud-and-telecom-leads",
+    "id": "225wAaRepflVbA3PY",
+    "price": 0.028,
+    "title": "GCC & Middle East Hyperscale Data Center & Telecom Leads",
+    "description": "Extract colocation data centers, AI cloud regions, IXPs, and subsea cable gateways across UAE, Saudi Arabia, Qatar, Oman, Bahrain, and Kuwait from PeeringDB.",
+    "n8n": "n8n/490-gcc-middle-east-datacenter-cloud-and-telecom-leads.json",
+    "csv": "samples/490-gcc-middle-east-datacenter-cloud-and-telecom-leads-sample.csv"
+  },
+  {
+    "num": "491",
+    "slug": "gcc-mena-clinical-trial-and-hospital-group-leads",
+    "id": "TO941XMBfkeovdcX9",
+    "price": 0.03,
+    "title": "UAE, Saudi & MENA Clinical Trials & Medical City Leads",
+    "description": "Extract active clinical trials, genomic/precision-medicine sponsors, and tertiary hospital groups in the UAE and Saudi Arabia from ClinicalTrials.gov v2.",
+    "n8n": "n8n/491-gcc-mena-clinical-trial-and-hospital-group-leads.json",
+    "csv": "samples/491-gcc-mena-clinical-trial-and-hospital-group-leads-sample.csv"
+  },
+  {
+    "num": "492",
+    "slug": "singapore-asean-fintech-maritime-and-cloud-org-leads",
+    "id": "JqokbJ7jaQNkZEzB5",
+    "price": 0.028,
+    "title": "Singapore & ASEAN FinTech, Maritime & Cloud Tech Org Leads",
+    "description": "Extract verified FinTech, Web3/payments, maritime trade-tech, and AI software engineering organizations in Singapore from public GitHub registries.",
+    "n8n": "n8n/492-singapore-asean-fintech-maritime-and-cloud-org-leads.json",
+    "csv": "samples/492-singapore-asean-fintech-maritime-and-cloud-org-leads-sample.csv"
+  },
+  {
+    "num": "493",
+    "slug": "india-bengaluru-mumbai-pharma-saas-and-ai-org-leads",
+    "id": "g0QQCfd4040MpqHTX",
+    "price": 0.028,
+    "title": "India (Mumbai, Bengaluru & Hyderabad) Corporate LEI Leads",
+    "description": "Extract GLEIF LEI-registered Indian pharmaceutical exporters, IT/SaaS enterprises, banks, and industrial manufacturers in Mumbai, Bengaluru, and Hyderabad.",
+    "n8n": "n8n/493-india-bengaluru-mumbai-pharma-saas-and-ai-org-leads.json",
+    "csv": "samples/493-india-bengaluru-mumbai-pharma-saas-and-ai-org-leads-sample.csv"
+  },
+  {
+    "num": "494",
+    "slug": "japan-korea-tokyo-seoul-robotics-semiconductor-leads",
+    "id": "mRRF8hSlzoR5dJ0IO",
+    "price": 0.03,
+    "title": "Japan & South Korea Robotics, Auto & R&D Institution Leads",
+    "description": "Extract verified Japanese and South Korean robotics, semiconductor, clean-energy, and engineering research institutes and corporate R&D labs in Tokyo & Seoul from ROR.",
+    "n8n": "n8n/494-japan-korea-tokyo-seoul-robotics-semiconductor-leads.json",
+    "csv": "samples/494-japan-korea-tokyo-seoul-robotics-semiconductor-leads-sample.csv"
+  },
+  {
+    "num": "495",
+    "slug": "asia-pacific-multilateral-infra-contract-leads",
+    "id": "vIfxmJADNF7aOyQtW",
+    "price": 0.03,
+    "title": "Asia-Pacific Multilateral Infrastructure & Tender Leads",
+    "description": "Extract published World Bank procurement notices, invitations for bids, and contract awards across Indonesia, Vietnam, Philippines, India, and Asia-Pacific.",
+    "n8n": "n8n/495-asia-pacific-multilateral-infra-contract-leads.json",
+    "csv": "samples/495-asia-pacific-multilateral-infra-contract-leads-sample.csv"
+  },
+  {
+    "num": "496",
+    "slug": "asia-pacific-peeringdb-hyperscale-datacenter-leads",
+    "id": "6qu0F0ADnNbdJM4lN",
+    "price": 0.028,
+    "title": "Asia-Pacific Hyperscale Data Centers & Subsea ISP Leads",
+    "description": "Extract colocation data centers, AI cloud campuses, and subsea cable gateways across Singapore, Japan, Hong Kong, India, Malaysia, and Australia from PeeringDB.",
+    "n8n": "n8n/496-asia-pacific-peeringdb-hyperscale-datacenter-leads.json",
+    "csv": "samples/496-asia-pacific-peeringdb-hyperscale-datacenter-leads-sample.csv"
+  },
+  {
+    "num": "497",
+    "slug": "uk-europe-africa-trade-fintech-and-impact-org-leads",
+    "id": "rggZAcgvBc9Bxy5EP",
+    "price": 0.028,
+    "title": "UK & Switzerland Regulated Institutional Fund & Bank Leads",
+    "description": "Extract GLEIF LEI-registered London and UK institutional investment funds, commodity/trade-finance banks, insurers, and capital-market allocators.",
+    "n8n": "n8n/497-uk-europe-africa-trade-fintech-and-impact-org-leads.json",
+    "csv": "samples/497-uk-europe-africa-trade-fintech-and-impact-org-leads-sample.csv"
+  },
+  {
+    "num": "498",
+    "slug": "latam-brazil-mexico-fintech-agritech-and-infra-leads",
+    "id": "lN5cbG9XkqV1k0MRX",
+    "price": 0.028,
+    "title": "Brazil & Latin America Regulated Agribusiness & Bank Leads",
+    "description": "Extract GLEIF LEI-registered Brazilian commercial banks, coffee/agribusiness giants, FinTechs, and energy corporations in Sao Paulo and Brazil.",
+    "n8n": "n8n/498-latam-brazil-mexico-fintech-agritech-and-infra-leads.json",
+    "csv": "samples/498-latam-brazil-mexico-fintech-agritech-and-infra-leads-sample.csv"
+  },
+  {
+    "num": "499",
+    "slug": "australia-nz-mining-tech-agtech-and-medical-leads",
+    "id": "xJWWPQGabHltFddlv",
+    "price": 0.028,
+    "title": "Australia & New Zealand Mining, AgTech & Financial Leads",
+    "description": "Extract GLEIF LEI-registered Australian mining corporations, superannuation funds, AgTech exporters, and commercial banks in Sydney, Melbourne, and Perth.",
+    "n8n": "n8n/499-australia-nz-mining-tech-agtech-and-medical-leads.json",
+    "csv": "samples/499-australia-nz-mining-tech-agtech-and-medical-leads-sample.csv"
+  },
+  {
+    "num": "500",
+    "slug": "zinjaink-global-sovereign-trade-procurement-leads",
+    "id": "nbms6YrQdN1H2Lpba",
+    "price": 0.03,
+    "title": "Global Cross-Border Sovereign Procurement & Trade Master API",
+    "description": "Flagship #500 Master Pipeline: extract live multilateral infrastructure projects and published contract tenders across Kenya, East Africa, Pan-Africa, GCC & Global.",
+    "n8n": "n8n/500-zinjaink-global-sovereign-trade-procurement-leads.json",
+    "csv": "samples/500-zinjaink-global-sovereign-trade-procurement-leads-sample.csv"
   }
 ]

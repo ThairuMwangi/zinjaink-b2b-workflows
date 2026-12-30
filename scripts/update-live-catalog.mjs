@@ -126,7 +126,7 @@ async function fetchLiveStoreSlugs() {
     }
 
     // Probe ALL remaining unchecked MANIFEST slugs via bounded concurrency (12 workers, 2 attempts)
-    // Guarantees 100% exact detection of every published Actor (#01-#440) regardless of publish order or Store search lag.
+    // Guarantees 100% exact detection of every published Actor (#01-#500) regardless of publish order or Store search lag.
     const unchecked = MANIFEST.filter((a) => !slugs.has(a.slug));
     let cursor = 0;
     async function probeWorker() {
@@ -1117,7 +1117,7 @@ ${queuedTableRows.join('\n')}
     const llmsTxt = [
         `# ZinjaInk B2B Buying-Trigger & Regulatory Intelligence Suite (Apify + n8n + MCP)`,
         ``,
-        `> Collection of ${liveActors.length} live (440 total) Pay-Per-Event Apify Actors, direct-download n8n workflows, sub-second Standby REST webhooks, and remote Streamable HTTP Model Context Protocol (MCP) servers for B2B lead generation.`,
+        `> Collection of ${liveActors.length} live (${MANIFEST.length} total) Pay-Per-Event Apify Actors, direct-download n8n workflows, sub-second Standby REST webhooks, and remote Streamable HTTP Model Context Protocol (MCP) servers for B2B lead generation.`,
         ``,
         `- Apify Store Profile: https://apify.com/zinjaink`,
         `- Same-Day Custom Bulk Datasets & Clay/n8n Setup (USDC / PayPal): ${SITE_URL}/checkout.html`,
